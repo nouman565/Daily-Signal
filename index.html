@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="Your free, distraction-free daily news briefing: Pakistan, World, AI, Startups, Finance, and Big Innovations." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>The Daily Signal — Pakistan &amp; Global Briefing</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sticky Masthead -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">DS</div>
+          <div>
+            <h1 class="brand-title">The Daily Signal</h1>
+            <p class="brand-meta" id="editionMeta">Loading today's edition...</p>
+          </div>
+        </div>
+        <div class="masthead-actions">
+          <button class="icon-btn" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle theme">
+            <span id="themeIcon">🌙</span>
+          </button>
+          <button class="icon-btn" id="settingsBtn" aria-label="Personalize feed" title="Personalize sectors & keywords">
+            ⚙️
+          </button>
+        </div>
+      </div>
+
+      <!-- Daily Progress -->
+      <div class="progress-row" aria-label="Reading progress">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="progress-label" id="progressLabel">0 / 0 read</span>
+      </div>
+
+      <!-- Search -->
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search headlines, summaries, Pakistan, AI, startups..."
+          autocomplete="off"
+        />
+      </div>
+
+      <!-- Primary Group Tabs -->
+      <nav class="group-tabs" aria-label="Briefing views">
+        <button class="tab-btn active" data-group="all">All Briefing</button>
+        <button class="tab-btn" data-group="main">Main News</button>
+        <button class="tab-btn" data-group="beat">My Beat</button>
+        <button class="tab-btn" data-group="saved">Saved <span class="badge-count" id="savedCount">0</span></button>
+      </nav>
+
+      <!-- Sector Filter Pills -->
+      <div class="sector-pills" id="sectorPills" aria-label="Filter by sector"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+      <!-- 60-Second Executive Brief -->
+      <section class="brief-box" id="executiveBriefBox" hidden>
+        <div class="brief-header">
+          <span class="brief-kicker">60-SECOND EXECUTIVE BRIEF</span>
+          <button class="text-btn" id="toggleBriefBtn">Hide</button>
+        </div>
+        <div class="brief-grid" id="executiveBriefGrid"></div>
+      </section>
+
+      <!-- Idea / Startup of the Day Spotlight -->
+      <section class="spotlight-box" id="spotlightBox" hidden>
+        <div class="spotlight-kicker">IDEA &amp; INNOVATION SPOTLIGHT</div>
+        <h2 class="spotlight-title" id="spotlightTitle"></h2>
+        <p class="spotlight-text" id="spotlightWhat"></p>
+        <p class="spotlight-why" id="spotlightWhy"></p>
+        <div class="spotlight-footer">
+          <a id="spotlightLink" href="#" target="_blank" rel="noopener noreferrer" class="read-link">Explore full story ↗</a>
+        </div>
+      </section>
+
+      <!-- Stories Feed -->
+      <section class="feed-container" id="feedContainer">
+        <div class="loading-state">Fetching your daily briefing...</div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p id="footerInfo">Zero-noise daily edition · 100% free &amp; offline-ready PWA</p>
+    </footer>
+  </div>
+
+  <!-- Settings Modal -->
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-header">
+        <h2 id="settingsTitle">Personalize Your Briefing</h2>
+        <button class="icon-btn" id="closeSettingsBtn" aria-label="Close settings">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="settings-section">
+          <h3>Active Sectors</h3>
+          <p class="settings-hint">Turn off any sector you don't want in your daily feed.</p>
+          <div class="sector-toggles" id="sectorToggles"></div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Watchlist Keywords</h3>
+          <p class="settings-hint">Comma-separated topics to highlight with a ★ badge (e.g. <code>lahore, fintech, agents, space</code>).</p>
+          <input type="text" id="watchKeywordsInput" class="settings-input" placeholder="e.g. lahore, fintech, robotics, yc" />
+        </div>
+
+        <div class="settings-section">
+          <h3>Muted Keywords</h3>
+          <p class="settings-hint">Comma-separated words to hide from your feed automatically.</p>
+          <input type="text" id="muteKeywordsInput" class="settings-input" placeholder="e.g. celebrity, gossip" />
+        </div>
+
+        <div class="settings-section">
+          <h3>Reading History</h3>
+          <button class="secondary-btn" id="clearReadBtn">Reset "Mark as Read" for Today</button>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="primary-btn" id="saveSettingsBtn">Save Preferences</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

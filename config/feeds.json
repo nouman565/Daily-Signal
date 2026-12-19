@@ -1,0 +1,116 @@
+{
+  "editionTitle": "The Daily Signal",
+  "timezone": "Asia/Karachi",
+  "sections": [
+    {
+      "id": "pakistan",
+      "group": "main",
+      "label": "Pakistan",
+      "description": "National news, policy, economy & major developments",
+      "maxItems": 8,
+      "feeds": [
+        { "name": "Dawn", "url": "https://www.dawn.com/feeds/home" },
+        { "name": "The Express Tribune", "url": "https://tribune.com.pk/feed/home" },
+        { "name": "The News International", "url": "https://www.thenews.com.pk/rss/1/1" },
+        { "name": "Google News PK", "url": "https://news.google.com/rss?hl=en-PK&gl=PK&ceid=PK:en" }
+      ]
+    },
+    {
+      "id": "world",
+      "group": "main",
+      "label": "World & Geopolitics",
+      "description": "Major global headlines & international affairs",
+      "maxItems": 7,
+      "feeds": [
+        { "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+        { "name": "DW World", "url": "https://rss.dw.com/rdf/rss-en-world" }
+      ]
+    },
+    {
+      "id": "business",
+      "group": "main",
+      "label": "Economy & Markets",
+      "description": "Global business, macroeconomics, markets & trade",
+      "maxItems": 6,
+      "feeds": [
+        { "name": "Tribune Business", "url": "https://tribune.com.pk/feed/business" },
+        { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+        { "name": "CNBC Top News", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114" }
+      ]
+    },
+    {
+      "id": "science",
+      "group": "main",
+      "label": "Science, Health & Climate",
+      "description": "Major scientific discoveries, health & energy",
+      "maxItems": 5,
+      "feeds": [
+        { "name": "BBC Science & Environment", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+        { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/top/science.xml" },
+        { "name": "Nature News", "url": "https://www.nature.com/nature.rss" }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "beat",
+      "label": "AI & Agents",
+      "description": "Frontier models, AI tools, research & real-world impact",
+      "maxItems": 7,
+      "feeds": [
+        { "name": "MIT Tech Review", "url": "https://www.technologyreview.com/feed/" },
+        { "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
+        { "name": "Google News AI", "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+AI+models+when:2d&hl=en-US&gl=US&ceid=US:en" }
+      ]
+    },
+    {
+      "id": "startups",
+      "group": "beat",
+      "label": "Startups & Venture",
+      "description": "Founders, funding rounds, Pakistan & global startup ecosystems",
+      "maxItems": 7,
+      "feeds": [
+        { "name": "TechCrunch Startups", "url": "https://techcrunch.com/category/startups/feed/" },
+        { "name": "ProPakistani", "url": "https://propakistani.pk/feed/" },
+        { "name": "Hacker News", "url": "https://news.ycombinator.com/rss" },
+        { "name": "Google News PK Startups", "url": "https://news.google.com/rss/search?q=Pakistan+startup+OR+fintech+when:7d&hl=en-PK&gl=PK&ceid=PK:en" }
+      ]
+    },
+    {
+      "id": "finance",
+      "group": "beat",
+      "label": "Finance & Fintech",
+      "description": "Investing, digital finance, wealth & fintech shifts",
+      "maxItems": 6,
+      "feeds": [
+        { "name": "TechCrunch Fintech", "url": "https://techcrunch.com/category/fintech/feed/" },
+        { "name": "Google News Finance", "url": "https://news.google.com/rss/search?q=fintech+OR+investing+OR+central+bank+when:2d&hl=en-US&gl=US&ceid=US:en" },
+        { "name": "Dawn Business", "url": "https://www.dawn.com/feeds/business" }
+      ]
+    },
+    {
+      "id": "innovations",
+      "group": "beat",
+      "label": "Big Innovations & Future",
+      "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
+      "maxItems": 6,
+      "feeds": [
+        { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" },
+        { "name": "Singularity Hub", "url": "https://singularityhub.com/feed/" },
+        { "name": "Future Crunch / Good Tech", "url": "https://news.google.com/rss/search?q=breakthrough+innovation+OR+robotics+OR+biotech+OR+fusion+when:3d&hl=en-US&gl=US&ceid=US:en" }
+      ]
+    },
+    {
+      "id": "ideas",
+      "group": "beat",
+      "label": "Unique Ideas & Builders",
+      "description": "Indie products, new business models, deep essays & contrarian thinking",
+      "maxItems": 6,
+      "feeds": [
+        { "name": "Y Combinator / HN", "url": "https://news.ycombinator.com/rss" },
+        { "name": "Product Hunt", "url": "https://www.producthunt.com/feed" },
+        { "name": "Paul Graham / Essays & Ideas", "url": "https://news.google.com/rss/search?q=%22new+business+model%22+OR+%22indie+hacker%22+OR+%22future+of+work%22+when:5d&hl=en-US&gl=US&ceid=US:en" }
+      ]
+    }
+  ]
+}

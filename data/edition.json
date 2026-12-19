@@ -1,0 +1,991 @@
+{
+  "title": "The Daily Signal",
+  "generatedAt": "2026-12-19T11:31:26.633091+05:00",
+  "dateLabel": "Saturday, December 19, 2026",
+  "timeLabel": "11:31 AM PKT",
+  "editionPeriod": "Morning Edition",
+  "summarizerMode": "rss-excerpt",
+  "executiveBrief": [
+    {
+      "tag": "Pakistan",
+      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+      "detail": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com 'Riyadh is safe, otherwise I wouldn't be here': Desp",
+      "storyId": "85b8719c04e7"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "detail": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "storyId": "ca85667d92c1"
+    },
+    {
+      "tag": "AI & Tech",
+      "headline": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
+      "detail": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes Nature",
+      "storyId": "0e0f68a94dc5"
+    },
+    {
+      "tag": "Startups & Ideas",
+      "headline": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
+      "detail": "Omoda and Jaecoo Pakistan has introduced the Jaecoo J6T REEV, bringing the brand’s first range-extended electric vehicle (REEV) to the … Read More",
+      "storyId": "920da65c9e5e"
+    }
+  ],
+  "spotlight": {
+    "storyId": "920da65c9e5e",
+    "title": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
+    "whatItIs": "Omoda and Jaecoo Pakistan has introduced the Jaecoo J6T REEV, bringing the brand’s first range-extended electric vehicle (REEV) to the … Read More",
+    "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
+    "url": "https://propakistani.pk/2026/12/19/jaecoo-j6t-reev-unveiled-in-pakistan-specs-features-range/",
+    "source": "ProPakistani"
+  },
+  "sections": [
+    {
+      "id": "pakistan",
+      "group": "main",
+      "label": "Pakistan",
+      "description": "National news, policy, economy & major developments",
+      "count": 8
+    },
+    {
+      "id": "world",
+      "group": "main",
+      "label": "World & Geopolitics",
+      "description": "Major global headlines & international affairs",
+      "count": 7
+    },
+    {
+      "id": "business",
+      "group": "main",
+      "label": "Economy & Markets",
+      "description": "Global business, macroeconomics, markets & trade",
+      "count": 6
+    },
+    {
+      "id": "science",
+      "group": "main",
+      "label": "Science, Health & Climate",
+      "description": "Major scientific discoveries, health & energy",
+      "count": 5
+    },
+    {
+      "id": "ai",
+      "group": "beat",
+      "label": "AI & Agents",
+      "description": "Frontier models, AI tools, research & real-world impact",
+      "count": 7
+    },
+    {
+      "id": "startups",
+      "group": "beat",
+      "label": "Startups & Venture",
+      "description": "Founders, funding rounds, Pakistan & global startup ecosystems",
+      "count": 7
+    },
+    {
+      "id": "finance",
+      "group": "beat",
+      "label": "Finance & Fintech",
+      "description": "Investing, digital finance, wealth & fintech shifts",
+      "count": 6
+    },
+    {
+      "id": "innovations",
+      "group": "beat",
+      "label": "Big Innovations & Future",
+      "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
+      "count": 6
+    },
+    {
+      "id": "ideas",
+      "group": "beat",
+      "label": "Unique Ideas & Builders",
+      "description": "Indie products, new business models, deep essays & contrarian thinking",
+      "count": 6
+    }
+  ],
+  "stories": [
+    {
+      "id": "85b8719c04e7",
+      "sectionId": "pakistan",
+      "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+      "url": "https://tribune.com.pk/story/2646345/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia",
+      "source": "The Express Tribune",
+      "publishedAt": "2026-12-18T23:46:03+00:00",
+      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com 'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital Le Monde.fr Houthi drones, missiles launched toward Saudi Arabia intercepted, coalition says Arab News Yemen’s Houthis report Saudi strike on power station in Al Hudaydah province The Express Tribune",
+      "coveredBy": [
+        {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2646345/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia"
+        },
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "26275ad0a9f1",
+      "sectionId": "pakistan",
+      "title": "JUI-F demands govt report on Fazl detention",
+      "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention",
+      "source": "The Express Tribune",
+      "publishedAt": "2026-12-18T17:41:20+00:00",
+      "summary": "ISLAMABAD: The Senate session on Friday turned into a protest over the alleged detention of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman, with party senators calling on the government to submit a report about the JUI-F chief’s “house arrest”. The party has consistently claimed that Fazl has remained detained at his residence in Multan since Nov 30, while government functionaries have denied the detention, with Parliamentary Affairs Minister Tariq Fazal Chaudhry maintaining earlier this month that the JUI-F chief was at his son’s residence of his own free will and was free to attend the National Assembly sessions. Raising the matter in the House, Senator Maulana Attaur Rehman claimed the JUI-F chief had been detained at his house for a long time while also drawing attention to his absence from NA sessions. He requested the speaker to ask the government about the JUI-F chi",
+      "coveredBy": [
+        {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt"
+        }
+      ]
+    },
+    {
+      "id": "7ff1d5b56224",
+      "sectionId": "pakistan",
+      "title": "US approves $6bn in arms sales to Israel",
+      "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T06:14:14+00:00",
+      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic for new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and Sy",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+        }
+      ]
+    },
+    {
+      "id": "18ed508046bc",
+      "sectionId": "pakistan",
+      "title": "Lahore once again ranks as world's most polluted major city as AQI crosses 400",
+      "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T05:23:40+00:00",
+      "summary": "LAHORE: Lahore was ranked the second most polluted major city in the world on Saturday morning, with an Air Quality Index (AQI) reading of 368, as diesel generators used by commercial buildings, offices and businesses during power outages added to air pollution, raising questions about the enforcement of government measures to control emissions from backup power systems. According to real-time data released by Swiss air quality monitoring organisation IQAir , Lahore recorded an AQI of 368 between 8am and 9am on Dec 19, behind Kabul, which topped the global ranking with a reading of 1,177. Dhaka ranked third with 282, Delhi fourth with 234 and Kolkata fifth with 216. The air quality graph for Lahore showed the AQI reaching 417 between 7am and 8am, placing it in the hazardous category. The situation was also reflected in readings from monitoring stations across Lahore. Baoo Wala recorded a",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400"
+        }
+      ]
+    },
+    {
+      "id": "d3421c80e782",
+      "sectionId": "pakistan",
+      "title": "France faces fresh protests amid Christmas shopping rush",
+      "url": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T04:48:31+00:00",
+      "summary": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the authorities’ handling of cost-of-living protests that spiralled into riots on October 17, Interior Minister Laurent Nuñez said 70,000 officers would be deployed nationwide for the new demonstrations. He criticised what he called organisers’ “insurrectionist” tone. France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron. Students, unions and the grassroots Yellow Vests movement have all been protesting. While the demonstrations have been largely peaceful, there have at times been clashes with police or vandalism on their sidelines. The worst incidents were on October 17, when parti",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush"
+        }
+      ]
+    },
+    {
+      "id": "cd493f910de0",
+      "sectionId": "pakistan",
+      "title": "Karachi tops Sindh cities in air pollution due to traffic, Sindh Assembly told",
+      "url": "https://www.dawn.com/news/2052235/karachi-tops-sindh-cities-in-air-pollution-due-to-traffic-sindh-assembly-told",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T04:21:36+00:00",
+      "summary": "• CM’s aide says the metropolis needs ‘at least 15 to 16’ air quality monitoring stations, but has only two to assess pollution • Sepa working in Karachi, Hyderabad and Sukkur; efforts under way to expand to other cities, lawmakers told • House urges Sindh govt to contact Balochistan for release of fishermen held there • Debate on pollution-related diseases next week KARACHI: The Sindh Assembly was informed on Friday that the problem of air pollution is highest in Karachi, followed by Hyderabad and Sukkur because of heavy traffic. Furnishing replies to the lawmakers’ written and verbal queries during Question Hour on the climate change and coastal development department, Chief Minister’s Adviser Dost Mohammad Rahimo said that apart from the three major cities, traffic-related air pollution was not very high in other cities, though industrial activity in rural areas could cause problems. ",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052235/karachi-tops-sindh-cities-in-air-pollution-due-to-traffic-sindh-assembly-told"
+        }
+      ]
+    },
+    {
+      "id": "071015d9a23a",
+      "sectionId": "pakistan",
+      "title": "Six more held over e-scooty misuse in Lahore",
+      "url": "https://www.dawn.com/news/2052195/six-more-held-over-e-scooty-misuse-in-lahore",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T04:09:59+00:00",
+      "summary": "LAHORE: Police have taken six more youngsters into custody as part of an ongoing crackdown on those performing stunts on e-scooties meant for public use. Those detained in the latest action by Naseerabad police include Samal Yousaf, Asif, Binyamin, Samuel Patras, Mika Taj, and Shalom Ashfaq. Earlier, police had detained three youths in Iqbal Town, two in Ghalib Market, and four in the Cantonment Division, bringing the total number of arrests made so far in this regard to 15. According to the spokesperson for the Lahore operations wing deputy inspector general (DIG) of police, stern warnings had been issued to snub those misusing the facility provided by the Punjab government in collaboration with a private partner to ease people’s mobility. DIG Faisal Kamran said that misusing public resources and endangering citizens’ lives on highways will not be tolerated. He added that e-scooty is a ",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052195/six-more-held-over-e-scooty-misuse-in-lahore"
+        }
+      ]
+    },
+    {
+      "id": "fdd5ec337f33",
+      "sectionId": "pakistan",
+      "title": "Pakistani farmer shot dead by Indian Border Security Force in Kasur village",
+      "url": "https://www.dawn.com/news/2052196/pakistani-farmer-shot-dead-by-indian-border-security-force-in-kasur-village",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T04:07:37+00:00",
+      "summary": "KASUR: Yet another unarmed Pakistani citizen was shot dead by India’s Border Security Force (BSF) on Friday at Nagar village in Ganda Singh police station limits. According to locals and the police, Muhammad Aslam was working in his fields as per his daily routine when Indian BSF personnel opened indiscriminate fire, leaving him dead instantly. According to Indian media and BSF claims, the victim, along with others attempted to infiltrate the Indian territory, and was shot dead. However, Kasur police rejected these claims, saying that during the preliminary investigations, no evidence of any attempt to infiltrate the Indian territory was found. Quoting locals, the police said no exchange of fire between the victim and the BSF personnel ever occurred. The police also rejected the Indian claim of the presence of several other persons at the shooting scene, saying they found no other footpr",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052196/pakistani-farmer-shot-dead-by-indian-border-security-force-in-kasur-village"
+        }
+      ]
+    },
+    {
+      "id": "ca85667d92c1",
+      "sectionId": "world",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T05:13:33+00:00",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "608b0fc128af",
+      "sectionId": "world",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T04:47:47+00:00",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "d6739f273eaa",
+      "sectionId": "world",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T03:33:24+00:00",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "34139525e8ee",
+      "sectionId": "world",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T03:10:23+00:00",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "f72d0b585bfc",
+      "sectionId": "world",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T01:58:10+00:00",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "ac6a99ff1e8c",
+      "sectionId": "world",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T00:33:50+00:00",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "b95c99697efc",
+      "sectionId": "world",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T00:28:59+00:00",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "804259151acd",
+      "sectionId": "business",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-19T06:00:01+00:00",
+      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+        }
+      ]
+    },
+    {
+      "id": "1746108b0852",
+      "sectionId": "business",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-19T04:28:46+00:00",
+      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        }
+      ]
+    },
+    {
+      "id": "644a53ba3417",
+      "sectionId": "business",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+      "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-18T23:42:32+00:00",
+      "summary": "Prosecutors recommended a life sentence, and Mangione's lawyers asked for no more than 25 years in prison.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+        }
+      ]
+    },
+    {
+      "id": "058b5ac95c54",
+      "sectionId": "business",
+      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-18T23:14:06+00:00",
+      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
+        }
+      ]
+    },
+    {
+      "id": "6ddd5e76281f",
+      "sectionId": "business",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-18T22:43:03+00:00",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        }
+      ]
+    },
+    {
+      "id": "ba91309f7378",
+      "sectionId": "business",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-18T22:13:40+00:00",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        }
+      ]
+    },
+    {
+      "id": "6114a6bf3cfc",
+      "sectionId": "science",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-19T04:11:40+00:00",
+      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+      "coveredBy": [
+        {
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+        }
+      ]
+    },
+    {
+      "id": "3b8f28e33ad0",
+      "sectionId": "science",
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-19T02:35:19+00:00",
+      "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "coveredBy": [
+        {
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+        }
+      ]
+    },
+    {
+      "id": "3d8f517de331",
+      "sectionId": "science",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-19T01:58:10+00:00",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "96a07ba9397c",
+      "sectionId": "science",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-18T17:01:26+00:00",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "c916d49be0da",
+      "sectionId": "science",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-18T12:40:54+00:00",
+      "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+      "coveredBy": [
+        {
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+        }
+      ]
+    },
+    {
+      "id": "0e0f68a94dc5",
+      "sectionId": "ai",
+      "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
+      "source": "Nature",
+      "publishedAt": "2026-12-19T04:38:57+00:00",
+      "summary": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes Nature",
+      "coveredBy": [
+        {
+          "source": "Nature",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0832d50af4a9",
+      "sectionId": "ai",
+      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-19T00:17:00+00:00",
+      "summary": "Foundation Friday: Google, OpenAI and Meta release new AI models SiliconANGLE",
+      "coveredBy": [
+        {
+          "source": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b4accc802f9c",
+      "sectionId": "ai",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "coveredBy": [
+        {
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ]
+    },
+    {
+      "id": "55e84521a50c",
+      "sectionId": "ai",
+      "title": "AI Interpretability Goodfire Raises 200 Million",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckp5VWtNRVBTQWJuOG1jQjV3Mlc1dnRwTVJQbzZsb2d6OFVkREw4QWZ3elhJcWZkUTZXOVAwWlhYVDliV1pxQk9JTmhjMnhyb0l0OFdxYURLOS1zdEpuNHZaX0xxOWltMUZ2dUg2SGx0dGFHSXRuS2N0NmphZlFTQ0x5c0pkNHMx?oc=5",
+      "source": "App Developer Magazine",
+      "publishedAt": "2026-12-18T23:00:26+00:00",
+      "summary": "AI Interpretability Goodfire Raises 200 Million App Developer Magazine",
+      "coveredBy": [
+        {
+          "source": "App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckp5VWtNRVBTQWJuOG1jQjV3Mlc1dnRwTVJQbzZsb2d6OFVkREw4QWZ3elhJcWZkUTZXOVAwWlhYVDliV1pxQk9JTmhjMnhyb0l0OFdxYURLOS1zdEpuNHZaX0xxOWltMUZ2dUg2SGx0dGFHSXRuS2N0NmphZlFTQ0x5c0pkNHMx?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ddc5bfcea823",
+      "sectionId": "ai",
+      "title": "A new AI-based multispectral imaging method improves apple defect classification",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14eS1KNnVWU2xDdXhORGZNbEN3Uk5ZVy1KOVNNSF9CYmxueXh3ZzJKbExSSzBYb1NsQ1pweldxTlJpWnhqQWI4Qy03ejlMRU9xLW9yZ1R6TmVrTkR1?oc=5",
+      "source": "EurekAlert!",
+      "publishedAt": "2026-12-18T22:42:54+00:00",
+      "summary": "A new AI-based multispectral imaging method improves apple defect classification EurekAlert!",
+      "coveredBy": [
+        {
+          "source": "EurekAlert!",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14eS1KNnVWU2xDdXhORGZNbEN3Uk5ZVy1KOVNNSF9CYmxueXh3ZzJKbExSSzBYb1NsQ1pweldxTlJpWnhqQWI4Qy03ejlMRU9xLW9yZ1R6TmVrTkR1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "06dba6a4b0f7",
+      "sectionId": "ai",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T22:37:33+00:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "coveredBy": [
+        {
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        }
+      ]
+    },
+    {
+      "id": "89650b60e89b",
+      "sectionId": "ai",
+      "title": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16ZnctRXNMRjRpQW5ZZFBlbUN6U1lOcG1nakNHdVBaSnN1c2dMT2tzSVE2ZlVCenlCeTdaclJrSS1UN0ZFOGZrS0U2bmtBRjlNY1hOUm5GODF4SWtJUUtlVC16SEJkQ21vNU95UkM1UFpySXVLcFZF?oc=5",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-18T21:45:00+00:00",
+      "summary": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq Newsweek",
+      "coveredBy": [
+        {
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16ZnctRXNMRjRpQW5ZZFBlbUN6U1lOcG1nakNHdVBaSnN1c2dMT2tzSVE2ZlVCenlCeTdaclJrSS1UN0ZFOGZrS0U2bmtBRjlNY1hOUm5GODF4SWtJUUtlVC16SEJkQ21vNU95UkM1UFpySXVLcFZF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "920da65c9e5e",
+      "sectionId": "startups",
+      "title": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
+      "url": "https://propakistani.pk/2026/12/19/jaecoo-j6t-reev-unveiled-in-pakistan-specs-features-range/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T05:59:14+00:00",
+      "summary": "Omoda and Jaecoo Pakistan has introduced the Jaecoo J6T REEV, bringing the brand’s first range-extended electric vehicle (REEV) to the … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/jaecoo-j6t-reev-unveiled-in-pakistan-specs-features-range/"
+        }
+      ]
+    },
+    {
+      "id": "80905670fb76",
+      "sectionId": "startups",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TechCrunch Startups",
+      "publishedAt": "2026-12-18T19:29:10+00:00",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "coveredBy": [
+        {
+          "source": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+        }
+      ]
+    },
+    {
+      "id": "6fc0939078ab",
+      "sectionId": "startups",
+      "title": "IMF Thinks Pakistanis Earning Rs. 33,000 Per Month Can Be Taxed",
+      "url": "https://propakistani.pk/2026/12/18/imf-thinks-pakistanis-earning-rs-33000-per-month-can-be-taxed/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-18T18:41:18+00:00",
+      "summary": "The International Monetary Fund (IMF) has lightly suggested a scenario in which Pakistan’s annual income tax threshold is reduced to … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/imf-thinks-pakistanis-earning-rs-33000-per-month-can-be-taxed/"
+        }
+      ]
+    },
+    {
+      "id": "4a8065289e5e",
+      "sectionId": "startups",
+      "title": "NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector",
+      "url": "https://propakistani.pk/2026/12/18/nust-appoints-lt-gen-r-engr-kashif-nazir-as-rector/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-18T17:49:35+00:00",
+      "summary": "The National University of Sciences and Technology (NUST) has appointed Lt Gen (R) Engr Kashif Nazir as its new Rector. … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/nust-appoints-lt-gen-r-engr-kashif-nazir-as-rector/"
+        }
+      ]
+    },
+    {
+      "id": "1e67905a49d6",
+      "sectionId": "startups",
+      "title": "IMF Calls for Gradual Removal of Withholding Taxes",
+      "url": "https://propakistani.pk/2026/12/18/imf-calls-for-gradual-removal-of-withholding-taxes/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-18T17:32:45+00:00",
+      "summary": "The International Monetary Fund (IMF) has called for gradually phasing out withholding taxes that are not directly based on income, … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/imf-calls-for-gradual-removal-of-withholding-taxes/"
+        }
+      ]
+    },
+    {
+      "id": "167067fee66a",
+      "sectionId": "startups",
+      "title": "Fuel Prices Stable",
+      "url": "https://propakistani.pk/2026/12/18/fuel-prices-stable/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-18T17:16:29+00:00",
+      "summary": "The government has decided to keep the prices of high-speed diesel at Rs. 314 and petrol at Rs. 301 per … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/fuel-prices-stable/"
+        }
+      ]
+    },
+    {
+      "id": "63a765d593f6",
+      "sectionId": "startups",
+      "title": "IMF Says Pakistan’s Salaried Class Pays All the Taxes And Others Don’t",
+      "url": "https://propakistani.pk/2026/12/18/imf-says-pakistans-salaried-class-pays-all-the-taxes-and-others-dont/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-18T17:05:22+00:00",
+      "summary": "The International Monetary Fund (IMF) has urged Pakistan to expand its tax base by bringing more retailers, self-employed individuals and … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/18/imf-says-pakistans-salaried-class-pays-all-the-taxes-and-others-dont/"
+        }
+      ]
+    },
+    {
+      "id": "45f0172e1e37",
+      "sectionId": "finance",
+      "title": "Colombia central bank unexpectedly raises interest rate to 12.5%",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DOVpYNEtBNzV0QlRFZXJUM3FHRVhWQ1R6RVU5VXFqek11NV8xMG41U0Q5QkpoeWRrYzV1M3JNRkR6dmZ0MHUxZVMtelhmWXVMZlVNbVNHajZUcmNhS2dBdF93SGpRZ2lYS2lMVTRkcGJlU3M3VkF0STdhaE1MZw?oc=5",
+      "source": "Lexington Herald Leader",
+      "publishedAt": "2026-12-18T19:00:08+00:00",
+      "summary": "Colombia central bank unexpectedly raises interest rate to 12.5% Lexington Herald Leader",
+      "coveredBy": [
+        {
+          "source": "Lexington Herald Leader",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DOVpYNEtBNzV0QlRFZXJUM3FHRVhWQ1R6RVU5VXFqek11NV8xMG41U0Q5QkpoeWRrYzV1M3JNRkR6dmZ0MHUxZVMtelhmWXVMZlVNbVNHajZUcmNhS2dBdF93SGpRZ2lYS2lMVTRkcGJlU3M3VkF0STdhaE1MZw?oc=5"
+        },
+        {
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5fd564030ef8",
+      "sectionId": "finance",
+      "title": "Central Banks End 2026 Treading Carefully",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTBsX1lpUlRUaUpCaWtjWTh6cG5DMzN6dDhkZ1hKdG1MT1VhdzA5MVlEaFB1TlBrUXRfQzRmQ1NCVk05VkhQblNpYXVqbW9TREpsOU9fSXRnRzFTYjVYM3A0dlFOS2tfUjhKWF9QMENYOVVIVm9zN3YzcEtIZFBpc0wxSXpYcHdqcEJDSndwY0FuMGItUU5KaGlLQQ?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-19T06:18:54+00:00",
+      "summary": "Central Banks End 2026 Treading Carefully Bloomberg",
+      "coveredBy": [
+        {
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTBsX1lpUlRUaUpCaWtjWTh6cG5DMzN6dDhkZ1hKdG1MT1VhdzA5MVlEaFB1TlBrUXRfQzRmQ1NCVk05VkhQblNpYXVqbW9TREpsOU9fSXRnRzFTYjVYM3A0dlFOS2tfUjhKWF9QMENYOVVIVm9zN3YzcEtIZFBpc0wxSXpYcHdqcEJDSndwY0FuMGItUU5KaGlLQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea664d9ad030",
+      "sectionId": "finance",
+      "title": "Rate Hike Momentum Propels Central Banks Into 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-19T05:05:21+00:00",
+      "summary": "Rate Hike Momentum Propels Central Banks Into 2027 Bloomberg",
+      "coveredBy": [
+        {
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "06b4fb3d1b4e",
+      "sectionId": "finance",
+      "title": "Pakistan agrees to five new IMF benchmarks",
+      "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-19T03:52:06+00:00",
+      "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Power Deve­lopment Auth­ority (Wapda) and other state-owned enterprises (SOEs). The government has also committed to ensuring full cost recovery in electricity and gas tariffs in January and February, respectively, while providing targeted subsidies to affected households thro­ugh the Benazir Income Support Pro­gramme (BISP). In this regard, the Oil and Gas Regulatory Authority (Ogra) on Fri­day asked the government to maintain existing gas prices despite identifying savings of around Rs82 billion. It recommended that the savings be adjusted against past arrears. The governmen",
+      "coveredBy": [
+        {
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "c634c61ebaee",
+      "sectionId": "finance",
+      "title": "Pakistan’s freelance economy brings in nearly $1bn in five months",
+      "url": "https://www.dawn.com/news/2052316/pakistans-freelance-economy-brings-in-nearly-1bn-in-five-months",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-19T02:40:40+00:00",
+      "summary": "In this photograph taken on May 24, 2019, People work at their stations at the National Incubation Centre (NIC), a start-up incubator, in Lahore. — AFP/File",
+      "coveredBy": [
+        {
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2052316/pakistans-freelance-economy-brings-in-nearly-1bn-in-five-months"
+        }
+      ]
+    },
+    {
+      "id": "3a7291f86bdf",
+      "sectionId": "finance",
+      "title": "Flour prices stay elevated despite wheat imports",
+      "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-19T02:36:44+00:00",
+      "summary": "KARACHI: The import of 387,299 tonnes of wheat worth $136 million in the October-November period has failed to provide any relief to the masses, as prices of various flour varieties have remained unchanged. According to data from the Pakistan Bureau of Sta­t­istics (PBS), the country imported 51,000 tonnes ($18m) in October and 336,299 tonnes ($118m) in November. The average per-tonne import cost was $351.66. The rate of fine flour remains at Rs200 per kg, while flour No 2.5 costs Rs180 per kg. High-quality Chakki flour sells at Rs200-220 per kg. Branded flour manufacturers are causing havoc for consumers, as their 5kg fine and chakki flour bags are available at Rs1,050 and Rs1,030. However, buyers complain about the low quality of the flour. Stakeholders say despite 387,299 tonnes of wheat imports, flour prices remain Rs180-200 per kg Market stakeholders have been urging the government ",
+      "coveredBy": [
+        {
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports"
+        }
+      ]
+    },
+    {
+      "id": "9ee2b02ce94c",
+      "sectionId": "innovations",
+      "title": "🧠 What AI training reveals about problem solving - Buttondown",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T04:51:18+00:00",
+      "summary": "🧠 What AI training reveals about problem solving Buttondown",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "70026c676d16",
+      "sectionId": "innovations",
+      "title": "Why Incremental Innovation Isn’t the Enemy - System1 Group",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93ekVtTkl3LVlObVRTQ3EwWmRHMHZDOTZubzZicUtvZnN3NUE5ajhKVFZuMzhPWDJSSnlqdDlqV2k4RGRrX05GVTdnRTNSU0t3NHF2N00wRUJxLWM4QTJVRU5hUjc0cGtJMHhRQWV1WlN3aWtvZ1pJUERxUQ?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T03:10:47+00:00",
+      "summary": "Why Incremental Innovation Isn’t the Enemy System1 Group",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93ekVtTkl3LVlObVRTQ3EwWmRHMHZDOTZubzZicUtvZnN3NUE5ajhKVFZuMzhPWDJSSnlqdDlqV2k4RGRrX05GVTdnRTNSU0t3NHF2N00wRUJxLWM4QTJVRU5hUjc0cGtJMHhRQWV1WlN3aWtvZ1pJUERxUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7c40af305c8a",
+      "sectionId": "innovations",
+      "title": "Perfecting job positions: A breakthrough in organizational management innovation. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0gyMGpJR2ZXaEhwREtPQmZxNjdjOFhDWWZUVHVUUGdqNXpQa0xWZmFsdzVCaThWT2RZY2QwelNJeGthZTItSVB4d1BCUUN0bGpBdFJuLTBzSmR6aHBabnVLcE1jN1Zwdmd2VGN0aUVTYXJaZWRoV3ZJRi1NTUlPbVFNQmFsc1oyWmprbG82YnJuQWxh?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T00:53:08+00:00",
+      "summary": "Perfecting job positions: A breakthrough in organizational management innovation. Vietnam.vn",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0gyMGpJR2ZXaEhwREtPQmZxNjdjOFhDWWZUVHVUUGdqNXpQa0xWZmFsdzVCaThWT2RZY2QwelNJeGthZTItSVB4d1BCUUN0bGpBdFJuLTBzSmR6aHBabnVLcE1jN1Zwdmd2VGN0aUVTYXJaZWRoV3ZJRi1NTUlPbVFNQmFsc1oyWmprbG82YnJuQWxh?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "07fdb24d8bd4",
+      "sectionId": "innovations",
+      "title": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer - KING5.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T00:32:00+00:00",
+      "summary": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer KING5.com",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0f209f5f56e8",
+      "sectionId": "innovations",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-18T23:23:02+00:00",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "coveredBy": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        }
+      ]
+    },
+    {
+      "id": "085acc6c84e3",
+      "sectionId": "innovations",
+      "title": "New fusion breakthrough could deliver 1,000 times its input energy - New Atlas",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVpVeFU2MU4yTENuOFR0ZGh3dHBtRndBNTFhYXdsQjZLSklpbnROY21DNjJRQkQ2bEF4MUd0Q2RzZnBxZ254Z3Y0bWpQc2hTdHlEQmRVd0huWWRibF9QT2gwaWFtQm9rd2pCZlpkaEs1T3lIbzZmY3hVbExsUHEya1RZNA?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-18T23:13:57+00:00",
+      "summary": "New fusion breakthrough could deliver 1,000 times its input energy New Atlas",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVpVeFU2MU4yTENuOFR0ZGh3dHBtRndBNTFhYXdsQjZLSklpbnROY21DNjJRQkQ2bEF4MUd0Q2RzZnBxZ254Z3Y0bWpQc2hTdHlEQmRVd0huWWRibF9QT2gwaWFtQm9rd2pCZlpkaEs1T3lIbzZmY3hVbExsUHEya1RZNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3ebd5e15e614",
+      "sectionId": "ideas",
+      "title": "New Business Model: Mud Creek Dairy And Livestock selling dairy operation, continuing livestock production - Post Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpoN0FPSEwzMGlRU3R4QnR4SlgtVC1SRHZuZEF1YW5vcTVaSWlOWV9UYmdUNi1IaDJvbktYT1dieTBCTGtGZkgzWnB2cTZraFJaNnZrYWtpUnJlcmJta2RGLXI3SGRpQ29XVTU2cUJVa2U1dDVVY3dQQ0tOa1c2ZE1UZDVuZXV3dHNWbXdQOHNaTFJqVmlVUEdMbElVa0d3MjE4cmtIYnBMeHVRaXduS1J3SWFCMWNfbUV1VlYzV1JxQUJENk44S1gzWFNuUlRrc1F3X2FUbGpnZ3k4aURDMXBnYnVuVTlLMmJ5eXUtbVA?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-19T05:28:31+00:00",
+      "summary": "New Business Model: Mud Creek Dairy And Livestock selling dairy operation, continuing livestock production Post Journal",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpoN0FPSEwzMGlRU3R4QnR4SlgtVC1SRHZuZEF1YW5vcTVaSWlOWV9UYmdUNi1IaDJvbktYT1dieTBCTGtGZkgzWnB2cTZraFJaNnZrYWtpUnJlcmJta2RGLXI3SGRpQ29XVTU2cUJVa2U1dDVVY3dQQ0tOa1c2ZE1UZDVuZXV3dHNWbXdQOHNaTFJqVmlVUEdMbElVa0d3MjE4cmtIYnBMeHVRaXduS1J3SWFCMWNfbUV1VlYzV1JxQUJENk44S1gzWFNuUlRrc1F3X2FUbGpnZ3k4aURDMXBnYnVuVTlLMmJ5eXUtbVA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1ffb0deecdd0",
+      "sectionId": "ideas",
+      "title": "The Future of Work in an AI-Dominated World - Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEFlMmU2aUxaUDhBMGZqeVM0eC1ocUpZZ1JKTHZQemxDU3NMa3hwYTVYWnBxTFdSbnpmbTJxbmRoZGwtb0JKT18yRzR1MXVYRVpJMXYyRXpQbFdiT1daNnktZVhwd3hKMHFDM2h3QkFXbERuRHNjQ1ZjU3JPZVBmZGhDZHhLRjlaX19vMkc5a3BITlNfZ014TkxNSXk0czlEUXc?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-19T04:52:30+00:00",
+      "summary": "The Future of Work in an AI-Dominated World Hamro Patro",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEFlMmU2aUxaUDhBMGZqeVM0eC1ocUpZZ1JKTHZQemxDU3NMa3hwYTVYWnBxTFdSbnpmbTJxbmRoZGwtb0JKT18yRzR1MXVYRVpJMXYyRXpQbFdiT1daNnktZVhwd3hKMHFDM2h3QkFXbERuRHNjQ1ZjU3JPZVBmZGhDZHhLRjlaX19vMkc5a3BITlNfZ014TkxNSXk0czlEUXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cb9f2ba06910",
+      "sectionId": "ideas",
+      "title": "IMCO Examines Mexico’s Future of Work - MEXICONOW",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX205MHJZcFJyajU0aDlxUVkxRGktZ0dMSVF5Ym1vbkVsS29ROTBSak0yTGNpa3R3Mi1KTlFGaHVMRFQ4YXFIZmZ5eTFLT3ZEZE15TXhrMGw4VndIMnBLZUhWd0ZsYWlEMnJaSg?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-18T22:33:59+00:00",
+      "summary": "IMCO Examines Mexico’s Future of Work MEXICONOW",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX205MHJZcFJyajU0aDlxUVkxRGktZ0dMSVF5Ym1vbkVsS29ROTBSak0yTGNpa3R3Mi1KTlFGaHVMRFQ4YXFIZmZ5eTFLT3ZEZE15TXhrMGw4VndIMnBLZUhWd0ZsYWlEMnJaSg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "907fee137ace",
+      "sectionId": "ideas",
+      "title": "The Future of Work: What Will Humans Do When AI and Robots Generate Endless Wealth? - Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVFIbUJNbnd6MV9PVWlXQ3hfRV9fTjg4dW5zSXQzY2VtRHhKZ1VET2lyQ19lRzNRWDRVZjhWLTViZ3FqcHcxSVB6ajk2TG1hY1BObWJQNUZVOGNnaGxHcjNhemN2TGFNWUlzbWJiTWNRVE4teFFZRUE0X2RObzVfZ0lIQ0ZKd3Y1MWlPRkhEaV9XWjJpUTVKU0tYeDUxLW4zNzlVN2g2SFhRZw?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-18T17:39:52+00:00",
+      "summary": "The Future of Work: What Will Humans Do When AI and Robots Generate Endless Wealth? Tekedia",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVFIbUJNbnd6MV9PVWlXQ3hfRV9fTjg4dW5zSXQzY2VtRHhKZ1VET2lyQ19lRzNRWDRVZjhWLTViZ3FqcHcxSVB6ajk2TG1hY1BObWJQNUZVOGNnaGxHcjNhemN2TGFNWUlzbWJiTWNRVE4teFFZRUE0X2RObzVfZ0lIQ0ZKd3Y1MWlPRkhEaV9XWjJpUTVKU0tYeDUxLW4zNzlVN2g2SFhRZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ac14da233def",
+      "sectionId": "ideas",
+      "title": "Future of work: Cracking the code to careers in cyberspace - Irish Examiner",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-18T14:29:00+00:00",
+      "summary": "Future of work: Cracking the code to careers in cyberspace Irish Examiner",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b2142760a68d",
+      "sectionId": "ideas",
+      "title": "The future of work isn't human vs AI it's human with AI - People Matters - HR News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmxUUHdhWTFFVWRvR24zR1BIU01HWEVOMGNXdG1pVjNnZThzSnVtUmN3OWlZbXFSakJzeGE2X0hHcDhoMDVRdXpSeFpNcXU3Z1ZnQXpad3hreTB1ejFYTzRhbHN5eXhabGRpTlZraHd4UEctZjFNckxadjJ4em9QWTJFVVFoMXBINWpacVdkN3BxdHNKT1Fma0h4NXBLS1pzUFRMMWIxdkVhLXJqSzVJSGJhMGl3MDVW?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-18T06:22:04+00:00",
+      "summary": "The future of work isn't human vs AI it's human with AI People Matters - HR News",
+      "coveredBy": [
+        {
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmxUUHdhWTFFVWRvR24zR1BIU01HWEVOMGNXdG1pVjNnZThzSnVtUmN3OWlZbXFSakJzeGE2X0hHcDhoMDVRdXpSeFpNcXU3Z1ZnQXpad3hreTB1ejFYTzRhbHN5eXhabGRpTlZraHd4UEctZjFNckxadjJ4em9QWTJFVVFoMXBINWpacVdkN3BxdHNKT1Fma0h4NXBLS1pzUFRMMWIxdkVhLXJqSzVJSGJhMGl3MDVW?oc=5"
+        }
+      ]
+    }
+  ]
+}
