@@ -2,11 +2,16 @@ name: Daily Briefing Update
 
 on:
   schedule:
+    # 6:17 AM PKT (01:17 UTC) and 6:17 PM PKT (13:17 UTC) — off-peak minute avoids GitHub's :00 queue
     - cron: "17 1,13 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
 
 jobs:
   update-briefing:
@@ -30,5 +35,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/edition.json
-          git diff --cached --quiet || git commit -m "chore: update daily briefing"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update daily briefing"
+            git pull --rebase --autostash origin main
+            git push
+          fi
