@@ -2,8 +2,7 @@ name: Daily Briefing Update
 
 on:
   schedule:
-    # 7:00 AM PKT (02:00 UTC) and 7:00 PM PKT (14:00 UTC)
-    - cron: "0 2,14 * * *"
+    - cron: "17 1,13 * * *"
   workflow_dispatch:
 
 permissions:
