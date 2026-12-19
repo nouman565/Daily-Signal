@@ -23,6 +23,7 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
@@ -32,7 +33,7 @@ CONFIG_PATH = ROOT_DIR / "config" / "feeds.json"
 OUTPUT_PATH = ROOT_DIR / "data" / "edition.json"
 
 USER_AGENT = "TheDailySignal/1.0 (+https://github.com/daily-signal)"
-REQUEST_TIMEOUT = 15
+REQUEST_TIMEOUT = 8
 
 STOPWORDS = {
     "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has",
@@ -292,7 +293,7 @@ def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | 
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=75) as resp:
+            with urllib.request.urlopen(req, timeout=25) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             text = body["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
@@ -445,12 +446,15 @@ def main() -> int:
         print(f"Fetching section: {sec['label']}...")
         raw_items: list[dict[str, Any]] = []
 
-        for feed in sec["feeds"]:
+        def _fetch_one(feed: dict[str, str]) -> tuple[str, list[dict[str, Any]]]:
             xml_bytes = fetch_url(feed["url"])
-            if xml_bytes:
-                parsed = parse_feed(xml_bytes, feed["name"])
-                raw_items.extend(parsed)
-                print(f"  + {feed['name']}: {len(parsed)} items")
+            return feed["name"], parse_feed(xml_bytes, feed["name"]) if xml_bytes else []
+
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for fname, parsed in pool.map(_fetch_one, sec["feeds"]):
+                if parsed:
+                    raw_items.extend(parsed)
+                    print(f"  + {fname}: {len(parsed)} items")
 
         clustered = cluster_and_rank(raw_items, sec_id, sec.get("maxItems", 6))
         all_stories.extend(clustered)
