@@ -1,43 +1,37 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-19T21:03:45.814468+05:00",
+  "generatedAt": "2026-12-19T21:08:00.039232+05:00",
   "dateLabel": "Saturday, December 19, 2026",
-  "timeLabel": "09:03 PM PKT",
+  "timeLabel": "09:08 PM PKT",
   "editionPeriod": "Evening Edition",
-  "summarizerMode": "ai:groq/llama-3.3-70b-versatile",
+  "summarizerMode": "ai:groq/qwen/qwen3.8-27b",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-      "detail": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com Houthis attack second power facility in space of ",
-      "storyId": "61b0c648a627"
+      "headline": "Pakistan condemns killing of civilian by BSF",
+      "detail": "Pakistan’s foreign office condemned an unprovoked BSF shooting that killed a civilian in Kasur, warning it pushes Indo‑Pak relations onto a dangerous path."
     },
     {
       "tag": "World",
-      "headline": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "detail": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-      "storyId": "f162c694bf44"
+      "headline": "Israeli strike kills two in southern Lebanon as UN peacekeepers prepare to leave",
+      "detail": "An Israeli airstrike in southern Lebanon killed two people, coinciding with the planned withdrawal of UN peacekeepers from the region, heightening regional tensions."
     },
     {
-      "tag": "AI & Tech",
-      "headline": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-      "detail": "Anthropic Restricts Claude’s AI Research Capabilities Over Fears Of Uncontrolled Development Arise News",
-      "storyId": "7da1d9d29522"
+      "tag": "AI",
+      "headline": "Anthropic adds new safeguards to Claude model",
+      "detail": "Anthropic announced expanded safety controls on its Claude AI, limiting research capabilities to curb uncontrolled AI development amid growing industry concerns."
     },
     {
-      "tag": "Startups & Ideas",
-      "headline": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "detail": "Comments",
-      "storyId": "97c1a9d67b83"
+      "tag": "Startup",
+      "headline": "Bootleg GTA VI runs on PC using AI tools",
+      "detail": "Fans leveraged AI‑assisted reverse engineering to port a console‑only GTA VI build to PCs, creating an unauthorized version that showcases AI’s power in game modding."
     }
   ],
   "spotlight": {
-    "storyId": "97c1a9d67b83",
-    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-    "whatItIs": "Comments",
-    "whyItMatters": "Featured from Hacker News in today's innovation & startup radar.",
-    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-    "source": "Hacker News"
+    "title": "Bootleg GTA VI PC port powered by AI",
+    "storyId": "a61c35a9396e",
+    "whatItIs": "A community‑driven project used AI tools to reverse‑engineer and run a console‑only version of GTA VI on personal computers, bypassing the lack of an official PC release.",
+    "whyItMatters": "The effort demonstrates how AI can accelerate software piracy and modding, raising questions for game publishers about security, distribution strategies, and the broader impact of AI on intellectual property."
   },
   "sections": [
     {
@@ -106,32 +100,13 @@
   ],
   "stories": [
     {
-      "id": "61b0c648a627",
-      "sectionId": "pakistan",
-      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-19T14:17:35+00:00",
-      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com Houthis attack second power facility in space of 3 days in Saudi Arabia’s Jazan region Arab News Yemen's Houthis say they targeted energy facilities across Saudi Arabia The Express Tribune Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies Al Jazeera",
-      "coveredBy": [
-        {
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646345/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia"
-        }
-      ]
-    },
-    {
       "id": "b627fd03aaa4",
       "sectionId": "pakistan",
       "title": "Pakistan condemns killing of 'civilian' by BSF",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
       "source": "The Hindu",
       "publishedAt": "2026-12-19T11:41:55+00:00",
-      "summary": "Pakistan condemns killing of 'civilian' by BSF The Hindu Pakistani farmer shot dead by Indian Border Security Force in Kasur village Dawn Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border Geo News FO condemns civilian's killing by Indian BSF, warns incidents pushing two countries down a 'dangerous path' The Express Tribune BSF kills armed Pakistani intruder in Ferozepur | Tap to know more | Inshorts Inshorts",
+      "summary": "Pakistan has condemned the killing of a civilian by the Indian Border Security Force (BSF) in Kasur, describing the incident as 'unprovoked' firing along the border. The Foreign Office warned that such incidents are pushing the two countries down a 'dangerous path,' while Indian sources claimed the BSF killed an armed Pakistani intruder in Ferozepur.",
       "coveredBy": [
         {
           "source": "The Hindu",
@@ -150,7 +125,7 @@
       "url": "https://tribune.com.pk/story/2646392/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
       "source": "The Express Tribune",
       "publishedAt": "2026-12-19T08:54:17+00:00",
-      "summary": "Luigi Mangione was sentenced on Friday to 35 years in prison on federal stalking charges related to his deadly shooting of a US health insurance executive in New York. The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathised with Mangione’s anger at the country’s for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett, who sentenced Mangione to 425 months’ imprisonment, said he had “decided to commit an unfathomable act of deep moral evil”. Mangione believed he was “striking a blow” to the health care industry by killing Thompson, she said. Thompson’s family said they were “deeply disappointed that today’s se",
+      "summary": "Luigi Mangione, 28, was sentenced to 35 years in prison on Friday for federal stalking charges related to the 2024 shooting of UnitedHealthcare CEO Brian Thompson in New York. Although he pleaded guilty to two stalking counts in August, he faces separate murder charges in state court, a case that sparked significant public sympathy in the US.",
       "coveredBy": [
         {
           "source": "The Express Tribune",
@@ -169,7 +144,7 @@
       "url": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress",
       "source": "The Express Tribune",
       "publishedAt": "2026-12-19T08:01:22+00:00",
-      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and ",
+      "summary": "The White House approved a $6 billion arms sale to Israel, bypassing congressional approval, a move condemned by US Senator Jeanne Shaheen. Despite optimism regarding new Israeli leadership following Benjamin Netanyahu's removal, Shaheen expressed concern over the delivery of 'tens of thousands of pounds' of weapons.",
       "coveredBy": [
         {
           "source": "The Express Tribune",
@@ -182,13 +157,28 @@
       ]
     },
     {
+      "id": "d10ff3853cc1",
+      "sectionId": "pakistan",
+      "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
+      "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T16:06:22+00:00",
+      "summary": "PPP Chairman Bilawal Bhutto Zardari alleged on Saturday that conspiracies are being hatched to divide Sindh, vowing that the people will stand together to prevent such plans. His remarks address growing political pressure for the creation of new administrative units, a move the governing PPP opposes.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
+        }
+      ]
+    },
+    {
       "id": "91b5fdf0d571",
       "sectionId": "pakistan",
       "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
       "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
       "source": "Dawn",
       "publishedAt": "2026-12-19T15:00:27+00:00",
-      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone. The United Nations Security Council (UNSC) has also condemned the Israeli attack, with council members calling on the UN to swiftly investigate the matter. After travelling to Israel on Friday to visit wounded Nepalese peacekeepers who were evacuated to Israel for treatment, Nepal’s Foreign Minister Shisir Khanal was in Damascus on Saturday to meet his Syrian counterpart, Asaad al-Shaibani. Nepalese Foreign Minister S",
+      "summary": "Syria and Nepal have called for an independent UN-led probe into the killing of four Nepalese peacekeepers by Israeli artillery fire in the buffer zone between Syria and the Golan Heights. The incident, which occurred on Wednesday, was the deadliest for the UN Disengagement Observer Force (UNDOF) in decades and has intensified international pressure on Israel to halt operations in southern Syria.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -203,7 +193,7 @@
       "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
       "source": "Dawn",
       "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn. Although initially planned for three months, the scheme was extended in view of public needs, benefiting around 20 million families, comprising 100m people, across the country, the spokesperson said. The spokesperson said approximately 140 million fuel tokens were utilised under the scheme. Motorcycle, rickshaw and Qingqi owners received weekly relief of Rs500, while owners of vehicles with engine capacities of up to 8",
+      "summary": "The Prime Minister’s fuel relief scheme, launched on Sept 13 to mitigate the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20. The initiative, launched on the special instructions of Prime Minister Shehbaz Sharif, has provided approximately Rs80 billion in relief to the public.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -218,7 +208,7 @@
       "url": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
       "source": "Dawn",
       "publishedAt": "2026-12-19T14:54:22+00:00",
-      "summary": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail in the £190m case, also known as the Al-Qadir Trust case . The IHC registrar’s office fixed the case before a division bench headed by Chief Justice Sardar Muhammad Sarfraz Dogar. However, an intimation from Safdar has also been submitted, stating that he is on general adjournment till the end of the winter vacation and is out of the country. The IHC has notified its winter vacation from Dec 24 to Jan 8, 2027, meaning the scheduled hearing falls just a day before the vacation begins. The same ben",
+      "summary": "The Dec 23 hearing in the £190 million corruption case before the Islamabad High Court is unlikely to proceed as lead defence counsel Barrister Salman Safdar has traveled abroad. Imran Khan, who is serving a 14-year sentence at Adiala jail for concealing Toshakhana gifts, has been imprisoned since Aug 5, 2023.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -227,17 +217,17 @@
       ]
     },
     {
-      "id": "3b389a8c6eb5",
+      "id": "ce126e775755",
       "sectionId": "pakistan",
-      "title": "Aviation body seeks policy review to protect jobs of Pakistani pilots",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1dnTWp2RkN2SVE2bEhIT1FiY2hWbjB1V0VzaTdvdDBPT3lrbkduVVRMejZ1RlR3WjNybVhJbllzRm9zcUR4OHkyVHFlMkl4aHVXdTA3dmp6bVhwVGZ1SjZXc19OMWxRallTY3NXVWNXV0xnVGdjYUt5UlA1cV95TWhfQ2JPQzFjX0FVbkhnWHVuOWJzb1BfM0xaMV9EMnZqZkJr?oc=5",
-      "source": "The Nation (Pakistan )",
-      "publishedAt": "2026-12-19T14:33:00+00:00",
-      "summary": "Aviation body seeks policy review to protect jobs of Pakistani pilots The Nation (Pakistan )",
+      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T14:03:45+00:00",
+      "summary": "The Trump administration has been accused of bypassing Congress to approve a $6 billion arms sale to Israel, with reports suggesting a larger $7 billion deal is in motion. A US congressman alleged that the administration is using the holiday period to push these weapons sales forward.",
       "coveredBy": [
         {
-          "source": "The Nation (Pakistan )",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1dnTWp2RkN2SVE2bEhIT1FiY2hWbjB1V0VzaTdvdDBPT3lrbkduVVRMejZ1RlR3WjNybVhJbllzRm9zcUR4OHkyVHFlMkl4aHVXdTA3dmp6bVhwVGZ1SjZXc19OMWxRallTY3NXVWNXV0xnVGdjYUt5UlA1cV95TWhfQ2JPQzFjX0FVbkhnWHVuOWJzb1BfM0xaMV9EMnZqZkJr?oc=5"
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5"
         }
       ]
     },
@@ -248,7 +238,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T15:45:05+00:00",
-      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+      "summary": "Two people were killed in an Israeli strike on southern Lebanon as UN peacekeepers prepare to exit the region. The attack occurs while Israel continues to occupy territory in southern Lebanon.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -263,7 +253,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T15:11:58+00:00",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "summary": "Israeli forces have launched a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians. This move indicates a tightening of Israel's grip on the territory.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -278,7 +268,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T15:11:18+00:00",
-      "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+      "summary": "US soldier Gannon Van Dyke has been convicted of wire fraud related to Polymarket bets concerning Nicolas Maduro, facing up to 20 years in prison. His sentencing is scheduled for June 25 by a federal judge, while he was acquitted on other charges.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -293,7 +283,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-19T15:05:05+00:00",
-      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "summary": "Romania has accused Russia of attacking three cargo ships in NATO waters, contributing to growing European concern over Russian hybrid attacks. The incident highlights the increasing security risks faced by countries supporting Ukraine.",
       "coveredBy": [
         {
           "source": "BBC World",
@@ -308,7 +298,7 @@
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T14:30:00+00:00",
-      "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+      "summary": "Al Jazeera is providing live text commentary and analysis for the Premier League match between Liverpool and Tottenham Hotspur. The coverage includes pre-game build-up and real-time updates on the clash.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -323,7 +313,7 @@
       "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T14:28:08+00:00",
-      "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+      "summary": "A cultural trend in the US sees young Americans increasingly playing mahjong, using the game as a social excuse to disconnect from smartphones. Players report that the activity encourages face-to-face conversation and community engagement.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -338,7 +328,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T14:07:34+00:00",
-      "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "summary": "A Russian strike in Ukraine’s Zaporizhzhia region has resulted in the death of a child. The incident highlights the ongoing civilian casualties resulting from military operations in the conflict zone.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -353,7 +343,7 @@
       "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T15:30:01+00:00",
-      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "summary": "Friendship expert Anna Goldfarb advises that feeling uncomfortable about a friend's professional success is a normal psychological response rather than a character flaw. She offers strategies for navigating these complex emotions to maintain healthy relationships.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -368,7 +358,7 @@
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T14:59:19+00:00",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "summary": "Fans have utilized AI tools to create a bootleg, console-only version of GTA VI that runs on PC systems in the absence of an official release. Analysts predict this unauthorized port will have minimal impact on future official sales for the platform.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -383,7 +373,7 @@
       "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T14:30:01+00:00",
-      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "summary": "The U.S. Congress is considering the 'Secure 3.0' legislation to improve the national retirement savings system in its next session. Proposed measures include expanding plan access, implementing auto-IRAs, and facilitating rollovers and emergency savings.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -398,7 +388,7 @@
       "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T14:17:14+00:00",
-      "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+      "summary": "The S&P 500 is poised to achieve a historic market feat this year, characterized by unusual resilience. Analyst Joe Terranova describes the current environment as a 'stabilization in an abnormal and resilient market.'",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -413,7 +403,7 @@
       "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T13:37:15+00:00",
-      "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
+      "summary": "Bank of America has identified a selection of stocks that are well-positioned for growth in 2027 and beyond. The bank’s analysis suggests these specific equities have significant room to run in the coming years.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -428,7 +418,7 @@
       "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T13:10:02+00:00",
-      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "summary": "A CNBC Make It survey of over 500 Gen Z individuals nearing the age of 30 explores their readiness for adulthood. The findings examine whether their current life circumstances align with their previous expectations of what 'growing up' entails.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -443,7 +433,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T13:01:23+00:00",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "summary": "Sydney will host the Prince of Wales' environmental Earthshot Prize in 2027. The Prince noted that the region is on the frontline of many of the challenges our planet faces, justifying the location choice.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -458,7 +448,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T11:22:34+00:00",
-      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+      "summary": "Artists are being invited to submit designs for a new public art trail at Jersey Zoo. The project aims to enhance the visitor experience through creative installations within the zoo's grounds.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -473,7 +463,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T07:15:33+00:00",
-      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+      "summary": "There is a growing trend of consumers opting for a handmade Christmas, finding value in crafting gifts and decorations from scratch. This shift reflects a desire for personalization and a break from commercialized holiday traditions.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -488,7 +478,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
       "source": "ScienceDaily",
       "publishedAt": "2026-12-19T04:11:40+00:00",
-      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+      "summary": "Researchers at UC Riverside discovered that male honeybees secrete acidic compounds in their seminal fluid that inhibit the fungal parasite Nosema, which damages bee guts and can cause starvation. The finding offers a potential natural defense to protect honeybee colonies worldwide.",
       "coveredBy": [
         {
           "source": "ScienceDaily",
@@ -503,7 +493,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
       "source": "ScienceDaily",
       "publishedAt": "2026-12-19T02:35:19+00:00",
-      "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "summary": "Computer simulations indicate that interacting subduction zones near Japan generated extra tectonic stress that may have accelerated the separation of Baja California from mainland Mexico about 12 million years ago. This stress could have advanced the formation of the Gulf of California by 30–80 million years.",
       "coveredBy": [
         {
           "source": "ScienceDaily",
@@ -518,7 +508,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
       "source": "Anadolu Ajansı",
       "publishedAt": "2026-12-19T15:17:20+00:00",
-      "summary": "Anthropic Restricts Claude’s AI Research Capabilities Over Fears Of Uncontrolled Development Arise News",
+      "summary": "Anthropic announced expanded safeguards on its Claude model, restricting its research capabilities to prevent uncontrolled AI development. The move reflects growing industry concerns about AI safety.",
       "coveredBy": [
         {
           "source": "Anadolu Ajansı",
@@ -537,7 +527,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRjVudG5YaEFSc2stQmlWZXprdVprU043NzdVMm1wT0JxNzlMSXdZNlQxTlhLODNLQ2xPRkVTdUdrWnY0SUp1cjhpQk5Hb1FTZE1yUHlSd3ZERm1qamM1RHY0Q3pvTE9ZX2dzZFBmSWlYektmUXBNN3VuLThBaHp5MzhaY3ZjVHpYaTI5Vi1zVmx1bEN0Tkc5MW9sX1hLbzFFMy1WaUVxWDJueE1rUHJpNlByZzJXclRmTVdfdTl4VFduUmY3MVN3Mzc0R1NwOXNKZDdoalRaR3EzaUhQVktDRmJn0gHnAUFVX3lxTE5fZV9LTEFDNHpVcGNmWGxIWmFXQ3EwbHNLWWlFay1iTHpFa2hTUnphQzhwbjl3cWREemlYUnFnNW5oUXpiMDVKOVFKR09TZ2lIdy0wSFlHS3pvYjVQdjRYb1BnZ2J0UWdneFRrdlBabTBBNHNOdm1Jc1owWDQtamlRWGlURi1GMV9aZU90VmlDcEpVSl9seVBxTnVnZ21wWGtRWGRzVFRKRU9KV3puX0VINFh2OG43SVhSV1ZDOGtLbWg5YVQ5d1FOam5ZZDNBZEk4UDJlckVSNkh4ZGxyZEg5SzBiNS0xUQ?oc=5",
       "source": "ABC11 News",
       "publishedAt": "2026-12-19T14:26:37+00:00",
-      "summary": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure ABC11 News",
+      "summary": "Google engineer Neel Nanda resigned, citing artificial‑intelligence concerns that emerged after the earlier departure of Jeff Klingner. His exit highlights internal unease over AI projects at the company.",
       "coveredBy": [
         {
           "source": "ABC11 News",
@@ -552,7 +542,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
       "source": "The Guardian",
       "publishedAt": "2026-12-19T14:02:00+00:00",
-      "summary": "Modelling agencies urge fashion brands to disclose use of AI-generated models The Guardian",
+      "summary": "Modelling agencies are urging fashion brands to transparently disclose any AI‑generated models used in their campaigns. They argue that clear labeling is needed for consumer awareness.",
       "coveredBy": [
         {
           "source": "The Guardian",
@@ -567,7 +557,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZUM1Y2U3U3aHFFWHY4VEc1LXBwUU9uX25Bb1YxU2YtM0pZTkx1OXlnQjNQOC15TUwzb2FmZVhaTUQ1Y2tyRzFhSW9ib2NRVXVoS1pXeVRveWo0WG85SVVYY2Q0bDdCTkRxOUhSMjU3MnNRX3R0Y0J6eVI2bkZwam5XbGlzeS1JUnVScUV1V2hnRGZQSGtES3lVZG5aamxXbUdiQjkweU1kdWFJTERDQnd1ZWREdEhob2gxSXctOWNMZWJvNmc?oc=5",
       "source": "Mediaite",
       "publishedAt": "2026-12-19T13:18:00+00:00",
-      "summary": "Critics Freak Out After Google Engineer Publicly Quits Because of AI Fears: ‘Really Not Good’ Mediaite",
+      "summary": "Critics reacted strongly after a Google engineer publicly quit over AI safety fears, describing the situation as \"really not good.\" The incident has intensified public debate about AI risks within major tech firms.",
       "coveredBy": [
         {
           "source": "Mediaite",
@@ -582,7 +572,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbENlM01uaXNDbW0welN2Rmd4Y0h6MUhtVFN1TG1JZW1qWC1rTE1MRmd2X3VPb1JCeXFlR1BmRFYzUGp6M0ZDUlZXcUEwMTNOd1FGU0lfTnBiV19mOXdLNENtT2NOTmtRaC14cXdmSU02M1BsamJ4aHNIY2N6TXVBRFU5dmxSX2otM0M2QkRJdjhHcVZEUzBj?oc=5",
       "source": "PPC Land",
       "publishedAt": "2026-12-19T10:10:35+00:00",
-      "summary": "Kelly bill would let federal examiners halt AI model training for 72 hours PPC Land",
+      "summary": "The Kelly bill would grant federal examiners the authority to halt AI model training for up to 72 hours. Proponents say the pause power could be used to address urgent safety or compliance concerns.",
       "coveredBy": [
         {
           "source": "PPC Land",
@@ -597,7 +587,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeUo5dURMTGtnR0thdlljLTFFU2M5YU1TaklUS2NfeVZxV05mZ0NPbmVaTF8wdEMyLVhQMXFSNEV0V2hUd2djME13VGRTY0xZM1drTjJ6ZVNCUXdLdUh2dktlbG1MR2l2d3hEZzZmUkRZdWlpN3dIMUVaYmJsSFdBaEpubGV6NFRIWklHTzlLNzBRYzhPbHNtNXVR?oc=5",
       "source": "Pasquale Pillitteri",
       "publishedAt": "2026-12-19T08:02:22+00:00",
-      "summary": "Artificial Analysis releases Intelligence Index v5.1, scores drop 3 points Pasquale Pillitteri",
+      "summary": "Artificial Analysis released version 5.1 of its Intelligence Index, reporting that overall scores fell by three points compared with the previous version. The decline suggests a modest dip in measured AI performance metrics.",
       "coveredBy": [
         {
           "source": "Pasquale Pillitteri",
@@ -612,7 +602,7 @@
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge AI",
       "publishedAt": "2026-12-19T05:56:32+00:00",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "summary": "In an end‑of‑year review, Verge senior AI reporter Hayden Field noted that 2023 saw rapid AI advances—from chatbots to more capable agents—while public backlash grew stronger. The piece reflects the widening gap between technological progress and societal acceptance.",
       "coveredBy": [
         {
           "source": "The Verge AI",
@@ -627,11 +617,71 @@
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Hacker News",
       "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "Comments",
+      "summary": "A 2025 discussion on Hacker News highlighted YouTube’s claim that self‑hosting media is harmful. The comment thread reflects ongoing debates about platform policies and content distribution.",
       "coveredBy": [
         {
           "source": "Hacker News",
           "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+        }
+      ]
+    },
+    {
+      "id": "abdb3d51c5c2",
+      "sectionId": "startups",
+      "title": "Major Water, Sewerage and Road Projects Underway Across Punjab",
+      "url": "https://propakistani.pk/2026/12/19/major-water-sewerage-and-road-projects-underway-across-punjab/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T15:54:35+00:00",
+      "summary": "Major water supply, sewerage, drainage, road and urban infrastructure projects are underway in seven Punjab cities to improve public services. The initiatives aim to upgrade essential urban infrastructure across the province.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/major-water-sewerage-and-road-projects-underway-across-punjab/"
+        }
+      ]
+    },
+    {
+      "id": "fad9847da8c9",
+      "sectionId": "startups",
+      "title": "Pakistanis Can Now Get Domestic Jobs in Saudi Arabia at a Lower Cost",
+      "url": "https://propakistani.pk/2026/12/19/pakistanis-can-now-get-domestic-jobs-in-saudi-arabia-at-a-lower-cost/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T15:52:03+00:00",
+      "summary": "Pakistan has launched a government‑run recruitment channel that lets domestic workers obtain jobs in Saudi Arabia at a lower cost than existing alternatives. The scheme is intended to reduce recruitment expenses for Pakistani workers seeking employment abroad.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/pakistanis-can-now-get-domestic-jobs-in-saudi-arabia-at-a-lower-cost/"
+        }
+      ]
+    },
+    {
+      "id": "de05c5fc51b4",
+      "sectionId": "startups",
+      "title": "NCCIA Launches New Online Safety Feature for Women",
+      "url": "https://propakistani.pk/2026/12/19/nccia-launches-new-online-safety-feature-for-women/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T15:51:47+00:00",
+      "summary": "The National Cyber Crime Investigation Agency (NCCIA) has launched a dedicated 'Women’s Corner' on its official website to enhance online safety for female users. This new feature is designed to provide specific support and resources for women facing cybercrimes.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/nccia-launches-new-online-safety-feature-for-women/"
+        }
+      ]
+    },
+    {
+      "id": "d995d10ec2f1",
+      "sectionId": "startups",
+      "title": "Google’s AI Mind-Reader Quits With a Chilling 12-Month Warning",
+      "url": "https://propakistani.pk/2026/12/19/googles-ai-mind-reader-quits-with-a-chilling-12-month-warning/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T15:45:23+00:00",
+      "summary": "Neel Nanda, the former head of Google DeepMind’s mechanistic interpretability team, has resigned from the company. In his departure, he issued a warning that AI is advancing rapidly, describing the situation as a 'chilling 12-month warning' regarding the technology's trajectory.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/googles-ai-mind-reader-quits-with-a-chilling-12-month-warning/"
         }
       ]
     },
@@ -642,7 +692,7 @@
       "url": "https://propakistani.pk/2026/12/19/govt-reveals-when-electricity-taxes-will-start-increasing-again/",
       "source": "ProPakistani",
       "publishedAt": "2026-12-19T15:32:43+00:00",
-      "summary": "The government expects Pakistan’s end-consumer electricity tariff to remain between Rs. 35.72 and Rs. 38.26 per unit through FY2035 under … Read More",
+      "summary": "The Pakistani government projects that end-consumer electricity tariffs will remain stable between Rs. 35.72 and Rs. 38.26 per unit through FY2035. This forecast indicates a period of price stability before taxes and rates are expected to begin increasing again.",
       "coveredBy": [
         {
           "source": "ProPakistani",
@@ -657,71 +707,11 @@
       "url": "https://propakistani.pk/2026/12/19/openai-admits-its-researchers-often-cant-tell-what-its-ai-decided/",
       "source": "ProPakistani",
       "publishedAt": "2026-12-19T15:21:54+00:00",
-      "summary": "OpenAI says its researchers often could not tell what their own AI tools had decided while carrying out research tasks, … Read More",
+      "summary": "OpenAI has acknowledged that its researchers frequently cannot determine what its AI tools have decided while executing research tasks. This admission highlights significant challenges in understanding the internal decision-making processes of advanced AI systems.",
       "coveredBy": [
         {
           "source": "ProPakistani",
           "url": "https://propakistani.pk/2026/12/19/openai-admits-its-researchers-often-cant-tell-what-its-ai-decided/"
-        }
-      ]
-    },
-    {
-      "id": "69823178148e",
-      "sectionId": "startups",
-      "title": "BankIslami Strengthens Digital Banking Resilience with Sky47 Data Centre Partnership",
-      "url": "https://propakistani.pk/2026/12/19/bankislami-strengthens-digital-banking-resilience-with-sky47-data-centre-partnership/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T14:50:53+00:00",
-      "summary": "BankIslami, one of Pakistan’s fastest-growing Islamic banks, has signed a Data Centre Hosting Agreement with Sky47 Limited, a subsidiary of … Read More",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/bankislami-strengthens-digital-banking-resilience-with-sky47-data-centre-partnership/"
-        }
-      ]
-    },
-    {
-      "id": "34cf64d4db7e",
-      "sectionId": "startups",
-      "title": "KP Bans Sale of Soft Drinks in All Schools",
-      "url": "https://propakistani.pk/2026/12/19/kp-bans-sale-of-soft-drinks-in-all-schools/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T14:09:45+00:00",
-      "summary": "The Khyber Pakhtunkhwa (KP) government has imposed a ban on the sale of soft drinks in canteens across all public … Read More",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/kp-bans-sale-of-soft-drinks-in-all-schools/"
-        }
-      ]
-    },
-    {
-      "id": "285557b31485",
-      "sectionId": "startups",
-      "title": "2 Injured as Car Collides With Electric Bus in Islamabad",
-      "url": "https://propakistani.pk/2026/12/19/2-injured-as-car-collides-with-electric-bus-in-islamabad/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T14:09:12+00:00",
-      "summary": "A Capital Development Authority (CDA) electric bus collided with a car on Iran Avenue near Islamabad’s Sector E-11/3, leaving two … Read More",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/2-injured-as-car-collides-with-electric-bus-in-islamabad/"
-        }
-      ]
-    },
-    {
-      "id": "70c29a70089d",
-      "sectionId": "startups",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T14:06:24+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497"
         }
       ]
     },
@@ -732,7 +722,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdU1faUJvek4wMWVHZlFpdVFZT1RmZE1SQnIzeVVSTlFTWlM2Wl9qWG9IYTl4ekpLa3ByTmpuU0VkT2RkWGZFR1IyTE5ZMVlZTGt5a0g1MlFIYlJuWnZZZmNFempWT2Rzb1FEc3Y1VU5hNVhqWVF3eXlHQ1h3cVRkT3BndVBidw?oc=5",
       "source": "Latin Times",
       "publishedAt": "2026-12-19T15:26:51+00:00",
-      "summary": "Russia's central bank keeps rates at 14%—but warns borrowing costs could rise in 2027 Latin Times",
+      "summary": "Russia's central bank has maintained its key interest rate at 14%. However, officials have issued a warning that borrowing costs could potentially rise in 2027, signaling future monetary policy adjustments.",
       "coveredBy": [
         {
           "source": "Latin Times",
@@ -751,7 +741,7 @@
       "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
       "source": "Dawn Business",
       "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn. Although initially planned for three months, the scheme was extended in view of public needs, benefiting around 20 million families, comprising 100m people, across the country, the spokesperson said. The spokesperson said approximately 140 million fuel tokens were utilised under the scheme. Motorcycle, rickshaw and Qingqi owners received weekly relief of Rs500, while owners of vehicles with engine capacities of up to 8",
+      "summary": "The Prime Minister’s fuel relief scheme, launched on September 13 by Prime Minister Shehbaz Sharif to mitigate the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on December 20. The initiative has provided approximately Rs80 billion in relief to the public since its inception.",
       "coveredBy": [
         {
           "source": "Dawn Business",
@@ -766,7 +756,7 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DOVpYNEtBNzV0QlRFZXJUM3FHRVhWQ1R6RVU5VXFqek11NV8xMG41U0Q5QkpoeWRrYzV1M3JNRkR6dmZ0MHUxZVMtelhmWXVMZlVNbVNHajZUcmNhS2dBdF93SGpRZ2lYS2lMVTRkcGJlU3M3VkF0STdhaE1MZw?oc=5",
       "source": "Lexington Herald Leader",
       "publishedAt": "2026-12-18T19:00:08+00:00",
-      "summary": "Colombia central bank unexpectedly raises interest rate to 12.5% Lexington Herald Leader",
+      "summary": "The central bank of Colombia has unexpectedly raised its interest rate to 12.5%. This move marks a shift in the country's monetary policy stance.",
       "coveredBy": [
         {
           "source": "Lexington Herald Leader",
@@ -785,7 +775,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFV2SDJvaFhmc3NfSm9JZVJ3M0c2ZU1qZXRxYmRtOGYzSExGU1FCZGV0d2xGemhFLWJEZ2xTUHhDdlNCMFlwTF9SY3hpSjhBSkkxRWdTNnJ1aDlCeHlvZm1rVEN3MDFjTG1IR3BuZDZGS1dHMmtTZzkxRExLam96SnZaVDZ0ZDc1enpzWl9pWVJoXzkxN1ZIZXJQOWRMU0ZndzFPcVBuVjNWNk93dGFjY1NFYzdMZlhudmJPd2NvcDdVX3IwNjFland5a2trRFdxTnpqN2VTbw?oc=5",
       "source": "Business Insider Africa",
       "publishedAt": "2026-12-19T11:08:44+00:00",
-      "summary": "US cuts access to billions of dollars in foreign reserves of African nation sitting on 48 billion barrels of oil Business Insider Africa",
+      "summary": "The United States has cut off access to billions of dollars in foreign reserves held by an African nation that possesses 48 billion barrels of oil. This action restricts the country's ability to utilize its financial assets.",
       "coveredBy": [
         {
           "source": "Business Insider Africa",
@@ -800,7 +790,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWllQRDBFb1JqMzdtd0xDOHZ5N1JNbFMtVUFOZ3gtZ01PcHZoLUkyS1RxOVdUV0QtMTE1eFNzdHd6ZzNfdE42cE5rdHViVmdkcEZFdXZ3MW1jLXBzRVBsM09mTnhEYmg2VE5pUnJ2WnZzV1RxbWdIcA?oc=5",
       "source": "Bitcoin Magazine",
       "publishedAt": "2026-12-19T10:57:41+00:00",
-      "summary": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus Bitcoin Magazine",
+      "summary": "The European Central Bank (ECB) has hiked interest rates, while the Bank of England has held its rates steady. These divergent monetary policy decisions are currently influencing market sentiment, with Bitcoin remaining a key focus for investors.",
       "coveredBy": [
         {
           "source": "Bitcoin Magazine",
@@ -815,7 +805,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHVybF9EQTdpeVh4QVl2ZXVGWUlWbDgyT1FQVExYSGJlN2NYaFlKVldYd2Y3b3p5SzRUeEtxc2MyUVFZRmYyWWp3NFFUbHk5MzUxWXktbGs5azQwNFAtd1E1dXRpa0Y3cjZmalh5eURldVFsUzFQN0JYTC1BVmxXR2xjYm94VXBnUTJHRVJCM1BrMlNNc2E1VnpDMDItYXRsaFRoNDlrNjFsTjh4OGtZQUxiZmRwblI5eDJrMUNLWUpqZUVoN1luV3VwMnpSSzZyb3BLVHdramJocEpmbnc?oc=5",
       "source": "Libya Herald",
       "publishedAt": "2026-12-19T10:38:00+00:00",
-      "summary": "US Federal Reserve Suspends Transactions with Central Bank of Libya Libya Herald",
+      "summary": "The US Federal Reserve has suspended transactions with the Central Bank of Libya. This move halts financial operations between the two central banking institutions.",
       "coveredBy": [
         {
           "source": "Libya Herald",
@@ -830,7 +820,7 @@
       "url": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/",
       "source": "Singularity Hub",
       "publishedAt": "2026-12-19T15:00:00+00:00",
-      "summary": "Every week, we scour the web for important, insightful, and fascinating stories in science and technology.",
+      "summary": "Singularity Hub has compiled a weekly roundup of significant science and technology stories from around the web, covering developments through December 19. The collection aims to highlight important and insightful innovations in the tech sector.",
       "coveredBy": [
         {
           "source": "Singularity Hub",
@@ -845,7 +835,7 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-19T12:15:32+00:00",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "summary": "The Trump administration is seeking to finalize lax methane regulations for the oil and gas industry. This move aims to conclude a prolonged legal and regulatory battle concerning emissions from oilfield infrastructure.",
       "coveredBy": [
         {
           "source": "Ars Technica",
@@ -860,7 +850,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkJyWEkxV0FkVndCbWt6VHBBTThCU0NBeGtPZ0JSUFBEQ3MwNlVBV3FCQUxycENOd21KTE04ZFVSMUhWbnZLaEV4QXFCYlZub1lJUHA1UEtfWmhHX2VNLTI3UW5Nc2hLYTFuc2hkM3FxdExPcmdYbVNiTDY5NHBGcWFWT3ZNZnBvSjBXaUdXSm5oMFlsVE1QRVdocFNrNVJKTVo2eTBQTUNLeF9SdElDMkpUelRhTWJEQld2UERBa0E1MmtDNlFfUzBKbUREQ3ptUWctTWVmZmwwdlJMbjV4YWVwOGVYcENSdS12Sk04OXd0NFF2WWY0Rw?oc=5",
       "source": "Future Crunch / Good Tech",
       "publishedAt": "2026-12-19T09:42:18+00:00",
-      "summary": "Congressman Yakym, Colleagues introduce bipartisan bill to expand seniors' access to breakthrough medical devices am1050.com",
+      "summary": "U.S. Congressman Jake Yakym and fellow lawmakers have introduced a bipartisan bill aimed at expanding seniors' access to breakthrough medical devices. The legislation seeks to improve health outcomes for older adults by reducing cost barriers to cutting‑edge treatments.",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
@@ -875,7 +865,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5",
       "source": "Future Crunch / Good Tech",
       "publishedAt": "2026-12-19T04:51:18+00:00",
-      "summary": "🧠 What AI training reveals about problem solving Buttondown",
+      "summary": "A Buttondown article examines how training artificial intelligence systems sheds light on problem‑solving techniques. The piece discusses the implications of these findings for AI development and broader cognitive research.",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
@@ -890,7 +880,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0gyMGpJR2ZXaEhwREtPQmZxNjdjOFhDWWZUVHVUUGdqNXpQa0xWZmFsdzVCaThWT2RZY2QwelNJeGthZTItSVB4d1BCUUN0bGpBdFJuLTBzSmR6aHBabnVLcE1jN1Zwdmd2VGN0aUVTYXJaZWRoV3ZJRi1NTUlPbVFNQmFsc1oyWmprbG82YnJuQWxh?oc=5",
       "source": "Future Crunch / Good Tech",
       "publishedAt": "2026-12-19T00:53:08+00:00",
-      "summary": "Perfecting job positions: A breakthrough in organizational management innovation. Vietnam.vn",
+      "summary": "Vietnam.vn reports a breakthrough in organizational management that perfects job positions. The innovation promises to streamline role definition and improve efficiency within companies.",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
@@ -905,7 +895,7 @@
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-18T23:23:02+00:00",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "summary": "Chemists have developed a method that captures carbon dioxide directly from the air and converts it into recyclable plastic. The process involves mineralizing the CO₂ during recycling, offering a potential route to reduce greenhouse‑gas emissions while producing usable polymer material.",
       "coveredBy": [
         {
           "source": "Ars Technica",
@@ -920,7 +910,7 @@
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "Comments",
+      "summary": "In 2025, YouTube labeled the practice of self‑hosting one’s own media as harmful. The stance, discussed in Y Combinator/Hacker News comments, raises concerns about platform control and content distribution.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -935,7 +925,7 @@
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T14:06:24+00:00",
-      "summary": "Comments",
+      "summary": "Comments on Y Combinator’s Hacker News argue that Anthropic is emerging as a major threat to scientific freedom. Critics warn that the company’s policies could restrict open research and limit collaborative innovation.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -950,7 +940,7 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T13:39:22+00:00",
-      "summary": "Comments",
+      "summary": "Former employees, as reported in Y Combinator/Hacker News comments, claim that OpenAI and Anthropic prioritized competitive advantage over safety. The allegations suggest internal pressure to accelerate AI development at the expense of risk mitigation.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -965,7 +955,7 @@
       "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T13:30:02+00:00",
-      "summary": "Comments",
+      "summary": "A discussion titled \"The Wastefulness of Tech\" on Y Combinator’s Hacker News critiques the industry's resource inefficiencies. Commenters highlight excessive energy use, hardware turnover, and unsustainable practices within the tech sector.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -980,7 +970,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnFJbmNvZGs1OE13VE8xNEdDSjR3SV9SdUpPZ0o5cjJCcTF1NkRGX0QtVDJKMXd2REFIWUhzUDlrdk5SeHotTUVQZGI5VGQ2aGpkWWs1WWVhdlRqUm5zMDJYenpsX3ctYTNaLUF2Q2JCVU81QTctd2NLN2dHZml4akxLRG5WYTVhWjZ4cGlYY0d3d3RpWlhOdkROdlBPUUItUk5ydmxDOXhvSzBCbTZycERIbEdQLXJWWUFzTnJ1dFBxZEl5dEYxblFGRDNHQkU5T1ViMW5TbXpJOEnSAeIBQVVfeXFMTVNzMjJjZkhpRHhqSkpvWnMzN2FQaURPb3BGRTgwSDVTdC1nNUJiRmwzbUpnejFSRHZPZjRfejVfU0Jub1d4RGRpNVl1dGVBcnVPa2syekxHN01BWEZzenZ3MEZ4VVdvRWdFOF83ZHlSRjBXN29ReVlBS2pOYVZsY19sd0R1c1JrVGVMcVE4Sk5HR0dOaE1rVDFwSEhyVW91ZkkyMU5VT2FwaDZKa3ZyeDkwUThkaU9EcTVVdGRHWjEtck1zemdVd0IzejNHdGxNN1JaZndhVzRPblNWajBpVDVMdw?oc=5",
       "source": "Paul Graham / Essays & Ideas",
       "publishedAt": "2026-12-19T11:08:06+00:00",
-      "summary": "PSL franchises divided over big overseas signings as PCB works on new business model The Hindu",
+      "summary": "According to The Hindu, Pakistan Super League (PSL) franchises are split on the issue of signing high‑profile overseas players. Meanwhile, the Pakistan Cricket Board (PCB) is developing a new business model to address the controversy.",
       "coveredBy": [
         {
           "source": "Paul Graham / Essays & Ideas",
@@ -995,7 +985,7 @@
       "url": "https://news.ycombinator.com/item?id=50962809",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T08:04:59+00:00",
-      "summary": "Comments",
+      "summary": "A Hacker News user reports that Wix refunded a .com domain transfer, subsequently locked the user’s account, and is now claiming ownership of the domain. The incident, discussed in the comments, raises questions about Wix’s domain management policies.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
