@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -261,9 +262,9 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
 
 
 DEFAULT_GEMINI_MODELS = [
-    "gemini-2.5-flash",
-    "gemini-2.0-flash",
+    "gemini-2.5-flash-lite",
     "gemini-flash-latest",
+    "gemini-2.0-flash-lite",
 ]
 
 
@@ -291,19 +292,23 @@ def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | 
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
+            with urllib.request.urlopen(req, timeout=75) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             text = body["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
         except urllib.error.HTTPError as exc:
-            if exc.code == 404:
+            if exc.code in (404, 429, 503):
+                err_body = exc.read().decode("utf-8", errors="ignore")[:160]
+                print(f"  [info] Gemini ({candidate}) HTTP {exc.code}, trying next model... {err_body}", file=sys.stderr)
+                time.sleep(2)
                 continue
             err_body = exc.read().decode("utf-8", errors="ignore")[:200]
             print(f"  [warn] Gemini ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
             return None
         except Exception as exc:
-            print(f"  [warn] Gemini ({candidate}) failed: {exc}", file=sys.stderr)
-            return None
+            print(f"  [info] Gemini ({candidate}) failed ({exc}), trying next model...", file=sys.stderr)
+            time.sleep(2)
+            continue
 
     print("  [warn] No supported Gemini model responded; using RSS fallback.", file=sys.stderr)
     return None
