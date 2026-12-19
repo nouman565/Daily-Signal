@@ -269,10 +269,50 @@ GROQ_MODELS = [
 ]
 
 
-def call_groq_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | None:
+def discover_groq_models(api_key: str) -> list[str]:
+    """Query Groq's /models endpoint so we only use models active on this account."""
+    req = urllib.request.Request(
+        "https://api.groq.com/openai/v1/models",
+        headers={"Authorization": f"Bearer {api_key}", "User-Agent": USER_AGENT},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        ids = [m["id"] for m in data.get("data", []) if isinstance(m, dict) and m.get("id")]
+        skip = ("whisper", "guard", "tts", "playai", "orpheus", "embed", "safeguard", "distil-whisper")
+        chat_ids = [mid for mid in ids if not any(s in mid.lower() for s in skip)]
+        # Prefer strong general-purpose instruct/chat models first
+        def _rank(mid: str) -> tuple[int, str]:
+            m = mid.lower()
+            for idx, pat in enumerate(("llama-3.3", "llama-4", "qwen", "gpt-oss", "llama", "deepseek", "gemma")):
+                if pat in m:
+                    return (idx, mid)
+            return (99, mid)
+
+        chat_ids.sort(key=_rank)
+        if chat_ids:
+            print(f"  Discovered Groq models: {', '.join(chat_ids[:5])}")
+        return chat_ids or GROQ_MODELS
+    except Exception as exc:
+        print(f"  [warn] Could not list Groq models: {exc}", file=sys.stderr)
+        return GROQ_MODELS
+
+
+def _extract_json_object(text: str) -> dict[str, Any]:
+    """Parse raw JSON or JSON wrapped in markdown fences."""
+    text = text.strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", text, flags=re.S)
+        if match:
+            return json.loads(match.group(0))
+        raise
+
+
+def call_groq_json(prompt: str, api_key: str, candidates: list[str]) -> dict[str, Any] | None:
     """Call Groq OpenAI-compatible API requesting JSON output, with model fallback."""
     url = "https://api.groq.com/openai/v1/chat/completions"
-    candidates = [model] + [m for m in GROQ_MODELS if m != model]
 
     for candidate in candidates:
         payload = {
@@ -298,11 +338,11 @@ def call_groq_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | No
             with urllib.request.urlopen(req, timeout=30) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             text = body["choices"][0]["message"]["content"]
-            return json.loads(text)
+            return _extract_json_object(text)
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="ignore")[:200]
             print(f"  [warn] Groq ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
-            if exc.code in (404, 429, 503):
+            if exc.code in (400, 404, 429, 503):
                 time.sleep(1)
                 continue
             return None
@@ -318,7 +358,7 @@ def enrich_with_ai(
     stories: list[dict[str, Any]],
     sections_meta: dict[str, str],
     api_key: str,
-    model: str,
+    candidates: list[str],
 ) -> tuple[list[dict[str, str]], dict[str, str] | None]:
     """
     Generate:
@@ -348,7 +388,7 @@ def enrich_with_ai(
             "Return JSON strictly matching: {\"summaries\": {\"<id>\": \"<detailed summary>\"}}\n\n"
             f"Stories:\n{json.dumps(compact_input, ensure_ascii=False)}"
         )
-        res = call_groq_json(prompt, api_key, model)
+        res = call_groq_json(prompt, api_key, candidates)
         if res and isinstance(res.get("summaries"), dict):
             for s in batch:
                 new_sum = res["summaries"].get(s["id"])
@@ -379,7 +419,7 @@ def enrich_with_ai(
         "Return JSON with keys 'executiveBrief' (array) and 'spotlight' (object).\n\n"
         f"Candidates:\n{json.dumps(top_candidates, ensure_ascii=False)}"
     )
-    meta_res = call_groq_json(brief_prompt, api_key, model)
+    meta_res = call_groq_json(brief_prompt, api_key, candidates)
     if meta_res:
         brief = meta_res.get("executiveBrief")
         spotlight = meta_res.get("spotlight")
@@ -468,12 +508,14 @@ def main() -> int:
         )
 
     groq_key = os.environ.get("GROQ_API_KEY", "").strip()
-    groq_model = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile").strip() or "llama-3.3-70b-versatile"
+    custom_model = os.environ.get("GROQ_MODEL", "").strip()
 
     if groq_key and all_stories:
-        print(f"Enriching {len(all_stories)} stories with Groq ({groq_model})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, groq_key, groq_model)
-        summarizer_mode = f"ai:groq/{groq_model}"
+        discovered = discover_groq_models(groq_key)
+        candidates = ([custom_model] + [m for m in discovered if m != custom_model]) if custom_model else discovered
+        print(f"Enriching {len(all_stories)} stories with Groq ({candidates[0]})...")
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, groq_key, candidates)
+        summarizer_mode = f"ai:groq/{candidates[0]}"
     else:
         print("GROQ_API_KEY not set; using cleaned RSS excerpts & deterministic brief.")
         executive_brief, spotlight = build_fallback_meta(all_stories)
