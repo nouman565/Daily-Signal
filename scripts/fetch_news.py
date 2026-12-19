@@ -4,9 +4,10 @@ Zero-dependency RSS/Atom fetcher, story clusterer, and optional Gemini summarize
 for The Daily Signal PWA.
 
 Environment variables:
-  GEMINI_API_KEY  (optional) Free Google AI Studio key for detailed AI summaries
-                  and the 60-second executive brief. Falls back cleanly if unset.
-  GEMINI_MODEL    (optional) Defaults to gemini-2.5-flash.
+  GROQ_API_KEY    (optional, recommended) Free Groq API key for ultra-fast AI summaries.
+  GEMINI_API_KEY  (optional) Free Google AI Studio key for detailed AI summaries.
+                  Falls back cleanly to RSS excerpts if neither key is set.
+  GEMINI_MODEL    (optional) Defaults to gemini-flash-latest.
 """
 
 from __future__ import annotations
@@ -315,9 +316,49 @@ def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | 
     return None
 
 
-def enrich_with_gemini(
+def call_groq_json(prompt: str, api_key: str, model: str = "llama-3.3-70b-versatile") -> dict[str, Any] | None:
+    """Call Groq OpenAI-compatible API requesting JSON output."""
+    url = "https://api.groq.com/openai/v1/chat/completions"
+    payload = {
+        "model": model,
+        "temperature": 0.2,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": "You are a precise news editor. Always return valid JSON."},
+            {"role": "user", "content": prompt},
+        ],
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+            "User-Agent": USER_AGENT,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        text = body["choices"][0]["message"]["content"]
+        return json.loads(text)
+    except Exception as exc:
+        print(f"  [warn] Groq API call failed: {exc}", file=sys.stderr)
+        return None
+
+
+def call_llm_json(prompt: str, provider: str, api_key: str, model: str) -> dict[str, Any] | None:
+    """Dispatch JSON generation to Groq or Gemini."""
+    if provider == "groq":
+        return call_groq_json(prompt, api_key, model)
+    return call_gemini_json(prompt, api_key, model)
+
+
+def enrich_with_ai(
     stories: list[dict[str, Any]],
     sections_meta: dict[str, str],
+    provider: str,
     api_key: str,
     model: str,
 ) -> tuple[list[dict[str, str]], dict[str, str] | None]:
@@ -349,7 +390,7 @@ def enrich_with_gemini(
             "Return JSON strictly matching: {\"summaries\": {\"<id>\": \"<detailed summary>\"}}\n\n"
             f"Stories:\n{json.dumps(compact_input, ensure_ascii=False)}"
         )
-        res = call_gemini_json(prompt, api_key, model)
+        res = call_llm_json(prompt, provider, api_key, model)
         if res and isinstance(res.get("summaries"), dict):
             for s in batch:
                 new_sum = res["summaries"].get(s["id"])
@@ -380,7 +421,7 @@ def enrich_with_gemini(
         "Return JSON with keys 'executiveBrief' (array) and 'spotlight' (object).\n\n"
         f"Candidates:\n{json.dumps(top_candidates, ensure_ascii=False)}"
     )
-    meta_res = call_gemini_json(brief_prompt, api_key, model)
+    meta_res = call_llm_json(brief_prompt, provider, api_key, model)
     if meta_res:
         brief = meta_res.get("executiveBrief")
         spotlight = meta_res.get("spotlight")
@@ -468,15 +509,21 @@ def main() -> int:
             }
         )
 
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    model = os.environ.get("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
+    groq_key = os.environ.get("GROQ_API_KEY", "").strip()
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
+    groq_model = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile").strip() or "llama-3.3-70b-versatile"
 
-    if api_key and all_stories:
-        print(f"Enriching {len(all_stories)} stories with Gemini ({model})...")
-        executive_brief, spotlight = enrich_with_gemini(all_stories, sections_meta, api_key, model)
-        summarizer_mode = f"ai:{model}"
+    if groq_key and all_stories:
+        print(f"Enriching {len(all_stories)} stories with Groq ({groq_model})...")
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "groq", groq_key, groq_model)
+        summarizer_mode = f"ai:groq/{groq_model}"
+    elif gemini_key and all_stories:
+        print(f"Enriching {len(all_stories)} stories with Gemini ({gemini_model})...")
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "gemini", gemini_key, gemini_model)
+        summarizer_mode = f"ai:{gemini_model}"
     else:
-        print("GEMINI_API_KEY not set; using cleaned RSS excerpts & deterministic brief.")
+        print("No AI API key set; using cleaned RSS excerpts & deterministic brief.")
         executive_brief, spotlight = build_fallback_meta(all_stories)
         summarizer_mode = "rss-excerpt"
 
