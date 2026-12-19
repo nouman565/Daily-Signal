@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-Zero-dependency RSS/Atom fetcher, story clusterer, and Groq AI summarizer
-for The Daily Signal PWA.
+Zero-dependency RSS/Atom fetcher, story clusterer, article extractor, and
+OpenRouter AI summarizer for The Daily Signal PWA.
 
 Environment variables:
-  GROQ_API_KEY  (optional, recommended) Free Groq API key for ultra-fast AI
-                summaries and the 60-second executive brief.
-                Falls back cleanly to RSS excerpts if unset.
-  GROQ_MODEL    (optional) Defaults to llama-3.3-70b-versatile.
+  OPENROUTER_API_KEY  (optional) Free OpenRouter API key (openrouter/free).
+                      Falls back cleanly to extracted article excerpts if unset.
+  OPENROUTER_MODEL    (optional) Defaults to openrouter/free.
 """
 
 from __future__ import annotations
@@ -263,12 +262,6 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
     return selected
 
 
-GROQ_MODELS = [
-    "llama-3.3-70b-versatile",
-    "llama-3.1-8b-instant",
-]
-
-
 def fetch_article_excerpt(url: str) -> str:
     """Fetch opening paragraphs from an article URL when the RSS excerpt is thin."""
     raw = fetch_url(url)
@@ -304,42 +297,16 @@ def enrich_thin_excerpts(stories: list[dict[str, Any]]) -> None:
         list(pool.map(_fill, thin))
 
 
-def call_github_models_json(prompt: str, token: str, model: str = "openai/gpt-4o-mini") -> dict[str, Any] | None:
-    """Call GitHub Models inference API using the built-in GITHUB_TOKEN."""
-    url = "https://models.github.ai/inference/chat/completions"
-    payload = {
-        "model": model,
-        "temperature": 0.2,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": "You are a precise news editor. Return ONLY valid JSON."},
-            {"role": "user", "content": prompt},
-        ],
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json",
-            "Authorization": f"Bearer {token}",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": USER_AGENT,
-        },
-        method="POST",
-    )
+def _extract_json_object(text: str) -> dict[str, Any]:
+    """Parse raw JSON or JSON wrapped in markdown fences."""
+    text = text.strip()
     try:
-        with urllib.request.urlopen(req, timeout=40) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-        text = body["choices"][0]["message"]["content"]
-        return _extract_json_object(text)
-    except urllib.error.HTTPError as exc:
-        err_body = exc.read().decode("utf-8", errors="ignore")[:200]
-        print(f"  [warn] GitHub Models ({model}) HTTP {exc.code}: {err_body}", file=sys.stderr)
-        return None
-    except Exception as exc:
-        print(f"  [warn] GitHub Models ({model}) failed: {exc}", file=sys.stderr)
-        return None
+        return json.loads(text)
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", text, flags=re.S)
+        if match:
+            return json.loads(match.group(0))
+        raise
 
 
 def call_openrouter_json(prompt: str, api_key: str, model: str = "openrouter/free") -> dict[str, Any] | None:
@@ -379,103 +346,11 @@ def call_openrouter_json(prompt: str, api_key: str, model: str = "openrouter/fre
         return None
 
 
-def discover_groq_models(api_key: str) -> list[str]:
-    """Query Groq's /models endpoint so we only use models active on this account."""
-    req = urllib.request.Request(
-        "https://api.groq.com/openai/v1/models",
-        headers={"Authorization": f"Bearer {api_key}", "User-Agent": USER_AGENT},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        ids = [m["id"] for m in data.get("data", []) if isinstance(m, dict) and m.get("id")]
-        skip = ("whisper", "guard", "tts", "playai", "orpheus", "embed", "safeguard", "distil-whisper")
-        chat_ids = [mid for mid in ids if not any(s in mid.lower() for s in skip)]
-        # Prefer strong general-purpose instruct/chat models first
-        def _rank(mid: str) -> tuple[int, str]:
-            m = mid.lower()
-            for idx, pat in enumerate(("llama-3.3", "llama-4", "qwen", "gpt-oss", "llama", "deepseek", "gemma")):
-                if pat in m:
-                    return (idx, mid)
-            return (99, mid)
-
-        chat_ids.sort(key=_rank)
-        if chat_ids:
-            print(f"  Discovered Groq models: {', '.join(chat_ids[:5])}")
-        return chat_ids or GROQ_MODELS
-    except Exception as exc:
-        print(f"  [warn] Could not list Groq models: {exc}", file=sys.stderr)
-        return GROQ_MODELS
-
-
-def _extract_json_object(text: str) -> dict[str, Any]:
-    """Parse raw JSON or JSON wrapped in markdown fences."""
-    text = text.strip()
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        match = re.search(r"\{.*\}", text, flags=re.S)
-        if match:
-            return json.loads(match.group(0))
-        raise
-
-
-def call_groq_json(prompt: str, api_key: str, candidates: list[str], start_idx: int = 0) -> dict[str, Any] | None:
-    """Call Groq OpenAI-compatible API requesting JSON output, rotating models to avoid OTPM limits."""
-    url = "https://api.groq.com/openai/v1/chat/completions"
-    ordered = candidates[start_idx % len(candidates):] + candidates[:start_idx % len(candidates)]
-
-    for attempt in range(2):
-        for candidate in ordered:
-            payload = {
-                "model": candidate,
-                "temperature": 0.2,
-                "response_format": {"type": "json_object"},
-                "messages": [
-                    {"role": "system", "content": "You are a precise news editor. Always return valid JSON."},
-                    {"role": "user", "content": prompt},
-                ],
-            }
-            req = urllib.request.Request(
-                url,
-                data=json.dumps(payload).encode("utf-8"),
-                headers={
-                    "Content-Type": "application/json",
-                    "Authorization": f"Bearer {api_key}",
-                    "User-Agent": USER_AGENT,
-                },
-                method="POST",
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=30) as resp:
-                    body = json.loads(resp.read().decode("utf-8"))
-                text = body["choices"][0]["message"]["content"]
-                return _extract_json_object(text)
-            except urllib.error.HTTPError as exc:
-                err_body = exc.read().decode("utf-8", errors="ignore")[:200]
-                print(f"  [warn] Groq ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
-                if exc.code in (400, 404, 429, 503):
-                    time.sleep(1)
-                    continue
-                return None
-            except Exception as exc:
-                print(f"  [warn] Groq ({candidate}) failed: {exc}", file=sys.stderr)
-                continue
-
-        if attempt == 0:
-            print("  [info] Waiting 25s for Groq per-minute rate limit to reset...", file=sys.stderr)
-            time.sleep(25)
-
-    print("  [warn] Groq models unavailable; using RSS fallback.", file=sys.stderr)
-    return None
-
-
 def enrich_with_ai(
     stories: list[dict[str, Any]],
     sections_meta: dict[str, str],
-    provider: str,
     api_key: str,
-    candidates: list[str],
+    model: str,
 ) -> tuple[list[dict[str, str]], dict[str, str] | None]:
     """
     Generate:
@@ -483,15 +358,8 @@ def enrich_with_ai(
       2) 60-second Executive Brief (4 bullets)
       3) Idea / Startup of the Day spotlight
     """
-    def _call(prompt: str, batch_idx: int = 0) -> dict[str, Any] | None:
-        if provider == "github":
-            return call_github_models_json(prompt, api_key, candidates[0])
-        if provider == "openrouter":
-            return call_openrouter_json(prompt, api_key, candidates[0])
-        return call_groq_json(prompt, api_key, candidates, start_idx=batch_idx)
-
-    # Summarize in batches of 10 stories, rotating models per batch to stay under per-minute limits
-    for batch_idx, i in enumerate(range(0, len(stories), 10)):
+    # Summarize in batches of 10 stories
+    for i in range(0, len(stories), 10):
         batch = stories[i : i + 10]
         compact_input = [
             {
@@ -511,7 +379,7 @@ def enrich_with_ai(
             "Return JSON strictly matching: {\"summaries\": {\"<id>\": \"<detailed summary>\"}}\n\n"
             f"Stories:\n{json.dumps(compact_input, ensure_ascii=False)}"
         )
-        res = _call(prompt, batch_idx=batch_idx)
+        res = call_openrouter_json(prompt, api_key, model)
         if res and isinstance(res.get("summaries"), dict):
             for s in batch:
                 new_sum = res["summaries"].get(s["id"])
@@ -542,7 +410,7 @@ def enrich_with_ai(
         "Return JSON with keys 'executiveBrief' (array) and 'spotlight' (object).\n\n"
         f"Candidates:\n{json.dumps(top_candidates, ensure_ascii=False)}"
     )
-    meta_res = _call(brief_prompt, batch_idx=len(candidates) - 1)
+    meta_res = call_openrouter_json(brief_prompt, api_key, model)
     if meta_res:
         brief = meta_res.get("executiveBrief")
         spotlight = meta_res.get("spotlight")
@@ -634,27 +502,13 @@ def main() -> int:
 
     openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
     openrouter_model = os.environ.get("OPENROUTER_MODEL", "openrouter/free").strip() or "openrouter/free"
-    github_token = os.environ.get("GITHUB_TOKEN", "").strip()
-    github_model = os.environ.get("GITHUB_AI_MODEL", "openai/gpt-4o-mini").strip() or "openai/gpt-4o-mini"
-    groq_key = os.environ.get("GROQ_API_KEY", "").strip()
-    custom_model = os.environ.get("GROQ_MODEL", "").strip()
 
     if openrouter_key and all_stories:
         print(f"Enriching {len(all_stories)} stories with OpenRouter ({openrouter_model})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "openrouter", openrouter_key, [openrouter_model])
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, openrouter_key, openrouter_model)
         summarizer_mode = f"ai:{openrouter_model}"
-    elif github_token and all_stories:
-        print(f"Enriching {len(all_stories)} stories with GitHub Models ({github_model})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "github", github_token, [github_model])
-        summarizer_mode = f"ai:github/{github_model}"
-    elif groq_key and all_stories:
-        discovered = discover_groq_models(groq_key)
-        candidates = ([custom_model] + [m for m in discovered if m != custom_model]) if custom_model else discovered
-        print(f"Enriching {len(all_stories)} stories with Groq ({candidates[0]})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "groq", groq_key, candidates)
-        summarizer_mode = f"ai:groq/{candidates[0]}"
     else:
-        print("No AI key set; using enriched article excerpts & deterministic brief.")
+        print("OPENROUTER_API_KEY not set; using enriched article excerpts & deterministic brief.")
         executive_brief, spotlight = build_fallback_meta(all_stories)
         summarizer_mode = "article-excerpt"
 
