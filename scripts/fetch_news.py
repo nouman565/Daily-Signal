@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
 """
-Zero-dependency RSS/Atom fetcher, story clusterer, article extractor, and
-OpenRouter AI summarizer for The Daily Signal PWA.
-
-Environment variables:
-  OPENROUTER_API_KEY  (optional) Free OpenRouter API key (openrouter/free).
-                      Falls back cleanly to extracted article excerpts if unset.
-  OPENROUTER_MODEL    (optional) Defaults to openrouter/free.
+Zero-dependency RSS/Atom fetcher, story clusterer, and full-article summary
+extractor for The Daily Signal PWA (100% free, zero AI / zero API keys).
 """
 
 from __future__ import annotations
@@ -262,162 +257,90 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
     return selected
 
 
+def clean_sentence_summary(text: str, max_chars: int = 480) -> str:
+    """Trim text cleanly at a sentence boundary without cutting off mid-word."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if len(text) <= max_chars:
+        return text
+    chunk = text[:max_chars]
+    last_end = max(chunk.rfind(". "), chunk.rfind("! "), chunk.rfind("? "))
+    if last_end > 140:
+        return chunk[: last_end + 1].strip()
+    last_space = chunk.rfind(" ")
+    return (chunk[:last_space] if last_space > 100 else chunk).strip() + "..."
+
+
+def _extract_meta_description(html_text: str) -> str:
+    """Extract og:description or meta description if present."""
+    for attr in (
+        r'property=["\']og:description["\']',
+        r'name=["\']description["\']',
+        r'name=["\']twitter:description["\']',
+    ):
+        m = re.search(
+            rf'<meta[^>]+{attr}[^>]+content=["\']([^"\']+)["\']',
+            html_text,
+            flags=re.I,
+        )
+        if not m:
+            m = re.search(
+                rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+{attr}',
+                html_text,
+                flags=re.I,
+            )
+        if m:
+            desc = strip_html(m.group(1))
+            if len(desc) >= 60:
+                return desc
+    return ""
+
+
 def fetch_article_excerpt(url: str) -> str:
-    """Fetch opening paragraphs from an article URL when the RSS excerpt is thin."""
+    """Fetch meta description + opening paragraphs from an article URL."""
     raw = fetch_url(url)
     if not raw:
         return ""
     html_text = raw.decode("utf-8", errors="ignore")
+    meta_desc = _extract_meta_description(html_text)
+
     # Remove scripts, styles, nav, header, footer before extracting <p> tags
     cleaned = re.sub(r"<(script|style|nav|header|footer|aside)[^>]*>.*?</\1>", " ", html_text, flags=re.S | re.I)
     paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", cleaned, flags=re.S | re.I)
+    boilerplate = ("cookie", "subscribe", "sign in", "all rights reserved", "newsletter", "advertisement", "read more:")
     good: list[str] = []
     for p in paragraphs:
         txt = strip_html(p)
-        if len(txt) >= 60 and not any(b in txt.lower() for b in ("cookie", "subscribe", "sign in", "all rights reserved")):
+        if len(txt) >= 55 and not any(b in txt.lower() for b in boilerplate):
+            if meta_desc and txt[:40].lower() in meta_desc.lower():
+                continue
             good.append(txt)
-        if sum(len(x) for x in good) >= 520 or len(good) >= 3:
+        if sum(len(x) for x in good) >= 480 or len(good) >= 3:
             break
-    return " ".join(good)[:600].strip()
+
+    combined = f"{meta_desc} {' '.join(good)}".strip() if meta_desc else " ".join(good).strip()
+    return clean_sentence_summary(combined, max_chars=500)
 
 
 def enrich_thin_excerpts(stories: list[dict[str, Any]]) -> None:
     """Upgrade short RSS snippets by extracting opening paragraphs from the source articles."""
-    thin = [s for s in stories if len(s.get("summary", "")) < 220]
-    if not thin:
+    targets = [
+        s for s in stories
+        if len(s.get("summary", "")) < 280 and "news.google.com" not in s.get("url", "")
+    ]
+    if not targets:
         return
-    print(f"Extracting article details for {len(thin)} short RSS items...")
+    print(f"Extracting detailed summaries from {len(targets)} articles...")
 
     def _fill(story: dict[str, Any]) -> None:
         excerpt = fetch_article_excerpt(story["url"])
         if len(excerpt) > len(story.get("summary", "")):
             story["summary"] = excerpt
 
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        list(pool.map(_fill, thin))
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        list(pool.map(_fill, targets))
 
-
-def _extract_json_object(text: str) -> dict[str, Any]:
-    """Parse raw JSON or JSON wrapped in markdown fences."""
-    text = text.strip()
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        match = re.search(r"\{.*\}", text, flags=re.S)
-        if match:
-            return json.loads(match.group(0))
-        raise
-
-
-def call_openrouter_json(prompt: str, api_key: str, model: str = "openrouter/free") -> dict[str, Any] | None:
-    """Call OpenRouter free router API requesting JSON output."""
-    url = "https://openrouter.ai/api/v1/chat/completions"
-    payload = {
-        "model": model,
-        "temperature": 0.2,
-        "messages": [
-            {"role": "system", "content": "You are a precise news editor. Return ONLY valid JSON, no markdown."},
-            {"role": "user", "content": prompt},
-        ],
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {api_key}",
-            "HTTP-Referer": "https://news.increify.com",
-            "X-Title": "The Daily Signal",
-            "User-Agent": USER_AGENT,
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-        text = body["choices"][0]["message"]["content"]
-        return _extract_json_object(text)
-    except urllib.error.HTTPError as exc:
-        err_body = exc.read().decode("utf-8", errors="ignore")[:200]
-        print(f"  [warn] OpenRouter ({model}) HTTP {exc.code}: {err_body}", file=sys.stderr)
-        return None
-    except Exception as exc:
-        print(f"  [warn] OpenRouter ({model}) failed: {exc}", file=sys.stderr)
-        return None
-
-
-def enrich_with_ai(
-    stories: list[dict[str, Any]],
-    sections_meta: dict[str, str],
-    api_key: str,
-    model: str,
-) -> tuple[list[dict[str, str]], dict[str, str] | None]:
-    """
-    Generate:
-      1) Detailed short summaries (all key facts/numbers/why it matters) per story
-      2) 60-second Executive Brief (4 bullets)
-      3) Idea / Startup of the Day spotlight
-    """
-    # Summarize in batches of 10 stories
-    for i in range(0, len(stories), 10):
-        batch = stories[i : i + 10]
-        compact_input = [
-            {
-                "id": s["id"],
-                "section": sections_meta.get(s["sectionId"], s["sectionId"]),
-                "title": s["title"],
-                "source": s["source"],
-                "excerpt": s["summary"][:400],
-            }
-            for s in batch
-        ]
-        prompt = (
-            "You are an elite, neutral news editor preparing a daily English briefing for a reader in Pakistan "
-            "interested in Pakistan national news, world affairs, AI, startups, finance, and big innovations.\n"
-            "For each story below, write a crisp, factual 2-sentence summary that includes all concrete details "
-            "available (who, what, numbers, dates, and why it matters). Do not invent facts.\n"
-            "Return JSON strictly matching: {\"summaries\": {\"<id>\": \"<detailed summary>\"}}\n\n"
-            f"Stories:\n{json.dumps(compact_input, ensure_ascii=False)}"
-        )
-        res = call_openrouter_json(prompt, api_key, model)
-        if res and isinstance(res.get("summaries"), dict):
-            for s in batch:
-                new_sum = res["summaries"].get(s["id"])
-                if isinstance(new_sum, str) and len(new_sum.strip()) > 20:
-                    s["summary"] = new_sum.strip()
-
-    # Generate 60-second Executive Brief + Idea/Startup Spotlight
-    top_candidates = []
-    for sec in ("pakistan", "world", "business", "ai", "startups", "innovations", "ideas"):
-        sec_stories = [s for s in stories if s["sectionId"] == sec][:3]
-        for s in sec_stories:
-            top_candidates.append(
-                {
-                    "id": s["id"],
-                    "section": sec,
-                    "title": s["title"],
-                    "summary": s["summary"][:300],
-                }
-            )
-
-    brief_prompt = (
-        "Based on today's top stories below, create:\n"
-        "1. 'executiveBrief': exactly 4 concise, high-signal bullets covering: "
-        "(a) Top Pakistan story, (b) Top World story, (c) Top AI/Tech shift, (d) Top Startup/Innovation/Finance story. "
-        "Each item must have 'tag' (short 1-2 word label), 'headline', and 'detail' (1-2 sentences with key facts).\n"
-        "2. 'spotlight': pick the single most interesting startup, unique idea, or big innovation story from the list "
-        "and explain 'title', 'storyId', 'whatItIs' (1-2 sentences), and 'whyItMatters' (1-2 sentences).\n"
-        "Return JSON with keys 'executiveBrief' (array) and 'spotlight' (object).\n\n"
-        f"Candidates:\n{json.dumps(top_candidates, ensure_ascii=False)}"
-    )
-    meta_res = call_openrouter_json(brief_prompt, api_key, model)
-    if meta_res:
-        brief = meta_res.get("executiveBrief")
-        spotlight = meta_res.get("spotlight")
-        if isinstance(brief, list) and len(brief) >= 2:
-            return brief[:4], spotlight if isinstance(spotlight, dict) else None
-
-    return build_fallback_meta(stories)
+    for s in stories:
+        s["summary"] = clean_sentence_summary(s.get("summary", ""), max_chars=500)
 
 
 def build_fallback_meta(
@@ -499,18 +422,8 @@ def main() -> int:
         )
 
     enrich_thin_excerpts(all_stories)
-
-    openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
-    openrouter_model = os.environ.get("OPENROUTER_MODEL", "openrouter/free").strip() or "openrouter/free"
-
-    if openrouter_key and all_stories:
-        print(f"Enriching {len(all_stories)} stories with OpenRouter ({openrouter_model})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, openrouter_key, openrouter_model)
-        summarizer_mode = f"ai:{openrouter_model}"
-    else:
-        print("OPENROUTER_API_KEY not set; using enriched article excerpts & deterministic brief.")
-        executive_brief, spotlight = build_fallback_meta(all_stories)
-        summarizer_mode = "article-excerpt"
+    executive_brief, spotlight = build_fallback_meta(all_stories)
+    summarizer_mode = "article-extractor"
 
     pkt_tz = dt.timezone(dt.timedelta(hours=5))
     now_pkt = dt.datetime.now(pkt_tz)
