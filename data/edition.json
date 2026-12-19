@@ -1,22 +1,22 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-19T11:31:26.633091+05:00",
+  "generatedAt": "2026-12-19T12:16:05.761943+05:00",
   "dateLabel": "Saturday, December 19, 2026",
-  "timeLabel": "11:31 AM PKT",
+  "timeLabel": "12:16 PM PKT",
   "editionPeriod": "Morning Edition",
-  "summarizerMode": "rss-excerpt",
+  "summarizerMode": "ai:gemini-2.5-flash",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-      "detail": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com 'Riyadh is safe, otherwise I wouldn't be here': Desp",
-      "storyId": "85b8719c04e7"
+      "headline": "US approves $6bn in arms sales to Israel",
+      "detail": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sa",
+      "storyId": "7ff1d5b56224"
     },
     {
       "tag": "World",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "detail": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "storyId": "ca85667d92c1"
+      "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "detail": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "storyId": "e967bb797917"
     },
     {
       "tag": "AI & Tech",
@@ -26,17 +26,17 @@
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
-      "detail": "Omoda and Jaecoo Pakistan has introduced the Jaecoo J6T REEV, bringing the brand’s first range-extended electric vehicle (REEV) to the … Read More",
-      "storyId": "920da65c9e5e"
+      "headline": "Pakistan Airports Handle Record Flights in a Day",
+      "detail": "Pakistan’s airports handled 529 flights on Friday, marking the highest daily flight volume recorded in the recent past. Despite the … Read More",
+      "storyId": "848c337295ce"
     }
   ],
   "spotlight": {
-    "storyId": "920da65c9e5e",
-    "title": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
-    "whatItIs": "Omoda and Jaecoo Pakistan has introduced the Jaecoo J6T REEV, bringing the brand’s first range-extended electric vehicle (REEV) to the … Read More",
+    "storyId": "848c337295ce",
+    "title": "Pakistan Airports Handle Record Flights in a Day",
+    "whatItIs": "Pakistan’s airports handled 529 flights on Friday, marking the highest daily flight volume recorded in the recent past. Despite the … Read More",
     "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/19/jaecoo-j6t-reev-unveiled-in-pakistan-specs-features-range/",
+    "url": "https://propakistani.pk/2026/12/19/pakistan-airports-handle-record-flights-in-a-day/",
     "source": "ProPakistani"
   },
   "sections": [
@@ -106,6 +106,25 @@
   ],
   "stories": [
     {
+      "id": "7ff1d5b56224",
+      "sectionId": "pakistan",
+      "title": "US approves $6bn in arms sales to Israel",
+      "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T06:52:18+00:00",
+      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and ",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+        },
+        {
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHN0STJRWkRZRkthd2hEd280bExmVEhBcE1OcHV2NWNMOFd6OTlFeHU3bkdHRENhWFVXZlp2Q0NhSmJKYVpTdXdDWklBNHRVVDJXN240X0EwUG9zRC1rWjFkTy0yU2RTd0dSWlFoT0xGak9iMEhtblY0T0RNV0lneTl3RVZMaTJnaXI3YTMzdGNFRVprZ3VZMUFiNmVZV0NUeXpvTUxuTVhzTFo3dWJLYUxRTmdMdXhjRlpQR3JB0gG-AUFVX3lxTE9uZWhFeTJuS095Uy1UbzN4UUpMRktDSmpKVmRpcGw2NVVoWi1SSlZhSS1uWnpEdHJuX3JJbWZEMHpaSS1lVDlLU0pRV0UzcG1URE9FbERZV1NUWXduR2dOUmdXQzg3MlpZVUhXMzUtYjVaUjlkSVhKZW84aVRCNUU2Ui1ubXh2UkYzUmJPQjBHSmVYaGNzbG9iVDZmQndOZEdYbVEzbXNPYUxNRnI3WFJYeEQ5MVMwbEVPb0t0LXc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "85b8719c04e7",
       "sectionId": "pakistan",
       "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
@@ -125,36 +144,17 @@
       ]
     },
     {
-      "id": "26275ad0a9f1",
+      "id": "f06840d93698",
       "sectionId": "pakistan",
-      "title": "JUI-F demands govt report on Fazl detention",
-      "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention",
-      "source": "The Express Tribune",
-      "publishedAt": "2026-12-18T17:41:20+00:00",
-      "summary": "ISLAMABAD: The Senate session on Friday turned into a protest over the alleged detention of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman, with party senators calling on the government to submit a report about the JUI-F chief’s “house arrest”. The party has consistently claimed that Fazl has remained detained at his residence in Multan since Nov 30, while government functionaries have denied the detention, with Parliamentary Affairs Minister Tariq Fazal Chaudhry maintaining earlier this month that the JUI-F chief was at his son’s residence of his own free will and was free to attend the National Assembly sessions. Raising the matter in the House, Senator Maulana Attaur Rehman claimed the JUI-F chief had been detained at his house for a long time while also drawing attention to his absence from NA sessions. He requested the speaker to ask the government about the JUI-F chi",
-      "coveredBy": [
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention"
-        },
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt"
-        }
-      ]
-    },
-    {
-      "id": "7ff1d5b56224",
-      "sectionId": "pakistan",
-      "title": "US approves $6bn in arms sales to Israel",
-      "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+      "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
+      "url": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T06:14:14+00:00",
-      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic for new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and Sy",
+      "publishedAt": "2026-12-19T06:38:41+00:00",
+      "summary": "United States President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, with Seoul saying the two leaders agreed to continue consultations. Escalating pressure on a key ally before the meeting at his Mar-a-Lago resort in Florida, Trump threatened to withdraw US troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the US. During the talks, the US “put particular emphasis” on the widening trade imbalance, said Lee’s national security adviser, Wi Sung-lac. In a media briefing, Wi did not give any figures or say whether any concrete measures had been agreed. He said Trump expressed hope that Washington and Seoul could work closely on issues including the US trade deficit and the cost of the US military presence, so the alliance could ",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+          "url": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap"
         }
       ]
     },
@@ -234,107 +234,115 @@
       ]
     },
     {
-      "id": "ca85667d92c1",
+      "id": "e967bb797917",
       "sectionId": "world",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T05:13:33+00:00",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T00:43:17+00:00",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
       "coveredBy": [
         {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+        },
+        {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "608b0fc128af",
+      "id": "3bf33dca431a",
       "sectionId": "world",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T04:47:47+00:00",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T00:22:17+00:00",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "coveredBy": [
         {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+        },
+        {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "d6739f273eaa",
+      "id": "2d7de5db6ed9",
       "sectionId": "world",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T03:33:24+00:00",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+      "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T06:52:02+00:00",
+      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
       "coveredBy": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "34139525e8ee",
+      "id": "c3f948593b23",
       "sectionId": "world",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T03:10:23+00:00",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "title": "Hull City under investigation by regulator over stadium security disclosure",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T06:32:13+00:00",
+      "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
       "coveredBy": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "f72d0b585bfc",
+      "id": "2ff91d981494",
       "sectionId": "world",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T01:58:10+00:00",
-      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+      "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T06:19:27+00:00",
+      "summary": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
       "coveredBy": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "ac6a99ff1e8c",
+      "id": "343b57659946",
       "sectionId": "world",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T00:33:50+00:00",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T05:45:38+00:00",
+      "summary": "Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.",
       "coveredBy": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "b95c99697efc",
+      "id": "63d3a9d4384c",
       "sectionId": "world",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T00:28:59+00:00",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T05:22:54+00:00",
+      "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
       "coveredBy": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss"
         }
       ]
     },
@@ -549,21 +557,6 @@
       ]
     },
     {
-      "id": "55e84521a50c",
-      "sectionId": "ai",
-      "title": "AI Interpretability Goodfire Raises 200 Million",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckp5VWtNRVBTQWJuOG1jQjV3Mlc1dnRwTVJQbzZsb2d6OFVkREw4QWZ3elhJcWZkUTZXOVAwWlhYVDliV1pxQk9JTmhjMnhyb0l0OFdxYURLOS1zdEpuNHZaX0xxOWltMUZ2dUg2SGx0dGFHSXRuS2N0NmphZlFTQ0x5c0pkNHMx?oc=5",
-      "source": "App Developer Magazine",
-      "publishedAt": "2026-12-18T23:00:26+00:00",
-      "summary": "AI Interpretability Goodfire Raises 200 Million App Developer Magazine",
-      "coveredBy": [
-        {
-          "source": "App Developer Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckp5VWtNRVBTQWJuOG1jQjV3Mlc1dnRwTVJQbzZsb2d6OFVkREw4QWZ3elhJcWZkUTZXOVAwWlhYVDliV1pxQk9JTmhjMnhyb0l0OFdxYURLOS1zdEpuNHZaX0xxOWltMUZ2dUg2SGx0dGFHSXRuS2N0NmphZlFTQ0x5c0pkNHMx?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ddc5bfcea823",
       "sectionId": "ai",
       "title": "A new AI-based multispectral imaging method improves apple defect classification",
@@ -609,6 +602,51 @@
       ]
     },
     {
+      "id": "48bec1958162",
+      "sectionId": "ai",
+      "title": "15 Artificial Intelligence Companies in Barcelona",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg?oc=5",
+      "source": "Built In",
+      "publishedAt": "2026-12-18T21:14:50+00:00",
+      "summary": "15 Artificial Intelligence Companies in Barcelona Built In",
+      "coveredBy": [
+        {
+          "source": "Built In",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "848c337295ce",
+      "sectionId": "startups",
+      "title": "Pakistan Airports Handle Record Flights in a Day",
+      "url": "https://propakistani.pk/2026/12/19/pakistan-airports-handle-record-flights-in-a-day/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T06:56:03+00:00",
+      "summary": "Pakistan’s airports handled 529 flights on Friday, marking the highest daily flight volume recorded in the recent past. Despite the … Read More",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/pakistan-airports-handle-record-flights-in-a-day/"
+        }
+      ]
+    },
+    {
+      "id": "72fe992ee80e",
+      "sectionId": "startups",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T06:11:26+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
+        }
+      ]
+    },
+    {
       "id": "920da65c9e5e",
       "sectionId": "startups",
       "title": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
@@ -624,92 +662,62 @@
       ]
     },
     {
-      "id": "80905670fb76",
+      "id": "d9b4ff9f0229",
       "sectionId": "startups",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TechCrunch Startups",
-      "publishedAt": "2026-12-18T19:29:10+00:00",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T05:17:10+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "TechCrunch Startups",
-          "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+          "source": "Hacker News",
+          "url": "https://opendingo.com/research/2026-11-popular-websites"
         }
       ]
     },
     {
-      "id": "6fc0939078ab",
+      "id": "f38db06257c9",
       "sectionId": "startups",
-      "title": "IMF Thinks Pakistanis Earning Rs. 33,000 Per Month Can Be Taxed",
-      "url": "https://propakistani.pk/2026/12/18/imf-thinks-pakistanis-earning-rs-33000-per-month-can-be-taxed/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-18T18:41:18+00:00",
-      "summary": "The International Monetary Fund (IMF) has lightly suggested a scenario in which Pakistan’s annual income tax threshold is reduced to … Read More",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T03:32:27+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/18/imf-thinks-pakistanis-earning-rs-33000-per-month-can-be-taxed/"
+          "source": "Hacker News",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
         }
       ]
     },
     {
-      "id": "4a8065289e5e",
+      "id": "b8da7594600b",
       "sectionId": "startups",
-      "title": "NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector",
-      "url": "https://propakistani.pk/2026/12/18/nust-appoints-lt-gen-r-engr-kashif-nazir-as-rector/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-18T17:49:35+00:00",
-      "summary": "The National University of Sciences and Technology (NUST) has appointed Lt Gen (R) Engr Kashif Nazir as its new Rector. … Read More",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T03:07:18+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/18/nust-appoints-lt-gen-r-engr-kashif-nazir-as-rector/"
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50960937"
         }
       ]
     },
     {
-      "id": "1e67905a49d6",
+      "id": "5824c53f5a7d",
       "sectionId": "startups",
-      "title": "IMF Calls for Gradual Removal of Withholding Taxes",
-      "url": "https://propakistani.pk/2026/12/18/imf-calls-for-gradual-removal-of-withholding-taxes/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-18T17:32:45+00:00",
-      "summary": "The International Monetary Fund (IMF) has called for gradually phasing out withholding taxes that are not directly based on income, … Read More",
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T02:24:14+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/18/imf-calls-for-gradual-removal-of-withholding-taxes/"
-        }
-      ]
-    },
-    {
-      "id": "167067fee66a",
-      "sectionId": "startups",
-      "title": "Fuel Prices Stable",
-      "url": "https://propakistani.pk/2026/12/18/fuel-prices-stable/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-18T17:16:29+00:00",
-      "summary": "The government has decided to keep the prices of high-speed diesel at Rs. 314 and petrol at Rs. 301 per … Read More",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/18/fuel-prices-stable/"
-        }
-      ]
-    },
-    {
-      "id": "63a765d593f6",
-      "sectionId": "startups",
-      "title": "IMF Says Pakistan’s Salaried Class Pays All the Taxes And Others Don’t",
-      "url": "https://propakistani.pk/2026/12/18/imf-says-pakistans-salaried-class-pays-all-the-taxes-and-others-dont/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-18T17:05:22+00:00",
-      "summary": "The International Monetary Fund (IMF) has urged Pakistan to expand its tax base by bringing more retailers, self-employed individuals and … Read More",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/18/imf-says-pakistans-salaried-class-pays-all-the-taxes-and-others-dont/"
+          "source": "Hacker News",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/"
         }
       ]
     },
@@ -853,21 +861,6 @@
       ]
     },
     {
-      "id": "07fdb24d8bd4",
-      "sectionId": "innovations",
-      "title": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer - KING5.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T00:32:00+00:00",
-      "summary": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer KING5.com",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "0f209f5f56e8",
       "sectionId": "innovations",
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -898,6 +891,36 @@
       ]
     },
     {
+      "id": "0b8dc41b6f32",
+      "sectionId": "innovations",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-18T22:55:08+00:00",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "coveredBy": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+        }
+      ]
+    },
+    {
+      "id": "65c1f36b9c28",
+      "sectionId": "ideas",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T06:11:26+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
+        }
+      ]
+    },
+    {
       "id": "3ebd5e15e614",
       "sectionId": "ideas",
       "title": "New Business Model: Mud Creek Dairy And Livestock selling dairy operation, continuing livestock production - Post Journal",
@@ -909,6 +932,21 @@
         {
           "source": "Paul Graham / Essays & Ideas",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpoN0FPSEwzMGlRU3R4QnR4SlgtVC1SRHZuZEF1YW5vcTVaSWlOWV9UYmdUNi1IaDJvbktYT1dieTBCTGtGZkgzWnB2cTZraFJaNnZrYWtpUnJlcmJta2RGLXI3SGRpQ29XVTU2cUJVa2U1dDVVY3dQQ0tOa1c2ZE1UZDVuZXV3dHNWbXdQOHNaTFJqVmlVUEdMbElVa0d3MjE4cmtIYnBMeHVRaXduS1J3SWFCMWNfbUV1VlYzV1JxQUJENk44S1gzWFNuUlRrc1F3X2FUbGpnZ3k4aURDMXBnYnVuVTlLMmJ5eXUtbVA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6583e881032b",
+      "sectionId": "ideas",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T05:17:10+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://opendingo.com/research/2026-11-popular-websites"
         }
       ]
     },
@@ -928,62 +966,32 @@
       ]
     },
     {
-      "id": "cb9f2ba06910",
+      "id": "bee2c57dc8ab",
       "sectionId": "ideas",
-      "title": "IMCO Examines Mexico’s Future of Work - MEXICONOW",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX205MHJZcFJyajU0aDlxUVkxRGktZ0dMSVF5Ym1vbkVsS29ROTBSak0yTGNpa3R3Mi1KTlFGaHVMRFQ4YXFIZmZ5eTFLT3ZEZE15TXhrMGw4VndIMnBLZUhWd0ZsYWlEMnJaSg?oc=5",
-      "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-18T22:33:59+00:00",
-      "summary": "IMCO Examines Mexico’s Future of Work MEXICONOW",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T03:32:27+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX205MHJZcFJyajU0aDlxUVkxRGktZ0dMSVF5Ym1vbkVsS29ROTBSak0yTGNpa3R3Mi1KTlFGaHVMRFQ4YXFIZmZ5eTFLT3ZEZE15TXhrMGw4VndIMnBLZUhWd0ZsYWlEMnJaSg?oc=5"
+          "source": "Y Combinator / HN",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
         }
       ]
     },
     {
-      "id": "907fee137ace",
+      "id": "eb4bb40a64e6",
       "sectionId": "ideas",
-      "title": "The Future of Work: What Will Humans Do When AI and Robots Generate Endless Wealth? - Tekedia",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVFIbUJNbnd6MV9PVWlXQ3hfRV9fTjg4dW5zSXQzY2VtRHhKZ1VET2lyQ19lRzNRWDRVZjhWLTViZ3FqcHcxSVB6ajk2TG1hY1BObWJQNUZVOGNnaGxHcjNhemN2TGFNWUlzbWJiTWNRVE4teFFZRUE0X2RObzVfZ0lIQ0ZKd3Y1MWlPRkhEaV9XWjJpUTVKU0tYeDUxLW4zNzlVN2g2SFhRZw?oc=5",
-      "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-18T17:39:52+00:00",
-      "summary": "The Future of Work: What Will Humans Do When AI and Robots Generate Endless Wealth? Tekedia",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T03:07:18+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
-          "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVFIbUJNbnd6MV9PVWlXQ3hfRV9fTjg4dW5zSXQzY2VtRHhKZ1VET2lyQ19lRzNRWDRVZjhWLTViZ3FqcHcxSVB6ajk2TG1hY1BObWJQNUZVOGNnaGxHcjNhemN2TGFNWUlzbWJiTWNRVE4teFFZRUE0X2RObzVfZ0lIQ0ZKd3Y1MWlPRkhEaV9XWjJpUTVKU0tYeDUxLW4zNzlVN2g2SFhRZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ac14da233def",
-      "sectionId": "ideas",
-      "title": "Future of work: Cracking the code to careers in cyberspace - Irish Examiner",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5",
-      "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-18T14:29:00+00:00",
-      "summary": "Future of work: Cracking the code to careers in cyberspace Irish Examiner",
-      "coveredBy": [
-        {
-          "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b2142760a68d",
-      "sectionId": "ideas",
-      "title": "The future of work isn't human vs AI it's human with AI - People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmxUUHdhWTFFVWRvR24zR1BIU01HWEVOMGNXdG1pVjNnZThzSnVtUmN3OWlZbXFSakJzeGE2X0hHcDhoMDVRdXpSeFpNcXU3Z1ZnQXpad3hreTB1ejFYTzRhbHN5eXhabGRpTlZraHd4UEctZjFNckxadjJ4em9QWTJFVVFoMXBINWpacVdkN3BxdHNKT1Fma0h4NXBLS1pzUFRMMWIxdkVhLXJqSzVJSGJhMGl3MDVW?oc=5",
-      "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-18T06:22:04+00:00",
-      "summary": "The future of work isn't human vs AI it's human with AI People Matters - HR News",
-      "coveredBy": [
-        {
-          "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmxUUHdhWTFFVWRvR24zR1BIU01HWEVOMGNXdG1pVjNnZThzSnVtUmN3OWlZbXFSakJzeGE2X0hHcDhoMDVRdXpSeFpNcXU3Z1ZnQXpad3hreTB1ejFYTzRhbHN5eXhabGRpTlZraHd4UEctZjFNckxadjJ4em9QWTJFVVFoMXBINWpacVdkN3BxdHNKT1Fma0h4NXBLS1pzUFRMMWIxdkVhLXJqSzVJSGJhMGl3MDVW?oc=5"
+          "source": "Y Combinator / HN",
+          "url": "https://news.ycombinator.com/item?id=50960937"
         }
       ]
     }
