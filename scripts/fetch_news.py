@@ -263,9 +263,9 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
 
 
 DEFAULT_GEMINI_MODELS = [
-    "gemini-2.5-flash-lite",
     "gemini-flash-latest",
-    "gemini-2.0-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
 ]
 
 
@@ -293,7 +293,7 @@ def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | 
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
+            with urllib.request.urlopen(req, timeout=50) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             text = body["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
@@ -327,9 +327,9 @@ def enrich_with_gemini(
       2) 60-second Executive Brief (4 bullets)
       3) Idea / Startup of the Day spotlight
     """
-    # Summarize in batches of 20 stories so prompts stay fast & reliable
-    for i in range(0, len(stories), 20):
-        batch = stories[i : i + 20]
+    # Summarize in batches of 12 stories so each call finishes quickly without timeouts
+    for i in range(0, len(stories), 12):
+        batch = stories[i : i + 12]
         compact_input = [
             {
                 "id": s["id"],
@@ -469,7 +469,7 @@ def main() -> int:
         )
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    model = os.environ.get("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
 
     if api_key and all_stories:
         print(f"Enriching {len(all_stories)} stories with Gemini ({model})...")
