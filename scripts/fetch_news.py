@@ -304,6 +304,44 @@ def enrich_thin_excerpts(stories: list[dict[str, Any]]) -> None:
         list(pool.map(_fill, thin))
 
 
+def call_github_models_json(prompt: str, token: str, model: str = "openai/gpt-4o-mini") -> dict[str, Any] | None:
+    """Call GitHub Models inference API using the built-in GITHUB_TOKEN."""
+    url = "https://models.github.ai/inference/chat/completions"
+    payload = {
+        "model": model,
+        "temperature": 0.2,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": "You are a precise news editor. Return ONLY valid JSON."},
+            {"role": "user", "content": prompt},
+        ],
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": USER_AGENT,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=40) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        text = body["choices"][0]["message"]["content"]
+        return _extract_json_object(text)
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+        print(f"  [warn] GitHub Models ({model}) HTTP {exc.code}: {err_body}", file=sys.stderr)
+        return None
+    except Exception as exc:
+        print(f"  [warn] GitHub Models ({model}) failed: {exc}", file=sys.stderr)
+        return None
+
+
 def call_openrouter_json(prompt: str, api_key: str, model: str = "openrouter/free") -> dict[str, Any] | None:
     """Call OpenRouter free router API requesting JSON output."""
     url = "https://openrouter.ai/api/v1/chat/completions"
@@ -446,6 +484,8 @@ def enrich_with_ai(
       3) Idea / Startup of the Day spotlight
     """
     def _call(prompt: str, batch_idx: int = 0) -> dict[str, Any] | None:
+        if provider == "github":
+            return call_github_models_json(prompt, api_key, candidates[0])
         if provider == "openrouter":
             return call_openrouter_json(prompt, api_key, candidates[0])
         return call_groq_json(prompt, api_key, candidates, start_idx=batch_idx)
@@ -594,6 +634,8 @@ def main() -> int:
 
     openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
     openrouter_model = os.environ.get("OPENROUTER_MODEL", "openrouter/free").strip() or "openrouter/free"
+    github_token = os.environ.get("GITHUB_TOKEN", "").strip()
+    github_model = os.environ.get("GITHUB_AI_MODEL", "openai/gpt-4o-mini").strip() or "openai/gpt-4o-mini"
     groq_key = os.environ.get("GROQ_API_KEY", "").strip()
     custom_model = os.environ.get("GROQ_MODEL", "").strip()
 
@@ -601,6 +643,10 @@ def main() -> int:
         print(f"Enriching {len(all_stories)} stories with OpenRouter ({openrouter_model})...")
         executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "openrouter", openrouter_key, [openrouter_model])
         summarizer_mode = f"ai:{openrouter_model}"
+    elif github_token and all_stories:
+        print(f"Enriching {len(all_stories)} stories with GitHub Models ({github_model})...")
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "github", github_token, [github_model])
+        summarizer_mode = f"ai:github/{github_model}"
     elif groq_key and all_stories:
         discovered = discover_groq_models(groq_key)
         candidates = ([custom_model] + [m for m in discovered if m != custom_model]) if custom_model else discovered
