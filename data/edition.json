@@ -1,10 +1,10 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-19T22:03:58.289106+05:00",
+  "generatedAt": "2026-12-19T22:32:48.642649+05:00",
   "dateLabel": "Saturday, December 19, 2026",
-  "timeLabel": "10:03 PM PKT",
+  "timeLabel": "10:32 PM PKT",
   "editionPeriod": "Evening Edition",
-  "summarizerMode": "ai:github/openai/gpt-4o-mini",
+  "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
@@ -14,9 +14,9 @@
     },
     {
       "tag": "World",
-      "headline": "Sudan war still world's largest humanitarian crisis",
-      "detail": "Skip to main menu Skip to more DW sites In focus Ukraine AfD Epstein files Latest audio Latest videos Live TV Advertisement https://p.dw.com/p/5QmBB Prefer DW on Google Inside Sudan, 8.6 million people have been displace",
-      "storyId": "c7a7a7fd70f5"
+      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "detail": "Concern has been growing across Europe over Russian moves against countries backing Ukraine. Image source, Reuters Image caption, The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing R",
+      "storyId": "01ba195f49d5"
     },
     {
       "tag": "AI & Tech",
@@ -26,17 +26,17 @@
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Googlebooks Can Now Run Over 100 Desktop Linux Apps in Their Own Windows",
-      "detail": "Google has released an early preview of Apps Lab, a new Googlebook feature that installs and runs desktop Linux apps such as GIMP, Blender, Inkscape and LibreOffice in their own resizable windows, right alongside Android",
-      "storyId": "d59aca8fc452"
+      "headline": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
+      "detail": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated wi",
+      "storyId": "f9f39c075379"
     }
   ],
   "spotlight": {
-    "storyId": "d59aca8fc452",
-    "title": "Googlebooks Can Now Run Over 100 Desktop Linux Apps in Their Own Windows",
-    "whatItIs": "Google has released an early preview of Apps Lab, a new Googlebook feature that installs and runs desktop Linux apps such as GIMP, Blender, Inkscape and LibreOffice in their own resizable windows, right alongside Android apps and without going through the Term",
+    "storyId": "f9f39c075379",
+    "title": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
+    "whatItIs": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated with the National Database and Registratio",
     "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/19/googlebooks-can-now-run-over-100-desktop-linux-apps-in-their-own-windows/",
+    "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/",
     "source": "ProPakistani"
   },
   "sections": [
@@ -112,7 +112,7 @@
       "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
       "source": "Dawn",
       "publishedAt": "2026-12-19T15:00:27+00:00",
-      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone. The United Nations Security Council (UNSC) has also condemned the Israeli attack, with council members calling on the UN to swiftly investigate the matter. After travelling to Israel on Friday to visit wounded Nepalese peacekeepers who were evacuated to Israel for treatment, Nepal’s Foreign Minister Shisir Khanal was in Damascus on Saturday to meet his Syrian counterpart, Asaad al-Shaibani. Nepalese Foreign Minister S",
+      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -135,7 +135,7 @@
       "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh",
       "source": "Dawn",
       "publishedAt": "2026-12-19T16:49:23+00:00",
-      "summary": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said party activists had called for a blockade and erected barricades in several parts of Gopalganj, a party stronghold and Hasina’s hometown, as well as neighbouring districts. Vishmadev Mondol, a doctor at Muksudpur Upazila Health Complex in Gopalganj, said two deceased people were brought to the facility. “Both had gunshot wounds to the head, while several others were also injured by gunfire,” Mondol told AFP . The health complex does not have the capacity to handle the wounded, so they were referred to other hospitals, he added. Amina Nusrat, another doctor working in Rajoir in neighbouring Madaripur district, separately confirmed two deaths. “Two individuals were brought",
+      "summary": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said party activists had called for a blockade and erected barricades in several parts of Gopalganj, a party stronghold and Hasina’s hometown, as well as neighbouring districts.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -154,7 +154,7 @@
       "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
       "source": "Dawn",
       "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn. Although initially planned for three months, the scheme was extended in view of public needs, benefiting around 20 million families, comprising 100m people, across the country, the spokesperson said. The spokesperson said approximately 140 million fuel tokens were utilised under the scheme. Motorcycle, rickshaw and Qingqi owners received weekly relief of Rs500, while owners of vehicles with engine capacities of up to 8",
+      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -173,7 +173,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
       "source": "The Hindu",
       "publishedAt": "2026-12-19T11:41:55+00:00",
-      "summary": "Pakistan condemns killing of 'civilian' by BSF The Hindu Pakistani farmer shot dead by Indian Border Security Force in Kasur village Dawn Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border Geo News FO condemns civilian's killing by Indian BSF, warns incidents pushing two countries down a 'dangerous path' The Express Tribune BSF kills armed Pakistani intruder in Ferozepur | Tap to know more | Inshorts Inshorts",
+      "summary": "Pakistan condemns killing of 'civilian' by BSF The Hindu Pakistani farmer shot dead by Indian Border Security Force in Kasur village Dawn FO condemns civilian's killing by Indian BSF, warns incidents pushing two countries down a 'dangerous path' The Express Tribune Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border Geo News BSF kills armed Pakistani intruder in Ferozepur | Tap to know more | Inshorts Inshorts",
       "coveredBy": [
         {
           "source": "The Hindu",
@@ -192,7 +192,7 @@
       "url": "https://tribune.com.pk/story/2646392/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
       "source": "The Express Tribune",
       "publishedAt": "2026-12-19T08:54:17+00:00",
-      "summary": "Luigi Mangione was sentenced on Friday to 35 years in prison on federal stalking charges related to his deadly shooting of a US health insurance executive in New York. The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathised with Mangione’s anger at the country’s for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett, who sentenced Mangione to 425 months’ imprisonment, said he had “decided to commit an unfathomable act of deep moral evil”. Mangione believed he was “striking a blow” to the health care industry by killing Thompson, she said. Thompson’s family said they were “deeply disappointed that today’s se",
+      "summary": "Luigi Mangione was sentenced on Friday to 35 years in prison on federal stalking charges related to his deadly shooting of a US health insurance executive in New York. The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024.",
       "coveredBy": [
         {
           "source": "The Express Tribune",
@@ -211,7 +211,7 @@
       "url": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress",
       "source": "The Express Tribune",
       "publishedAt": "2026-12-19T08:01:22+00:00",
-      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and ",
+      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”.",
       "coveredBy": [
         {
           "source": "The Express Tribune",
@@ -230,7 +230,7 @@
       "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
       "source": "Dawn",
       "publishedAt": "2026-12-19T16:46:27+00:00",
-      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday. The R4, which consists of Pakistan, Turkiye, Egypt and Saudi Arabia, and the E4 — comprising the United Kingdom, France, Germany and Italy — discussed key regional issues and ongoing diplomatic efforts in the Gulf. According to statements issued by the Foreign Office on Saturday, DPM Dar met with Prince Faisal, UK’s top diplomat Ed Miliband, France’s FM Jean-Noël Barrot and Italy’s FM Antonio Tajani on the sidelines of the R4+E4 gathering. In their “warm and cordial” meeting, Dar and Prince Faisal underscored the “special bond between Pakistan and Saudi Arabi",
+      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -239,17 +239,47 @@
       ]
     },
     {
-      "id": "d10ff3853cc1",
+      "id": "81726c2acf13",
       "sectionId": "pakistan",
-      "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
-      "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T16:07:22+00:00",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks amid growing sentiment across the political spectrum supporting the creation of new administrative units , increasing pressure on the PPP, which opposes the creation of new provinces in Sindh. In a video statement played at the Ayaz Melo, a cultural festival dedicated to Sindhi poet Shaikh Ayaz, the PPP chief alleged that there was a plot to divide Sindh and that the people would foil it by standing united. چیئرمین بلاول بھٹو زرداری نے ایاز میلو کے منتظمین کا شکریہ ادا کرتے ہوئے کہا کہ میں معذرت خواہ ہوں کہ اس بار میں ایاز میلو کے ایونٹ میں شریک نہیں ہوسکا۔ دعاگو ہوں کہ ایاز میلو کا ایونٹ کامیاب ہو اور امید کرتا ہوں کہ مجھے ایک بار پھر شرکت کا موقع ملے گا۔ ہمارے صوبے کے خلاف کچھ",
+      "title": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5",
+      "source": "RADIO PAKISTAN",
+      "publishedAt": "2026-12-19T16:18:51+00:00",
+      "summary": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary RADIO PAKISTAN The Quaid, 2026 Dawn Embassy celebrates 150th birthday of Quaid-e-Azam The Nation (Pakistan ) Lahore’s Liberty Chowk set for December 25 concert 24 News HD More administrative units imperative for better governance: Ahsan Iqbal The News Pakistan",
       "coveredBy": [
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
+          "source": "RADIO PAKISTAN",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "01ba195f49d5",
+      "sectionId": "world",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-19T17:22:40+00:00",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine. Image source, Reuters Image caption, The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "5d86a7da8878",
+      "sectionId": "world",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T17:19:35+00:00",
+      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media. Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
         }
       ]
     },
@@ -260,7 +290,7 @@
       "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
       "source": "DW World",
       "publishedAt": "2026-12-19T16:49:00+00:00",
-      "summary": "Skip to main menu Skip to more DW sites In focus Ukraine AfD Epstein files Latest audio Latest videos Live TV Advertisement https://p.dw.com/p/5QmBB Prefer DW on Google Inside Sudan, 8.6 million people have been displaced due to the fighting and another 4.7 million have fled abroad Image: Osman Bakir/Anadolu/picture alliance Advertisement It's a grim record: For the fourth consecutive year, aid organization International Rescue Committee has put Sudan at the top of its annual emergency watch list . Published mid-December, the list highlights the 20 countries most at risk of new or worsening hu",
+      "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict. \"A brutal civil war between the Sudanese Armed Forces (SAF) and Rapid Support Forces (RSF) continues,\" the organization wrote, describing the conflict as \"the largest humanitarian crisis ever recorded [that is] set to deteriorate in 2027.\" The situation for civilians is dire.",
       "coveredBy": [
         {
           "source": "DW World",
@@ -275,26 +305,11 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T16:46:55+00:00",
-      "summary": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy Actors dressed as Palestinian prisoners in London to protest Israel’s death penalty law, which mandates execution for Palestinians convicted of killing Israelis in ‘terror’ attacks. Protesters gathered outside Israel’s UK embassy as Qadri Samara faces becoming the first to be executed.",
+      "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law. ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy Actors dressed as Palestinian prisoners in London to protest Israel’s death penalty law, which mandates execution for Palestinians convicted of killing Israelis in ‘terror’ attacks. Protesters gathered outside Israel’s UK embassy as Qadri Samara faces becoming the first to be executed.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "01ba195f49d5",
-      "sectionId": "world",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T16:20:25+00:00",
-      "summary": "Image source, Reuters Image caption, The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -305,7 +320,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-19T15:59:59+00:00",
-      "summary": "Image source, Reuters Image caption, The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast.",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences. Image source, Reuters Image caption, The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.",
       "coveredBy": [
         {
           "source": "BBC World",
@@ -320,7 +335,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T15:45:05+00:00",
-      "summary": "x whatsapp-stroke copylink google Add Al Jazeera on Google info Destruction in Khiam and at its former prison, now an Israeli military position, seen from Kfarchouba in southern Lebanon on December 1, 2026 [File: Raghed Waked/Reuters] By Al Jazeera Staff and AFP Published On 19 Dec 2026 19 Dec 2026 Two people have been killed in an Israeli drone attack on a vehicle in southern Lebanon, according to Lebanese state media. Emergency workers recovered the bodies on Saturday, a day after the strike. The attack followed a United Nations Security Council (UNSC) vote on arrangements for UN peacekeeper",
+      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory. x whatsapp-stroke copylink google Add Al Jazeera on Google info Destruction in Khiam and at its former prison, now an Israeli military position, seen from Kfarchouba in southern Lebanon on December 1, 2026 [File: Raghed Waked/Reuters] By Al Jazeera Staff and AFP Published On 19 Dec 2026 19 Dec 2026 Two people have been killed in an Israeli drone attack on a vehicle in southern...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -335,26 +350,11 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T15:11:58+00:00",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, closing roads, raiding towns and arresting Palestinians. In Gaza, Israeli strikes kill several people, including a child, as Prime Minister Gadi Eisenkot vows to keep troops in the enclave. Al Jazeera’s Reem Takieddine has more.",
+      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians. Jerusalem Daily: Israel tightens grip on occupied West Bank",
       "coveredBy": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "d655bf2fe610",
-      "sectionId": "world",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T15:11:18+00:00",
-      "summary": "x whatsapp-stroke copylink google Add Al Jazeera on Google info Gannon Ken Van Dyke, centre, arrives on the first day of jury selection for his trial in Manhattan, December 7 [Jeenah Moon/Reuters] By Reuters and The Associated Press Published On 19 Dec 2026 19 Dec 2026 A ⁠⁠US soldier accused of using his knowledge ⁠⁠of secret plans to abduct Venezuela’s then President Nicolas Maduro to win more than $400,000 on Polymarket has been convicted of wire fraud, but acquitted of four other charges at his insider trading trial.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
         }
       ]
     },
@@ -365,7 +365,7 @@
       "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T15:30:01+00:00",
-      "summary": "Promotions, year-end bonuses, shiny accolades: It can feel like everyone else is getting good news as the year comes to a close. And sometimes a friend or colleague's big win can hit you sideways. It can be very confusing and lonely to want to be happy for someone but realize you can't be. This feeling is often chalked up to envy or jealousy. They are often used interchangeably, but there is a distinction between them. Envy manifests as \"I want what you have,\" while jealousy is \"I'm afraid of losing what I have to someone else.\" It could be envy, jealousy or both — but there is also often a la",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes. Promotions, year-end bonuses, shiny accolades: It can feel like everyone else is getting good news as the year comes to a close. And sometimes a friend or colleague's big win can hit you sideways. It can be very confusing and lonely to want to be happy for someone but realize you can't be. This feeling is often chalked up to envy or jealousy.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -380,7 +380,7 @@
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T14:59:19+00:00",
-      "summary": "Just two weeks after \" Grand Theft Auto VI ,\" the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions. The interesting part? He was playing on a PC, even though GTA VI's developer, Rockstar Games, is yet to even announce a PC launch date, having only released the game on PlayStation and Xbox on Nov. 19.",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. Just two weeks after \" Grand Theft Auto VI ,\" the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -395,7 +395,7 @@
       "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T14:30:01+00:00",
-      "summary": "A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress . With Democrats poised to take control of both the House and Senate in January, two longtime backers of retirement savings legislation are in line to lead the tax-writing committees that would consider many of the proposals: Rep. Richard Neal, D-Mass., will chair the House Ways and Means Committee, and Sen. Ron Wyden, D-Ore., is expected to be chairman of the Senate Finance Committee.",
+      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others. A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress .",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -455,7 +455,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T13:01:23+00:00",
-      "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\". To play this video you need to enable JavaScript in your browser. This video can not be played Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -470,7 +470,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T11:22:34+00:00",
-      "summary": "Image source, Amy Lam - Durrell Wildlife Conservation Trust Image caption, Artists are being invited to submit designs for a new public art trail featuring bears and bees Artists are being invited to submit designs for a new public art trail honouring wildlife. Jersey Zoo said the trail featuring bears and bees celebrated the return of Asiatic black bears to the zoo , while the bees represented conservation efforts around the world.",
+      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail. Image source, Amy Lam - Durrell Wildlife Conservation Trust Image caption, Artists are being invited to submit designs for a new public art trail featuring bears and bees Jersey Zoo said the trail featuring bears and bees celebrated the return of Asiatic black bears to the zoo , while the bees represented conservation efforts around the world.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -485,7 +485,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
       "publishedAt": "2026-12-19T07:15:33+00:00",
-      "summary": "Image source, Getty Images Image caption, People have been finding sustainable ways to decorate their home and buy gifts this Christmas Christmas is traditionally a time for giving. But for some people the most meaningful presents are ones made with love. From handmade decorations and upcycled presents, to pre-loved gifts and experience days, people are finding new ways to make Christmas more sustainable.",
+      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch. Image source, Getty Images Image caption, People have been finding sustainable ways to decorate their home and buy gifts this Christmas Christmas is traditionally a time for giving. But for some people the most meaningful presents are ones made with love.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -546,14 +546,14 @@
       "id": "7da1d9d29522",
       "sectionId": "ai",
       "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5",
       "source": "Anadolu Ajansı",
       "publishedAt": "2026-12-19T15:17:20+00:00",
       "summary": "Anthropic Restricts Claude’s AI Research Capabilities Over Fears Of Uncontrolled Development Arise News",
       "coveredBy": [
         {
           "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5"
         },
         {
           "source": "Arise News",
@@ -637,13 +637,28 @@
       ]
     },
     {
+      "id": "f9f39c075379",
+      "sectionId": "startups",
+      "title": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
+      "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-19T17:03:48+00:00",
+      "summary": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated with the National Database and Registration Authority (NADRA). Differences in the English spelling of names or dates of birth could prevent applicants from completing their online renewal applications or cause delays.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/"
+        }
+      ]
+    },
+    {
       "id": "d59aca8fc452",
       "sectionId": "startups",
       "title": "Googlebooks Can Now Run Over 100 Desktop Linux Apps in Their Own Windows",
       "url": "https://propakistani.pk/2026/12/19/googlebooks-can-now-run-over-100-desktop-linux-apps-in-their-own-windows/",
       "source": "ProPakistani",
       "publishedAt": "2026-12-19T16:33:41+00:00",
-      "summary": "Google has released an early preview of Apps Lab, a new Googlebook feature that installs and runs desktop Linux apps such as GIMP, Blender, Inkscape and LibreOffice in their own resizable windows, right alongside Android apps and without going through the Terminal. Google’s Mishaal Rahman announced the feature on Reddit . Apps Lab is the first feature in Googlebook Labs, a new section for experimental features, and it is available now on Intel and Qualcomm Googlebooks . Apps Lab sets up Debian 13 automatically when it is launched, then shows an app store-style catalog of desktop Linux apps acr",
+      "summary": "Google has released an early preview of Apps Lab, a new Googlebook feature that installs and runs desktop Linux apps such as GIMP, Blender, Inkscape and Google’s Mishaal Rahman announced the feature on Reddit . Apps Lab is the first feature in Googlebook Labs, a new section for experimental features, and it is available now on Intel and Qualcomm Googlebooks .",
       "coveredBy": [
         {
           "source": "ProPakistani",
@@ -658,7 +673,7 @@
       "url": "https://propakistani.pk/2026/12/19/android-18-may-finally-explain-what-your-phones-hidden-system-apps-do/",
       "source": "ProPakistani",
       "publishedAt": "2026-12-19T16:24:26+00:00",
-      "summary": "Google could make it much easier to understand the system apps on your Android phone. Android 18 may group these preinstalled apps by the services they provide, so you can see which ones work together. The feature was spotted in Android 18 Beta 2 during an APK teardown by Android Authority . It is based on work-in-progress code, so it may not reach the final release. Android Authority found a new section called System apps and services under Settings > System. After activating it, the publication found a single option inside, called Additional packages.",
+      "summary": "Google could make it much easier to understand the system apps on your Android phone. Android 18 may group these preinstalled apps by the services they The feature was spotted in Android 18 Beta 2 during an APK teardown by Android Authority . It is based on work-in-progress code, so it may not reach the final release. Android Authority found a new section called System apps and services under Settings > System.",
       "coveredBy": [
         {
           "source": "ProPakistani",
@@ -673,7 +688,7 @@
       "url": "https://emreed.net/LowTech_Directory",
       "source": "Hacker News",
       "publishedAt": "2026-12-19T16:16:56+00:00",
-      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood. To sum up the ethos of this webring, I'd like to quote from an interview with Kris De Decker:",
+      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood.",
       "coveredBy": [
         {
           "source": "Hacker News",
@@ -688,7 +703,7 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
       "publishedAt": "2026-12-19T16:14:51+00:00",
-      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date LICENSE LICENSE README.md README.md View all files Repository files navigation MIT + NO CLAUDE License ( MITNC-1.0 )",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Hacker News",
@@ -703,7 +718,7 @@
       "url": "https://propakistani.pk/2026/12/19/gpt-6-makes-ai-code-reviews-20-more-useful/",
       "source": "ProPakistani",
       "publishedAt": "2026-12-19T16:14:18+00:00",
-      "summary": "AI code review startup Qodo says moving to OpenAI’s GPT-6 models increased the share of bug findings that developers actually acted on by about 20%, while GPT-5.6 cut its review costs and time compared to GPT-5.5. The figures come from an OpenAI customer story published on December 18, based on Qodo’s own internal benchmark and usage data. Qodo tests new models on realistic pull requests that contain validated bugs and rule violations. A finding only counts if it names both the issue and its location. The tests also record the time and cost of each review.",
+      "summary": "AI code review startup Qodo says moving to OpenAI's GPT-6 models increased the share of bug findings that developers actually acted on by about 20%, while The figures come from an OpenAI customer story published on December 18, based on Qodo’s own internal benchmark and usage data. Qodo tests new models on realistic pull requests that contain validated bugs and rule violations. A finding only counts if it names both the issue and its location.",
       "coveredBy": [
         {
           "source": "ProPakistani",
@@ -718,26 +733,11 @@
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Hacker News",
       "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. In fact, in my own house, for multiple decades, I've purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are",
+      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.",
       "coveredBy": [
         {
           "source": "Hacker News",
           "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
-        }
-      ]
-    },
-    {
-      "id": "abdb3d51c5c2",
-      "sectionId": "startups",
-      "title": "Major Water, Sewerage and Road Projects Underway Across Punjab",
-      "url": "https://propakistani.pk/2026/12/19/major-water-sewerage-and-road-projects-underway-across-punjab/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T15:54:35+00:00",
-      "summary": "Major water supply, sewerage, drainage, road and urban infrastructure projects are underway across seven cities in Punjab to improve public services and municipal facilities. The Chief Minister’s Inspection Team (CMIT), under the supervision of Special Assistant to the Chief Minister Shoaib Mirza, has reviewed ongoing development projects in Rawalpindi, Gujranwala, Faisalabad, Vehari, Lodhran, Kamoke and Jalalpur Jattan. The inspections were conducted on the directives of Punjab Chief Minister Maryam Nawaz Sharif to monitor projects under the Punjab Development Programme and other public welfa",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/major-water-sewerage-and-road-projects-underway-across-punjab/"
         }
       ]
     },
@@ -757,6 +757,36 @@
         {
           "source": "WSJ",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d28e8bec0a94",
+      "sectionId": "finance",
+      "title": "MacKenzie Scott gives record $5.2 million to central Alabama food bank",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOGJoOTVyNjc2Z1BQQTZzbmwycHBicmc2elMxNElERldrdTJ0ZmFIajBVTzNoMzlCREFhTm01a2JVY2RPMmdmcllNTkg0VlRQaW53TFBmY3Bwajk3UE96Tlc1Q0s0MU9DTWxETW0za182UTFLRkNLQm1EZjRYUmtQcVI4TVAyTU93OHdtSF96TXVudTdBaG9ZN0pQZWxzcFlpRmxwdEhTZnjSAbwBQVVfeXFMTTJEQ3RJWDNpLUx5ZzN3b0xfMEZvV2RzQVdxQ0ZQT2JQNjNSSjU0ajVfV3NZZjZpVENtcXBocF9CUHB5R0pTellRSlVYMnljUklhQWVtM1Mwdnhkb3l6VEU4VHFzYTRKZGthQVBiRzRvdVJtay1NWlRMaFFzWW5VNEc0Q1dfUURBcHlGSjNTTzV1ZzFmb2NVQTNWQU84VFNpZXdSdzBrdnZaaElMUjdRc2pDajZRbEZ0OTZ6Y2k?oc=5",
+      "source": "AL.com",
+      "publishedAt": "2026-12-19T17:22:00+00:00",
+      "summary": "MacKenzie Scott gives record $5.2 million to central Alabama food bank AL.com",
+      "coveredBy": [
+        {
+          "source": "AL.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOGJoOTVyNjc2Z1BQQTZzbmwycHBicmc2elMxNElERldrdTJ0ZmFIajBVTzNoMzlCREFhTm01a2JVY2RPMmdmcllNTkg0VlRQaW53TFBmY3Bwajk3UE96Tlc1Q0s0MU9DTWxETW0za182UTFLRkNLQm1EZjRYUmtQcVI4TVAyTU93OHdtSF96TXVudTdBaG9ZN0pQZWxzcFlpRmxwdEhTZnjSAbwBQVVfeXFMTTJEQ3RJWDNpLUx5ZzN3b0xfMEZvV2RzQVdxQ0ZQT2JQNjNSSjU0ajVfV3NZZjZpVENtcXBocF9CUHB5R0pTellRSlVYMnljUklhQWVtM1Mwdnhkb3l6VEU4VHFzYTRKZGthQVBiRzRvdVJtay1NWlRMaFFzWW5VNEc0Q1dfUURBcHlGSjNTTzV1ZzFmb2NVQTNWQU84VFNpZXdSdzBrdnZaaElMUjdRc2pDajZRbEZ0OTZ6Y2k?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41e7d22e5332",
+      "sectionId": "finance",
+      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjdINzVVMTZVRXlNdmxCY0dXR0FyeHhLbWVQUlZwSHAxMkhxOU1CSEZ3bVNKNTJ4b2YtcUxiWGVOSWQzcHdwMEd1SVNLSGRWRXA1NjJaX1lQS2NKMnlQWUlFWlBTVTNPb3dyajNDQjhPdFlqQ1BUUk8yRTB4T2VZVUxfb0tTTGpxc3ZSWjBWdWh2WU9NOHlzM1I3TlRaM3lpWHFjb2M3VWVDRjFPbGYxRlJDNlM?oc=5",
+      "source": "Daily News Egypt",
+      "publishedAt": "2026-12-19T16:33:48+00:00",
+      "summary": "CBE explains decision to keep interest rates unchanged amid inflation risks Daily News Egypt",
+      "coveredBy": [
+        {
+          "source": "Daily News Egypt",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjdINzVVMTZVRXlNdmxCY0dXR0FyeHhLbWVQUlZwSHAxMkhxOU1CSEZ3bVNKNTJ4b2YtcUxiWGVOSWQzcHdwMEd1SVNLSGRWRXA1NjJaX1lQS2NKMnlQWUlFWlBTVTNPb3dyajNDQjhPdFlqQ1BUUk8yRTB4T2VZVUxfb0tTTGpxc3ZSWjBWdWh2WU9NOHlzM1I3TlRaM3lpWHFjb2M3VWVDRjFPbGYxRlJDNlM?oc=5"
         }
       ]
     },
@@ -782,7 +812,7 @@
       "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
       "source": "Dawn Business",
       "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn. Although initially planned for three months, the scheme was extended in view of public needs, benefiting around 20 million families, comprising 100m people, across the country, the spokesperson said. The spokesperson said approximately 140 million fuel tokens were utilised under the scheme. Motorcycle, rickshaw and Qingqi owners received weekly relief of Rs500, while owners of vehicles with engine capacities of up to 8",
+      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn.",
       "coveredBy": [
         {
           "source": "Dawn Business",
@@ -810,43 +840,13 @@
       ]
     },
     {
-      "id": "39f914926c02",
-      "sectionId": "finance",
-      "title": "US cuts access to billions of dollars in foreign reserves of African nation sitting on 48 billion barrels of oil",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFV2SDJvaFhmc3NfSm9JZVJ3M0c2ZU1qZXRxYmRtOGYzSExGU1FCZGV0d2xGemhFLWJEZ2xTUHhDdlNCMFlwTF9SY3hpSjhBSkkxRWdTNnJ1aDlCeHlvZm1rVEN3MDFjTG1IR3BuZDZGS1dHMmtTZzkxRExLam96SnZaVDZ0ZDc1enpzWl9pWVJoXzkxN1ZIZXJQOWRMU0ZndzFPcVBuVjNWNk93dGFjY1NFYzdMZlhudmJPd2NvcDdVX3IwNjFland5a2trRFdxTnpqN2VTbw?oc=5",
-      "source": "Business Insider Africa",
-      "publishedAt": "2026-12-19T11:08:44+00:00",
-      "summary": "US cuts access to billions of dollars in foreign reserves of African nation sitting on 48 billion barrels of oil Business Insider Africa",
-      "coveredBy": [
-        {
-          "source": "Business Insider Africa",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFV2SDJvaFhmc3NfSm9JZVJ3M0c2ZU1qZXRxYmRtOGYzSExGU1FCZGV0d2xGemhFLWJEZ2xTUHhDdlNCMFlwTF9SY3hpSjhBSkkxRWdTNnJ1aDlCeHlvZm1rVEN3MDFjTG1IR3BuZDZGS1dHMmtTZzkxRExLam96SnZaVDZ0ZDc1enpzWl9pWVJoXzkxN1ZIZXJQOWRMU0ZndzFPcVBuVjNWNk93dGFjY1NFYzdMZlhudmJPd2NvcDdVX3IwNjFland5a2trRFdxTnpqN2VTbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "97acb0529552",
-      "sectionId": "finance",
-      "title": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWllQRDBFb1JqMzdtd0xDOHZ5N1JNbFMtVUFOZ3gtZ01PcHZoLUkyS1RxOVdUV0QtMTE1eFNzdHd6ZzNfdE42cE5rdHViVmdkcEZFdXZ3MW1jLXBzRVBsM09mTnhEYmg2VE5pUnJ2WnZzV1RxbWdIcA?oc=5",
-      "source": "Bitcoin Magazine",
-      "publishedAt": "2026-12-19T10:57:41+00:00",
-      "summary": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus Bitcoin Magazine",
-      "coveredBy": [
-        {
-          "source": "Bitcoin Magazine",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWllQRDBFb1JqMzdtd0xDOHZ5N1JNbFMtVUFOZ3gtZ01PcHZoLUkyS1RxOVdUV0QtMTE1eFNzdHd6ZzNfdE42cE5rdHViVmdkcEZFdXZ3MW1jLXBzRVBsM09mTnhEYmg2VE5pUnJ2WnZzV1RxbWdIcA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "411fd8caa80b",
       "sectionId": "innovations",
       "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-19T12:15:32+00:00",
-      "summary": "Methane, an invisible gas, remains effectively unregulated , casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards much less stringent than others put forth by the Biden administration. “Industry really wants them to get this done,” said Julia Kane, a researcher with th",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure. Methane, an invisible gas, remains effectively unregulated , casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations.",
       "coveredBy": [
         {
           "source": "Ars Technica",
@@ -921,7 +921,7 @@
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-18T23:23:02+00:00",
-      "summary": "One of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO 2 straight out of ordinary air. When the plastic is no longer needed, a simple bath turns the trapped CO 2 into limestone. Conventional plastics are polymers, long chains of small molecular units joined by strong covalent bonds that only break down slowly. Aida’",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral. One of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO 2 straight out of ordinary air.",
       "coveredBy": [
         {
           "source": "Ars Technica",
@@ -936,7 +936,7 @@
       "url": "https://emreed.net/LowTech_Directory",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T16:16:56+00:00",
-      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood. To sum up the ethos of this webring, I'd like to quote from an interview with Kris De Decker:",
+      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -951,7 +951,7 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T16:14:51+00:00",
-      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date LICENSE LICENSE README.md README.md View all files Repository files navigation MIT + NO CLAUDE License ( MITNC-1.0 )",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
@@ -966,26 +966,11 @@
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. In fact, in my own house, for multiple decades, I've purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are",
+      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
           "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
-        }
-      ]
-    },
-    {
-      "id": "2bf9a0f8c52a",
-      "sectionId": "ideas",
-      "title": "Semantic Versioning Is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T15:53:34+00:00",
-      "summary": "Semantic Versioning (\"SemVer\") has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communicate to end users \"what's in the box\" and enable them to manage the dependency upgrade process. As a Maintainer, the judicious bucketing of changes into patch, minor, and major categories empowers an application owner to choose when to incur the pain associated with various rates of upgrade. But in the age of AI, everyone should be upgrading all the time. What's the value of supporting multiple upgrade paths when everyone needs to update as soon as possible",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html"
         }
       ]
     },
@@ -1011,11 +996,26 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "source": "Y Combinator / HN",
       "publishedAt": "2026-12-19T13:39:22+00:00",
-      "summary": "Accessibility links Skip to main content Keyboard shortcuts for audio player Home News Expand/collapse submenu for News National World Politics Business Health Science Climate Race Culture Expand/collapse submenu for Culture Books Movies Television Pop Culture Food Art & Design Performing Arts Life Kit Gaming Music Expand/collapse submenu for Music The Best Music of 2026 Tiny Desk All Songs Considered Music Features Live Sessions Podcasts & Shows Expand/collapse submenu for Podcasts & Shows Daily Morning Edition Weekend Edition Saturday Weekend Edition Sunday All Things Considered Up First Her",
+      "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face. In lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mrinank Sharma, Mikita Balesni, and Jeff Wu. Sharma worked at Anthropic, Balesni worked at OpenAI and Wu worked at both Anthropic and OpenAI. Courtesy of Mrinank Sharma and Jeff Wu.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
           "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+        }
+      ]
+    },
+    {
+      "id": "3c51945a166a",
+      "sectionId": "ideas",
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T13:30:02+00:00",
+      "summary": "I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't ... But here's the thing: the phone refuses to break. I've dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I'm not a heavy phone user anyway. I really only use it to text and send/read email.",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
         }
       ]
     }
