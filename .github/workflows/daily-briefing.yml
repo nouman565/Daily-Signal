@@ -28,7 +28,6 @@ jobs:
       - name: Fetch & summarize daily news
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/fetch_news.py
 
       - name: Commit updated edition (triggers Netlify auto-deploy)
