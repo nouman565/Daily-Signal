@@ -260,12 +260,16 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
     return selected
 
 
+DEFAULT_GEMINI_MODELS = [
+    "gemini-2.5-flash",
+    "gemini-2.0-flash",
+    "gemini-flash-latest",
+]
+
+
 def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | None:
-    """Call Gemini REST API requesting structured JSON output."""
-    url = (
-        f"https://generativelanguage.googleapis.com/v1beta/models/"
-        f"{model}:generateContent?key={api_key}"
-    )
+    """Call Gemini REST API requesting structured JSON output, with model fallback."""
+    candidates = [model] + [m for m in DEFAULT_GEMINI_MODELS if m != model]
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -273,20 +277,36 @@ def call_gemini_json(prompt: str, api_key: str, model: str) -> dict[str, Any] | 
             "responseMimeType": "application/json",
         },
     }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-        text = body["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
-    except Exception as exc:
-        print(f"  [warn] Gemini API call failed, using RSS fallback: {exc}", file=sys.stderr)
-        return None
+    data = json.dumps(payload).encode("utf-8")
+
+    for candidate in candidates:
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{candidate}:generateContent?key={api_key}"
+        )
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            text = body["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(text)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                continue
+            err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+            print(f"  [warn] Gemini ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
+            return None
+        except Exception as exc:
+            print(f"  [warn] Gemini ({candidate}) failed: {exc}", file=sys.stderr)
+            return None
+
+    print("  [warn] No supported Gemini model responded; using RSS fallback.", file=sys.stderr)
+    return None
 
 
 def enrich_with_gemini(
