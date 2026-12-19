@@ -2,7 +2,7 @@ name: Daily Briefing Update
 
 on:
   schedule:
-    # 6:17 AM PKT (01:17 UTC) and 6:17 PM PKT (13:17 UTC)
+    # 6:17 AM PKT (01:17 UTC) and 6:17 PM PKT (13:17 UTC) — off-peak minute avoids GitHub's :00 queue
     - cron: "17 1,13 * * *"
   workflow_dispatch:
 
@@ -27,6 +27,7 @@ jobs:
 
       - name: Fetch & summarize daily news
         env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scripts/fetch_news.py
 
