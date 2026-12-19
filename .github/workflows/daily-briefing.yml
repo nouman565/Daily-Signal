@@ -16,6 +16,7 @@ concurrency:
 jobs:
   update-briefing:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,9 +26,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch & summarize daily news
-        env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - name: Fetch daily news & extract summaries
         run: python scripts/fetch_news.py
 
       - name: Commit updated edition (triggers Netlify auto-deploy)
