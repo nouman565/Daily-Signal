@@ -269,6 +269,78 @@ GROQ_MODELS = [
 ]
 
 
+def fetch_article_excerpt(url: str) -> str:
+    """Fetch opening paragraphs from an article URL when the RSS excerpt is thin."""
+    raw = fetch_url(url)
+    if not raw:
+        return ""
+    html_text = raw.decode("utf-8", errors="ignore")
+    # Remove scripts, styles, nav, header, footer before extracting <p> tags
+    cleaned = re.sub(r"<(script|style|nav|header|footer|aside)[^>]*>.*?</\1>", " ", html_text, flags=re.S | re.I)
+    paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", cleaned, flags=re.S | re.I)
+    good: list[str] = []
+    for p in paragraphs:
+        txt = strip_html(p)
+        if len(txt) >= 60 and not any(b in txt.lower() for b in ("cookie", "subscribe", "sign in", "all rights reserved")):
+            good.append(txt)
+        if sum(len(x) for x in good) >= 520 or len(good) >= 3:
+            break
+    return " ".join(good)[:600].strip()
+
+
+def enrich_thin_excerpts(stories: list[dict[str, Any]]) -> None:
+    """Upgrade short RSS snippets by extracting opening paragraphs from the source articles."""
+    thin = [s for s in stories if len(s.get("summary", "")) < 220]
+    if not thin:
+        return
+    print(f"Extracting article details for {len(thin)} short RSS items...")
+
+    def _fill(story: dict[str, Any]) -> None:
+        excerpt = fetch_article_excerpt(story["url"])
+        if len(excerpt) > len(story.get("summary", "")):
+            story["summary"] = excerpt
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        list(pool.map(_fill, thin))
+
+
+def call_openrouter_json(prompt: str, api_key: str, model: str = "openrouter/free") -> dict[str, Any] | None:
+    """Call OpenRouter free router API requesting JSON output."""
+    url = "https://openrouter.ai/api/v1/chat/completions"
+    payload = {
+        "model": model,
+        "temperature": 0.2,
+        "messages": [
+            {"role": "system", "content": "You are a precise news editor. Return ONLY valid JSON, no markdown."},
+            {"role": "user", "content": prompt},
+        ],
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+            "HTTP-Referer": "https://news.increify.com",
+            "X-Title": "The Daily Signal",
+            "User-Agent": USER_AGENT,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        text = body["choices"][0]["message"]["content"]
+        return _extract_json_object(text)
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+        print(f"  [warn] OpenRouter ({model}) HTTP {exc.code}: {err_body}", file=sys.stderr)
+        return None
+    except Exception as exc:
+        print(f"  [warn] OpenRouter ({model}) failed: {exc}", file=sys.stderr)
+        return None
+
+
 def discover_groq_models(api_key: str) -> list[str]:
     """Query Groq's /models endpoint so we only use models active on this account."""
     req = urllib.request.Request(
@@ -310,45 +382,51 @@ def _extract_json_object(text: str) -> dict[str, Any]:
         raise
 
 
-def call_groq_json(prompt: str, api_key: str, candidates: list[str]) -> dict[str, Any] | None:
-    """Call Groq OpenAI-compatible API requesting JSON output, with model fallback."""
+def call_groq_json(prompt: str, api_key: str, candidates: list[str], start_idx: int = 0) -> dict[str, Any] | None:
+    """Call Groq OpenAI-compatible API requesting JSON output, rotating models to avoid OTPM limits."""
     url = "https://api.groq.com/openai/v1/chat/completions"
+    ordered = candidates[start_idx % len(candidates):] + candidates[:start_idx % len(candidates)]
 
-    for candidate in candidates:
-        payload = {
-            "model": candidate,
-            "temperature": 0.2,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": "You are a precise news editor. Always return valid JSON."},
-                {"role": "user", "content": prompt},
-            ],
-        }
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {api_key}",
-                "User-Agent": USER_AGENT,
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-            text = body["choices"][0]["message"]["content"]
-            return _extract_json_object(text)
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="ignore")[:200]
-            print(f"  [warn] Groq ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
-            if exc.code in (400, 404, 429, 503):
-                time.sleep(1)
+    for attempt in range(2):
+        for candidate in ordered:
+            payload = {
+                "model": candidate,
+                "temperature": 0.2,
+                "response_format": {"type": "json_object"},
+                "messages": [
+                    {"role": "system", "content": "You are a precise news editor. Always return valid JSON."},
+                    {"role": "user", "content": prompt},
+                ],
+            }
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {api_key}",
+                    "User-Agent": USER_AGENT,
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                text = body["choices"][0]["message"]["content"]
+                return _extract_json_object(text)
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+                print(f"  [warn] Groq ({candidate}) HTTP {exc.code}: {err_body}", file=sys.stderr)
+                if exc.code in (400, 404, 429, 503):
+                    time.sleep(1)
+                    continue
+                return None
+            except Exception as exc:
+                print(f"  [warn] Groq ({candidate}) failed: {exc}", file=sys.stderr)
                 continue
-            return None
-        except Exception as exc:
-            print(f"  [warn] Groq ({candidate}) failed: {exc}", file=sys.stderr)
-            continue
+
+        if attempt == 0:
+            print("  [info] Waiting 25s for Groq per-minute rate limit to reset...", file=sys.stderr)
+            time.sleep(25)
 
     print("  [warn] Groq models unavailable; using RSS fallback.", file=sys.stderr)
     return None
@@ -357,6 +435,7 @@ def call_groq_json(prompt: str, api_key: str, candidates: list[str]) -> dict[str
 def enrich_with_ai(
     stories: list[dict[str, Any]],
     sections_meta: dict[str, str],
+    provider: str,
     api_key: str,
     candidates: list[str],
 ) -> tuple[list[dict[str, str]], dict[str, str] | None]:
@@ -366,29 +445,33 @@ def enrich_with_ai(
       2) 60-second Executive Brief (4 bullets)
       3) Idea / Startup of the Day spotlight
     """
-    # Summarize in batches of 12 stories so each call finishes quickly without timeouts
-    for i in range(0, len(stories), 12):
-        batch = stories[i : i + 12]
+    def _call(prompt: str, batch_idx: int = 0) -> dict[str, Any] | None:
+        if provider == "openrouter":
+            return call_openrouter_json(prompt, api_key, candidates[0])
+        return call_groq_json(prompt, api_key, candidates, start_idx=batch_idx)
+
+    # Summarize in batches of 10 stories, rotating models per batch to stay under per-minute limits
+    for batch_idx, i in enumerate(range(0, len(stories), 10)):
+        batch = stories[i : i + 10]
         compact_input = [
             {
                 "id": s["id"],
                 "section": sections_meta.get(s["sectionId"], s["sectionId"]),
                 "title": s["title"],
                 "source": s["source"],
-                "excerpt": s["summary"][:450],
+                "excerpt": s["summary"][:400],
             }
             for s in batch
         ]
         prompt = (
             "You are an elite, neutral news editor preparing a daily English briefing for a reader in Pakistan "
             "interested in Pakistan national news, world affairs, AI, startups, finance, and big innovations.\n"
-            "For each story below, write a crisp, factual 2-3 sentence summary that includes ALL concrete details "
-            "available (who, what, numbers, dates, policy/market impact, and why it matters). Do not invent facts "
-            "not present in the title/excerpt.\n"
+            "For each story below, write a crisp, factual 2-sentence summary that includes all concrete details "
+            "available (who, what, numbers, dates, and why it matters). Do not invent facts.\n"
             "Return JSON strictly matching: {\"summaries\": {\"<id>\": \"<detailed summary>\"}}\n\n"
             f"Stories:\n{json.dumps(compact_input, ensure_ascii=False)}"
         )
-        res = call_groq_json(prompt, api_key, candidates)
+        res = _call(prompt, batch_idx=batch_idx)
         if res and isinstance(res.get("summaries"), dict):
             for s in batch:
                 new_sum = res["summaries"].get(s["id"])
@@ -419,7 +502,7 @@ def enrich_with_ai(
         "Return JSON with keys 'executiveBrief' (array) and 'spotlight' (object).\n\n"
         f"Candidates:\n{json.dumps(top_candidates, ensure_ascii=False)}"
     )
-    meta_res = call_groq_json(brief_prompt, api_key, candidates)
+    meta_res = _call(brief_prompt, batch_idx=len(candidates) - 1)
     if meta_res:
         brief = meta_res.get("executiveBrief")
         spotlight = meta_res.get("spotlight")
@@ -507,19 +590,27 @@ def main() -> int:
             }
         )
 
+    enrich_thin_excerpts(all_stories)
+
+    openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    openrouter_model = os.environ.get("OPENROUTER_MODEL", "openrouter/free").strip() or "openrouter/free"
     groq_key = os.environ.get("GROQ_API_KEY", "").strip()
     custom_model = os.environ.get("GROQ_MODEL", "").strip()
 
-    if groq_key and all_stories:
+    if openrouter_key and all_stories:
+        print(f"Enriching {len(all_stories)} stories with OpenRouter ({openrouter_model})...")
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "openrouter", openrouter_key, [openrouter_model])
+        summarizer_mode = f"ai:{openrouter_model}"
+    elif groq_key and all_stories:
         discovered = discover_groq_models(groq_key)
         candidates = ([custom_model] + [m for m in discovered if m != custom_model]) if custom_model else discovered
         print(f"Enriching {len(all_stories)} stories with Groq ({candidates[0]})...")
-        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, groq_key, candidates)
+        executive_brief, spotlight = enrich_with_ai(all_stories, sections_meta, "groq", groq_key, candidates)
         summarizer_mode = f"ai:groq/{candidates[0]}"
     else:
-        print("GROQ_API_KEY not set; using cleaned RSS excerpts & deterministic brief.")
+        print("No AI key set; using enriched article excerpts & deterministic brief.")
         executive_brief, spotlight = build_fallback_meta(all_stories)
-        summarizer_mode = "rss-excerpt"
+        summarizer_mode = "article-excerpt"
 
     pkt_tz = dt.timezone(dt.timedelta(hours=5))
     now_pkt = dt.datetime.now(pkt_tz)
