@@ -1,43 +1,37 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-19T12:28:43.092778+05:00",
+  "generatedAt": "2026-12-19T12:35:00.005588+05:00",
   "dateLabel": "Saturday, December 19, 2026",
-  "timeLabel": "12:28 PM PKT",
+  "timeLabel": "12:35 PM PKT",
   "editionPeriod": "Morning Edition",
   "summarizerMode": "ai:gemini-2.5-flash",
   "executiveBrief": [
     {
-      "tag": "Pakistan",
-      "headline": "US approves $6bn in arms sales to Israel",
-      "detail": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sa",
-      "storyId": "7ff1d5b56224"
+      "tag": "Pakistan Aviation",
+      "headline": "Pakistan Airports Record Peak Daily Traffic with 529 Flights",
+      "detail": "Pakistan's airports managed 529 flights in a single day on Friday, marking the highest daily flight volume in recent history."
     },
     {
-      "tag": "World",
-      "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "detail": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "storyId": "e967bb797917"
+      "tag": "World Justice",
+      "headline": "Luigi Mangione Sentenced to Over 35 Years for Murder of UnitedHealthcare CEO",
+      "detail": "Luigi Mangione received a sentence of more than 35 years in prison following the targeted killing of UnitedHealthcare CEO Brian Thompson."
     },
     {
-      "tag": "AI & Tech",
-      "headline": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
-      "detail": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes Nature",
-      "storyId": "0e0f68a94dc5"
+      "tag": "AI Tech",
+      "headline": "OpenAI Expands ChatGPT Skydive Voice Control to Windows",
+      "detail": "OpenAI has rolled out its Skydive voice control system to the Windows desktop client and widened access across more affordable plan tiers."
     },
     {
-      "tag": "Startups & Ideas",
-      "headline": "Pakistan Airports Handle Record Flights in a Day",
-      "detail": "Pakistan’s airports handled 529 flights on Friday, marking the highest daily flight volume recorded in the recent past. Despite the … Read More",
-      "storyId": "848c337295ce"
+      "tag": "Energy Finance",
+      "headline": "Nations Clash Over Financing for Small Modular Nuclear Reactors",
+      "detail": "Governments seeking faster, lower-cost atomic power are accelerating small modular reactor initiatives, but disputes over capital allocations threaten project momentum."
     }
   ],
   "spotlight": {
-    "storyId": "848c337295ce",
-    "title": "Pakistan Airports Handle Record Flights in a Day",
-    "whatItIs": "Pakistan’s airports handled 529 flights on Friday, marking the highest daily flight volume recorded in the recent past. Despite the … Read More",
-    "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/19/pakistan-airports-handle-record-flights-in-a-day/",
-    "source": "ProPakistani"
+    "title": "Jaecoo J6T Range-Extended EV Debuts in Pakistan",
+    "storyId": "920da65c9e5e",
+    "whatItIs": "Omoda and Jaecoo Pakistan has launched the Jaecoo J6T REEV, introducing an electric vehicle powered by an integrated onboard range extender.",
+    "whyItMatters": "Range-extended electric vehicles offer a practical pathway for emerging markets with sparse charging infrastructure, mitigating range anxiety while lowering emissions."
   },
   "sections": [
     {
@@ -112,7 +106,7 @@
       "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
       "source": "Dawn",
       "publishedAt": "2026-12-19T06:52:18+00:00",
-      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”. After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025. The Israeli military says seven soldiers have been killed in the same period. “It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and ",
+      "summary": "The White House approved a $6 billion arms sale to Israel on Saturday, bypassing congressional approval according to Democratic Senator Jeanne Shaheen. Shaheen condemned the transfer of tens of thousands of pounds of weapons, voicing serious concern despite recent political shifts that saw Benjamin Netanyahu voted out of office. The move underscores ongoing tensions between executive foreign policy decisions and legislative oversight in Washington.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -131,7 +125,7 @@
       "url": "https://tribune.com.pk/story/2646345/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia",
       "source": "The Express Tribune",
       "publishedAt": "2026-12-18T23:46:03+00:00",
-      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com 'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital Le Monde.fr Houthi drones, missiles launched toward Saudi Arabia intercepted, coalition says Arab News Yemen’s Houthis report Saudi strike on power station in Al Hudaydah province The Express Tribune",
+      "summary": "Yemen's Houthi rebels claimed responsibility for launching drone and missile strikes against energy facilities and two oil refineries across Saudi Arabia. The Saudi-led coalition stated it intercepted incoming drones and missiles, while Houthis reported retaliatory Saudi strikes on a power station in Al Hudaydah province. The escalation poses renewed risks to regional stability and global energy supply security.",
       "coveredBy": [
         {
           "source": "The Express Tribune",
@@ -144,32 +138,13 @@
       ]
     },
     {
-      "id": "2cb5a4ee2322",
-      "sectionId": "pakistan",
-      "title": "Matt Damon says he is 'better than Ben Affleck'",
-      "url": "https://tribune.com.pk/story/2646307/matt-damon-says-he-is-better-than-ben-affleck",
-      "source": "The Express Tribune",
-      "publishedAt": "2026-12-18T19:54:27+00:00",
-      "summary": "Matt Damon says data shows he is a better actor than Ben Affleck USA Today Matt Damon says calls himself better actor than Ben Affleck Geo News Matt Damon Says Netflix Math Proves He’s a Better Actor Than Ben Affleck Pajiba Matt Damon Jokes He’s a Better Actor Than Ben Affleck, According to Netflix Analytics The Hollywood Reporter Matt Damon has a hilarious reason for claiming he's a better actor than Ben Affleck Yahoo",
-      "coveredBy": [
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646307/matt-damon-says-he-is-better-than-ben-affleck"
-        },
-        {
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVZVdXc3eDFSbEFrcldkTjNTQ2w5dXVuc3pGMXFUUW1CdzJxdkViZXduUm1BTjVuRnhQNG1GcVdLN2pVYzM0YTJzU2g5cXNpUE1zYzRMeEkxSW1lQXptdVRydXdROEZXMnZORlZFejFoMXY5cFhmSHdnMktMYTFUZ1Y0cUt0c2lMTFV5STRnUGUzU3l0OTB4NS1GQmw2QW9NMHNPU0pQZy1Fb0syYTE1N3l3WlNRX0FMcDhBLW0yVGwySEpXQzVlU1pCRQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "f06840d93698",
       "sectionId": "pakistan",
       "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
       "url": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap",
       "source": "Dawn",
       "publishedAt": "2026-12-19T06:38:41+00:00",
-      "summary": "United States President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, with Seoul saying the two leaders agreed to continue consultations. Escalating pressure on a key ally before the meeting at his Mar-a-Lago resort in Florida, Trump threatened to withdraw US troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the US. During the talks, the US “put particular emphasis” on the widening trade imbalance, said Lee’s national security adviser, Wi Sung-lac. In a media briefing, Wi did not give any figures or say whether any concrete measures had been agreed. He said Trump expressed hope that Washington and Seoul could work closely on issues including the US trade deficit and the cost of the US military presence, so the alliance could ",
+      "summary": "United States President Donald Trump pressured South Korean President Lee Jae Myung on Friday over bilateral trade imbalances and defense cost-sharing. Speaking ahead of a meeting at Mar-a-Lago in Florida, Trump threatened to withdraw American troops unless Seoul pays more for their presence and eliminates the trade gap. Seoul confirmed the two leaders agreed to continue consultations regarding the alliance.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -184,7 +159,7 @@
       "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400",
       "source": "Dawn",
       "publishedAt": "2026-12-19T05:23:40+00:00",
-      "summary": "LAHORE: Lahore was ranked the second most polluted major city in the world on Saturday morning, with an Air Quality Index (AQI) reading of 368, as diesel generators used by commercial buildings, offices and businesses during power outages added to air pollution, raising questions about the enforcement of government measures to control emissions from backup power systems. According to real-time data released by Swiss air quality monitoring organisation IQAir , Lahore recorded an AQI of 368 between 8am and 9am on Dec 19, behind Kabul, which topped the global ranking with a reading of 1,177. Dhaka ranked third with 282, Delhi fourth with 234 and Kolkata fifth with 216. The air quality graph for Lahore showed the AQI reaching 417 between 7am and 8am, placing it in the hazardous category. The situation was also reflected in readings from monitoring stations across Lahore. Baoo Wala recorded a",
+      "summary": "Lahore ranked as one of the world's most polluted cities on Saturday, with Air Quality Index readings reaching 368 and exceeding 400. The surge in hazardous smog was exacerbated by widespread diesel generator usage among commercial offices and businesses during electrical power outages. The crisis highlights persistent regulatory gaps in enforcing emissions controls across Punjab.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -199,7 +174,7 @@
       "url": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush",
       "source": "Dawn",
       "publishedAt": "2026-12-19T04:48:31+00:00",
-      "summary": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the authorities’ handling of cost-of-living protests that spiralled into riots on October 17, Interior Minister Laurent Nuñez said 70,000 officers would be deployed nationwide for the new demonstrations. He criticised what he called organisers’ “insurrectionist” tone. France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron. Students, unions and the grassroots Yellow Vests movement have all been protesting. While the demonstrations have been largely peaceful, there have at times been clashes with police or vandalism on their sidelines. The worst incidents were on October 17, when parti",
+      "summary": "French authorities deployed 70,000 security officers nationwide on Saturday to manage fresh cost-of-living demonstrations during the busy final Christmas shopping weekend. Interior Minister Laurent Nuñez ordered the massive security operation to prevent a recurrence of the October 17 riots and looting. The move reflects heightened state vigilance against violent unrest and economic discontent.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -214,7 +189,7 @@
       "url": "https://www.dawn.com/news/2052235/karachi-tops-sindh-cities-in-air-pollution-due-to-traffic-sindh-assembly-told",
       "source": "Dawn",
       "publishedAt": "2026-12-19T04:21:36+00:00",
-      "summary": "• CM’s aide says the metropolis needs ‘at least 15 to 16’ air quality monitoring stations, but has only two to assess pollution • Sepa working in Karachi, Hyderabad and Sukkur; efforts under way to expand to other cities, lawmakers told • House urges Sindh govt to contact Balochistan for release of fishermen held there • Debate on pollution-related diseases next week KARACHI: The Sindh Assembly was informed on Friday that the problem of air pollution is highest in Karachi, followed by Hyderabad and Sukkur because of heavy traffic. Furnishing replies to the lawmakers’ written and verbal queries during Question Hour on the climate change and coastal development department, Chief Minister’s Adviser Dost Mohammad Rahimo said that apart from the three major cities, traffic-related air pollution was not very high in other cities, though industrial activity in rural areas could cause problems. ",
+      "summary": "The Sindh Assembly was informed on Friday that vehicular emissions have made Karachi the province's most air-polluted city, operating with just two monitoring stations despite needing 15 to 16. Officials noted that the Sindh Environmental Protection Agency is active in Karachi, Hyderabad, and Sukkur, with plans underway to expand surveillance elsewhere. Lawmakers also urged the provincial administration to negotiate with Balochistan for the release of detained fishermen.",
       "coveredBy": [
         {
           "source": "Dawn",
@@ -229,11 +204,26 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHJ1X1ZSZnRrZlphSF80OHRFZlRCenNDelV4eDA4a0VLQW92X1RvdnNQQm96b0R5M2pXNUM4ek1rbDZfRzkyOHRTR3Nldlo0ZzZOWjU1Vi1HSlZRdVNPOWJpamltOGlyVmdMVGYyVzVnYWRtSmtYalo1bHFaYlJPcDNmVDk0SkZWaGlqei1hVC1DQmRSMmdqbWN5bEFfeDlENGh1QVc0ZWZFaVnSAacBQVVfeXFMTXhLRzVhT0x4LTFkNXE0am9zQ3Y5NFlObGp4MGxqa19hNUVNQUllUnlabVVOODdiR0gxOVZZVnkzWjhCS19SVjRvU0FOZzFjWTVSUjFXb0pOQXZCdF9td1EtRFNZSGxmRzMxMWV1R29ZZzJEM1U0aW9jV291VjFxTlhNTHZ1Z0FRR2NzY1E1Q291LTRLcXpzdUk0OTVLd0UwdVZqbDF6Y0E?oc=5",
       "source": "GSMArena.com",
       "publishedAt": "2026-12-19T04:21:01+00:00",
-      "summary": "Redmi Note 18 Pro Max has its battery capacity officially confirmed - GSMArena.com news GSMArena.com Redmi Note 18 Series – Launch Date & Expected Price in Pakistan UrduPoint This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model Notebookcheck Xiaomi unveils REDMI Note 17 Series, built for years with REDMI Titan Quality Business Recorder Redmi Note 18 Pro Display, Durability Details Revealed Ahead of December 22 Launch Gadgets 360",
+      "summary": "Xiaomi has officially confirmed the battery capacity for its upcoming Redmi Note 18 Pro Max ahead of its anticipated market release in Pakistan and globally. The Redmi Note 18 series is slated to feature major durability upgrades and large power reserves, with the base model reportedly tipped for an 8,888 mAh battery. The launch follows the company's rollout of the Note 17 series in the competitive budget smartphone segment.",
       "coveredBy": [
         {
           "source": "GSMArena.com",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHJ1X1ZSZnRrZlphSF80OHRFZlRCenNDelV4eDA4a0VLQW92X1RvdnNQQm96b0R5M2pXNUM4ek1rbDZfRzkyOHRTR3Nldlo0ZzZOWjU1Vi1HSlZRdVNPOWJpamltOGlyVmdMVGYyVzVnYWRtSmtYalo1bHFaYlJPcDNmVDk0SkZWaGlqei1hVC1DQmRSMmdqbWN5bEFfeDlENGh1QVc0ZWZFaVnSAacBQVVfeXFMTXhLRzVhT0x4LTFkNXE0am9zQ3Y5NFlObGp4MGxqa19hNUVNQUllUnlabVVOODdiR0gxOVZZVnkzWjhCS19SVjRvU0FOZzFjWTVSUjFXb0pOQXZCdF9td1EtRFNZSGxmRzMxMWV1R29ZZzJEM1U0aW9jV291VjFxTlhNTHZ1Z0FRR2NzY1E1Q291LTRLcXpzdUk0OTVLd0UwdVZqbDF6Y0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "071015d9a23a",
+      "sectionId": "pakistan",
+      "title": "Six more held over e-scooty misuse in Lahore",
+      "url": "https://www.dawn.com/news/2052195/six-more-held-over-e-scooty-misuse-in-lahore",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T04:09:59+00:00",
+      "summary": "Lahore police arrested six more youths—identified by Naseerabad police as Samal Yousaf, Asif, Binyamin, Samuel Patras, Mika Taj, and Shalom Ashfaq—for performing dangerous stunts on public e-scooties. The action follows the earlier detention of three youths in Iqbal Town, two in Ghalib Market, and four in the Cantonment Division. Authorities are intensifying crackdowns to curb the misuse of municipal electric mobility assets.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052195/six-more-held-over-e-scooty-misuse-in-lahore"
         }
       ]
     },
@@ -244,7 +234,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T00:43:17+00:00",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "summary": "A Chilean court sentenced seven firefighters and forestry workers to prison terms ranging from 20 to 38 years for fatal arson. The defendants were convicted for deliberately igniting massive wildfires in 2024 that claimed the lives of 138 people. The severe penalties reflect the catastrophic human and environmental toll of the disaster.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -263,7 +253,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T00:22:17+00:00",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "summary": "Luigi Mangione was sentenced to 35 years in prison for the targeted killing of UnitedHealthcare CEO Brian Thompson. The court's decision followed emotional victim impact testimony from Thompson's family alongside a detailed apology delivered by Mangione. The high-profile trial concluded after sparking widespread debate over executive security and public anger at the healthcare system.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -276,13 +266,28 @@
       ]
     },
     {
+      "id": "2b5ec9194ce0",
+      "sectionId": "world",
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T07:24:33+00:00",
+      "summary": "Bayern Munich returned to winning form with a victory against Werder Bremen, powered by a goal from Diaz. The result keeps Vincent Kompany's side within one point of Bundesliga leaders Borussia Dortmund, who still hold a game in hand. The win maintains pressure at the top of the German league table as the title race tightens.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "id": "70a6a83e1c95",
       "sectionId": "world",
       "title": "UN extends peacekeeping mission in DR Congo for a year",
       "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T07:17:08+00:00",
-      "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+      "summary": "The United Nations Security Council adopted a France-led resolution extending its peacekeeping mission in the Democratic Republic of Congo for another year. The measure urges armed groups in eastern DRC to immediately halt violence and formally demands the withdrawal of Rwandan troops from the area. The mandate extension aims to stabilize escalating regional conflict and protect vulnerable civilian populations.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -297,7 +302,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T07:16:03+00:00",
-      "summary": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "summary": "Thousands of Arab nomads recently expelled from Niger have crossed the border into Nigeria seeking emergency refuge. The cross-border movement has triggered immediate humanitarian concerns for local authorities and host communities already facing resource constraints. The influx highlights growing geopolitical and migration friction across the Sahel corridor.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -312,7 +317,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T07:07:34+00:00",
-      "summary": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
+      "summary": "Families of Indian miners who remain missing following an underground blast last Sunday have formally rejected government compensation packages. Distraught relatives insisted that authorities prioritize rescue and recovery operations rather than monetary settlements. The disaster has drawn intense scrutiny toward safety enforcement and emergency response standards in the mining sector.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
@@ -327,26 +332,11 @@
       "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-19T06:52:02+00:00",
-      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
+      "summary": "Displaced families in Sudan are facing acute shortages of essential medicines as ongoing conflict and damaged infrastructure have driven drug prices up by 500%. Community charities are stepping in to fund life-saving treatments for vulnerable children and patients suffering from respiratory distress. The collapse of the healthcare supply chain continues to exacerbate the country's humanitarian crisis.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "c3f948593b23",
-      "sectionId": "world",
-      "title": "Hull City under investigation by regulator over stadium security disclosure",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T06:32:13+00:00",
-      "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss"
         }
       ]
     },
@@ -357,7 +347,7 @@
       "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T06:00:01+00:00",
-      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "summary": "Governments worldwide are accelerating investments in small modular reactors (SMRs) as a faster, lower-cost alternative to traditional nuclear power plants. However, international initiatives are facing friction as participating nations disagree over who should shoulder the substantial financing requirements. Establishing viable commercial and regulatory frameworks remains a major bottleneck in scaling the technology.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -372,7 +362,7 @@
       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-19T04:28:46+00:00",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "summary": "U.S. soldier Gannon Ken Van Dyke was convicted of wire fraud for placing illicit wagers on the decentralized prediction market Polymarket regarding a planned raid against Venezuelan President Nicolás Maduro. A federal jury acquitted Van Dyke on four other related counts stemming from the unauthorized trading scheme. The conviction sets a precedent regarding the use of non-public defense information on blockchain wagering platforms.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -387,7 +377,7 @@
       "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-18T23:42:32+00:00",
-      "summary": "Prosecutors recommended a life sentence, and Mangione's lawyers asked for no more than 25 years in prison.",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in federal prison for the murder of UnitedHealthcare CEO Brian Thompson. The sentence fell between the life term requested by federal prosecutors and the 25-year maximum sought by defense attorneys. The sentencing closes a contentious case that brought intense scrutiny to corporate healthcare practices and public safety.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -402,7 +392,7 @@
       "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-18T23:14:06+00:00",
-      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "summary": "CNBC market commentator Jim Cramer outlined two essential investing principles drawn from his decades of trading experience on Wall Street. The guidance emphasizes foundational risk management and disciplined portfolio allocation for retail investors navigating volatile markets. The lessons aim to help individuals avoid common behavioral pitfalls during shifting economic cycles.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -417,7 +407,7 @@
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "source": "CNBC Top News",
       "publishedAt": "2026-12-18T22:43:03+00:00",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "summary": "Prediction market odds of Commerce Secretary Howard Lutnick leaving his post dropped sharply following his testimony before a Senate oversight committee. Lawmakers questioned Lutnick closely on the enforcement of U.S. semiconductor export controls, after which President Donald Trump praised his performance. The stabilization in odds signals renewed political confidence in Lutnick's trade and tech security agenda.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -636,21 +626,6 @@
       ]
     },
     {
-      "id": "72fe992ee80e",
-      "sectionId": "startups",
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T06:11:26+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
-        }
-      ]
-    },
-    {
       "id": "920da65c9e5e",
       "sectionId": "startups",
       "title": "Jaecoo J6T REEV Unveiled in Pakistan: Specs, Features, Range",
@@ -722,6 +697,21 @@
         {
           "source": "Hacker News",
           "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/"
+        }
+      ]
+    },
+    {
+      "id": "d64201a269ca",
+      "sectionId": "startups",
+      "title": "Young innovators from 15+ universities exhibit 424 prototypes at M.A. Raoof Innovation Startup Expo 2026",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEhKOFRFRk9mVG4zakdrZE1jTldXUXR5ZXhuRUZxNFBmNFVtbXNMSllmd085NXZTUGk5ZU9TRnVJUENUT1c0cTV0WnIyU2pYYkp0cVRuNDdwUk1IMHU4WTNOMkxObTF5c2VxX3JxUVdUUk5Ddy1jRGZidThyUVNXSnpwRnRYNFhvYTZiTEttOFozWVdEVERuTk1ZNWFUTDl0STk1NEZYbjNvRFpRNE9zSUY3REJoSVFsaXlnVHZ1S1hvMDBWMjFvNTRObHM?oc=5",
+      "source": "The University of Lahore (UOL)",
+      "publishedAt": "2026-12-19T02:22:31+00:00",
+      "summary": "Young innovators from 15+ universities exhibit 424 prototypes at M.A. Raoof Innovation Startup Expo 2026 The University of Lahore (UOL)",
+      "coveredBy": [
+        {
+          "source": "The University of Lahore (UOL)",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEhKOFRFRk9mVG4zakdrZE1jTldXUXR5ZXhuRUZxNFBmNFVtbXNMSllmd085NXZTUGk5ZU9TRnVJUENUT1c0cTV0WnIyU2pYYkp0cVRuNDdwUk1IMHU4WTNOMkxObTF5c2VxX3JxUVdUUk5Ddy1jRGZidThyUVNXSnpwRnRYNFhvYTZiTEttOFozWVdEVERuTk1ZNWFUTDl0STk1NEZYbjNvRFpRNE9zSUY3REJoSVFsaXlnVHZ1S1hvMDBWMjFvNTRObHM?oc=5"
         }
       ]
     },
@@ -865,6 +855,21 @@
       ]
     },
     {
+      "id": "07fdb24d8bd4",
+      "sectionId": "innovations",
+      "title": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer - KING5.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T00:32:00+00:00",
+      "summary": "Western Washington Hyundai dealers and Seahawks team up to fight childhood cancer KING5.com",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3o5dURYbjRyd2FobHE0RFhhcHMyVnhnVy1PYVhfYTFOTVlmTDBGdnNBQU1BNFo0UUt6QTQxdklYc3pLRXdvNUNhejJwejFLZ0R5elNsRkY1UktoS2ZjN2JuTzFYcDdjQUNqMXpKQ010TUotMGVRNEoyU0RiOTB4SkhWTmdWNkxORE9QdERRWUFpajRYaGZGV0VVNWFxLW9aS0pmdzl3Qkl1OXg3NmF3NExycWhQY25ESEo4U0hKbkpmVWY1WFhKdUxXQVNOUW1xOE5Wd3ROV29LemN1M3dvTFhhc2dMQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "0f209f5f56e8",
       "sectionId": "innovations",
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -891,36 +896,6 @@
         {
           "source": "Future Crunch / Good Tech",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVpVeFU2MU4yTENuOFR0ZGh3dHBtRndBNTFhYXdsQjZLSklpbnROY21DNjJRQkQ2bEF4MUd0Q2RzZnBxZ254Z3Y0bWpQc2hTdHlEQmRVd0huWWRibF9QT2gwaWFtQm9rd2pCZlpkaEs1T3lIbzZmY3hVbExsUHEya1RZNA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b8dc41b6f32",
-      "sectionId": "innovations",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-18T22:55:08+00:00",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-        }
-      ]
-    },
-    {
-      "id": "65c1f36b9c28",
-      "sectionId": "ideas",
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T06:11:26+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
         }
       ]
     },
@@ -996,6 +971,21 @@
         {
           "source": "Y Combinator / HN",
           "url": "https://news.ycombinator.com/item?id=50960937"
+        }
+      ]
+    },
+    {
+      "id": "3253e9da7634",
+      "sectionId": "ideas",
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-19T02:24:14+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/"
         }
       ]
     }
