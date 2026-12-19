@@ -96,7 +96,7 @@
       "maxItems": 6,
       "feeds": [
         { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" },
-        { "name": "Singularity Hub", "url": "https://singularityhub.com/feed/" },
+        { "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/feed.rss" },
         { "name": "Future Crunch / Good Tech", "url": "https://news.google.com/rss/search?q=breakthrough+innovation+OR+robotics+OR+biotech+OR+fusion+when:3d&hl=en-US&gl=US&ceid=US:en" }
       ]
     },
