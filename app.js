@@ -437,9 +437,13 @@ async function init() {
   }
 
   try {
-    const res = await fetch("./data/edition.json", { cache: "no-cache" });
+    const res = await fetch(`./data/edition.json?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.edition = await res.json();
+    // Prune readIds from previous editions while keeping all Saved stories intact
+    const currentIds = new Set(state.edition.stories.map((s) => s.id));
+    state.readIds = new Set([...state.readIds].filter((id) => currentIds.has(id)));
+    saveReadIds();
     document.getElementById("footerInfo").textContent =
       `Edition mode: ${state.edition.summarizerMode} · Zero-noise PWA`;
     renderAll();
