@@ -29,8 +29,8 @@ OUTPUT_PATH = ROOT_DIR / "data" / "edition.json"
 
 USER_AGENT = "TheDailySignal/1.0 (+https://github.com/daily-signal)"
 REQUEST_TIMEOUT = 8
-MAX_STORY_AGE_HOURS = 6
-FALLBACK_AGE_HOURS = 18
+MAX_STORY_AGE_HOURS = 12
+FALLBACK_AGE_HOURS = 24
 
 STOPWORDS = {
     "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has",
@@ -242,7 +242,7 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
                 matched["timestamp"] = item["timestamp"]
                 matched["publishedAt"] = item["publishedAt"]
 
-    # Keep only fresh stories (<= 6h old; if a section has < 2 stories, allow up to 18h)
+    # Keep only fresh stories (<= 12h old; if a section has < 2 stories, allow up to 24h)
     now_ts = dt.datetime.now(dt.timezone.utc).timestamp()
     fresh = [c for c in clusters if (now_ts - c["timestamp"]) <= MAX_STORY_AGE_HOURS * 3600]
     if len(fresh) < 2:
