@@ -1,22 +1,22 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-19T22:32:48.642649+05:00",
-  "dateLabel": "Saturday, December 19, 2026",
-  "timeLabel": "10:32 PM PKT",
-  "editionPeriod": "Evening Edition",
+  "generatedAt": "2026-12-20T07:02:14.320083+05:00",
+  "dateLabel": "Sunday, December 20, 2026",
+  "timeLabel": "07:02 AM PKT",
+  "editionPeriod": "Morning Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
-      "detail": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heig",
-      "storyId": "91b5fdf0d571"
+      "headline": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+      "detail": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said",
+      "storyId": "5e530d4111e9"
     },
     {
       "tag": "World",
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "detail": "Concern has been growing across Europe over Russian moves against countries backing Ukraine. Image source, Reuters Image caption, The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing R",
-      "storyId": "01ba195f49d5"
+      "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "detail": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising. Image source, Marsha Mumbi Kariuki Image caption, Marsha Mumbi Kariuki never expected to enjoy hiking so much Marsha Mu",
+      "storyId": "bf5d29e8f24d"
     },
     {
       "tag": "AI & Tech",
@@ -26,18 +26,18 @@
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
-      "detail": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated wi",
-      "storyId": "f9f39c075379"
+      "headline": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "detail": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. Y",
+      "storyId": "f037bb772149"
     }
   ],
   "spotlight": {
-    "storyId": "f9f39c075379",
-    "title": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
-    "whatItIs": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated with the National Database and Registratio",
-    "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/",
-    "source": "ProPakistani"
+    "storyId": "f037bb772149",
+    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "whatItIs": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or w",
+    "whyItMatters": "Featured from Hacker News in today's innovation & startup radar.",
+    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "source": "Hacker News"
   },
   "sections": [
     {
@@ -106,29 +106,6 @@
   ],
   "stories": [
     {
-      "id": "91b5fdf0d571",
-      "sectionId": "pakistan",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
-      "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T15:00:27+00:00",
-      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646402/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
-        }
-      ]
-    },
-    {
       "id": "5e530d4111e9",
       "sectionId": "pakistan",
       "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
@@ -148,6 +125,25 @@
       ]
     },
     {
+      "id": "91b5fdf0d571",
+      "sectionId": "pakistan",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
+      "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T15:00:27+00:00",
+      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers"
+        },
+        {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2646402/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
+        }
+      ]
+    },
+    {
       "id": "ed2feb1bb24d",
       "sectionId": "pakistan",
       "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
@@ -163,25 +159,6 @@
         {
           "source": "The Express Tribune",
           "url": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry"
-        }
-      ]
-    },
-    {
-      "id": "b627fd03aaa4",
-      "sectionId": "pakistan",
-      "title": "Pakistan condemns killing of 'civilian' by BSF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-19T11:41:55+00:00",
-      "summary": "Pakistan condemns killing of 'civilian' by BSF The Hindu Pakistani farmer shot dead by Indian Border Security Force in Kasur village Dawn FO condemns civilian's killing by Indian BSF, warns incidents pushing two countries down a 'dangerous path' The Express Tribune Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border Geo News BSF kills armed Pakistani intruder in Ferozepur | Tap to know more | Inshorts Inshorts",
-      "coveredBy": [
-        {
-          "source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646364/fo-condemns-civilians-killing-by-indian-bsf-warns-incidents-pushing-two-countries-down-a"
         }
       ]
     },
@@ -224,137 +201,197 @@
       ]
     },
     {
-      "id": "0194ecdebba7",
+      "id": "f43d894d2723",
       "sectionId": "pakistan",
-      "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
-      "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmhQaWd4NWE1eXl4V0ZYQ1B3akNoMUd0bGdhZDg0RTViMGozT1gtRmZxeE1lN3hhaFRkMnNrU0JrUXJIek1OVFhwS1FoYmFEem1zOXVya1lOLXFYTTU3NGJnWjhDN3BCWDJlaFlJQkpDRVFuSTQtY0JvSFFpdHgtd1ljUHhHWEFSc3NzV0JpUjY2TVE5b2NVV1BGdFk5SjhiYVZWaFhXRUZJYkpGdExKTU41RTJ4QUE5TlJ1WGkxLTAyTmhWVU12U2NscVd3N0E?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-20T00:26:00+00:00",
+      "summary": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet The Guardian UK's Prince William takes his Earthshot Prize to Australia in 2027 Reuters Sydney to host William's environmental Earthshot Prize in 2027 BBC Prince William and Kate plan Australia trip with the children The Times Kylie Minogue reacts to Prince William's Earthshot Prize announcement The News International",
+      "coveredBy": [
+        {
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmhQaWd4NWE1eXl4V0ZYQ1B3akNoMUd0bGdhZDg0RTViMGozT1gtRmZxeE1lN3hhaFRkMnNrU0JrUXJIek1OVFhwS1FoYmFEem1zOXVya1lOLXFYTTU3NGJnWjhDN3BCWDJlaFlJQkpDRVFuSTQtY0JvSFFpdHgtd1ljUHhHWEFSc3NzV0JpUjY2TVE5b2NVV1BGdFk5SjhiYVZWaFhXRUZJYkpGdExKTU41RTJ4QUE5TlJ1WGkxLTAyTmhWVU12U2NscVd3N0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9f226ffe8ad7",
+      "sectionId": "pakistan",
+      "title": "Society: REWIRING THE ASSEMBLY LINE",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T16:46:27+00:00",
-      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday.",
+      "publishedAt": "2026-12-19T23:56:47+00:00",
+      "summary": "Society: REWIRING THE ASSEMBLY LINE Dawn",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5"
         }
       ]
     },
     {
-      "id": "81726c2acf13",
+      "id": "ed73731d1a88",
       "sectionId": "pakistan",
-      "title": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5",
-      "source": "RADIO PAKISTAN",
-      "publishedAt": "2026-12-19T16:18:51+00:00",
-      "summary": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary RADIO PAKISTAN The Quaid, 2026 Dawn Embassy celebrates 150th birthday of Quaid-e-Azam The Nation (Pakistan ) Lahore’s Liberty Chowk set for December 25 concert 24 News HD More administrative units imperative for better governance: Ahsan Iqbal The News Pakistan",
+      "title": "Cycle rally to mark Christmas, Quaid Day",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhQlo3OWFpTENRd3F0dmpwb0cybkR3RUpHMkc4TlBlY2NoVXQ2d2hURDZ6bnpualc2TGIzXzhxWG1XWDBlakRRcndvclIzT1IxZTVsMWlKQzJNMzZTSGdFd2Q3cVM0OVNMTFhIajRyZTlHMk0tZExlSlVCOHl1dw?oc=5",
+      "source": "Dawn",
+      "publishedAt": "2026-12-19T23:54:42+00:00",
+      "summary": "Cycle rally to mark Christmas, Quaid Day Dawn The Quaid, 2026 Dawn Embassy celebrates 150th birthday of Quaid-e-Azam The Nation (Pakistan ) Lahore’s Liberty Chowk set for December 25 concert 24 News HD PU Library organizes introductory talk on book... Punjab University",
       "coveredBy": [
         {
-          "source": "RADIO PAKISTAN",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5"
+          "source": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhQlo3OWFpTENRd3F0dmpwb0cybkR3RUpHMkc4TlBlY2NoVXQ2d2hURDZ6bnpualc2TGIzXzhxWG1XWDBlakRRcndvclIzT1IxZTVsMWlKQzJNMzZTSGdFd2Q3cVM0OVNMTFhIajRyZTlHMk0tZExlSlVCOHl1dw?oc=5"
         }
       ]
     },
     {
-      "id": "01ba195f49d5",
+      "id": "bf5d29e8f24d",
       "sectionId": "world",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-19T17:22:40+00:00",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine. Image source, Reuters Image caption, The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.",
+      "publishedAt": "2026-12-20T01:15:27+00:00",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising. Image source, Marsha Mumbi Kariuki Image caption, Marsha Mumbi Kariuki never expected to enjoy hiking so much Marsha Mumbi Kariuki, 32, spends almost every weekend hiking, whatever the season. She says she discovered it by \"accident\" at a corporate team-building event near the Kenyan capital, Nairobi.",
       "coveredBy": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "5d86a7da8878",
+      "id": "2ba02ecbb413",
       "sectionId": "world",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "title": "Why are US servicemen leaving the military?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T17:19:35+00:00",
-      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media. Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "publishedAt": "2026-12-20T01:12:41+00:00",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "c7a7a7fd70f5",
+      "id": "eca732e79bf2",
       "sectionId": "world",
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-      "source": "DW World",
-      "publishedAt": "2026-12-19T16:49:00+00:00",
-      "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict. \"A brutal civil war between the Sudanese Armed Forces (SAF) and Rapid Support Forces (RSF) continues,\" the organization wrote, describing the conflict as \"the largest humanitarian crisis ever recorded [that is] set to deteriorate in 2027.\" The situation for civilians is dire.",
-      "coveredBy": [
-        {
-          "source": "DW World",
-          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "d5a539be9ecb",
-      "sectionId": "world",
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "title": "Iraqi militias protest government disarmament order",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T16:46:55+00:00",
-      "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law. ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy Actors dressed as Palestinian prisoners in London to protest Israel’s death penalty law, which mandates execution for Palestinians convicted of killing Israelis in ‘terror’ attacks. Protesters gathered outside Israel’s UK embassy as Qadri Samara faces becoming the first to be executed.",
+      "publishedAt": "2026-12-20T01:00:05+00:00",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Supporters of Iraq’s Iran-backed armed group Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Amid US pressure, Iraq’s government is seeking to bring all weapons under state control.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "d7ec1825625e",
+      "id": "ef40c64db425",
       "sectionId": "world",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T00:54:42+00:00",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November. x whatsapp-stroke copylink google Add Al Jazeera on Google info People attend a funeral for victims of an attack on a Greek Orthodox church on October 25, 2026, in Jordan [Salah Malkawi/Getty Images] By Al Jazeera Staff Published On 20 Dec 2026 20 Dec 2026 Jordan will soon execute three men sentenced to death for carrying out a deadly church attack in October, state media have reported.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "81f86f34ccbf",
+      "sectionId": "world",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-19T15:59:59+00:00",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences. Image source, Reuters Image caption, The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.",
+      "publishedAt": "2026-12-20T00:49:44+00:00",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life? Image caption, The prisoners are \"really respectful with my daughter and treat her like their little sister,\" says Debbie It's 8am and five-year-old Naomi (not her real name) is eating breakfast at a large wooden table. Sitting alongside her, three young men quietly drink their morning coffee before heading out to the carpentry workshop.",
       "coveredBy": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "f162c694bf44",
+      "id": "1f50d9805e94",
       "sectionId": "world",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T15:45:05+00:00",
-      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory. x whatsapp-stroke copylink google Add Al Jazeera on Google info Destruction in Khiam and at its former prison, now an Israeli military position, seen from Kfarchouba in southern Lebanon on December 1, 2026 [File: Raghed Waked/Reuters] By Al Jazeera Staff and AFP Published On 19 Dec 2026 19 Dec 2026 Two people have been killed in an Israeli drone attack on a vehicle in southern...",
+      "publishedAt": "2026-12-20T00:05:33+00:00",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation. Cuban President Miguel Diaz-Canel says he does not want a military confrontation with the US, but warns there will be ‘Hell on Earth’ if anyone attacks. President Donald Trump has repeatedly bragged that the US could ‘take’ Cuba, ending more than six decades of communist rule.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "2f04c613cc39",
+      "id": "e5c1afd32344",
       "sectionId": "world",
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "title": "Anti-govt protests erupt in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T15:11:58+00:00",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians. Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "publishedAt": "2026-12-20T00:04:24+00:00",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "7f0470bb2961",
+      "sectionId": "business",
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-19T23:05:22+00:00",
+      "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces. Police arrested hundreds and fired tear gas on Saturday in an effort to contain protests over the cost of living that hit cities across France, disrupting one of the busiest shopping days of the year.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
+        }
+      ]
+    },
+    {
+      "id": "b071d41a5f34",
+      "sectionId": "business",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-19T21:56:50+00:00",
+      "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans. Vice President JD Vance pitched his populist vision to a gathering of young conservatives on Saturday, attacking illegal immigration and corporate America in a speech that attracted plenty of applause but also occasional jeers.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html"
+        }
+      ]
+    },
+    {
+      "id": "47241d521bf4",
+      "sectionId": "business",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-19T18:19:58+00:00",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
         }
       ]
     },
@@ -404,47 +441,32 @@
       ]
     },
     {
-      "id": "e900ee6c4ff0",
-      "sectionId": "business",
-      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-      "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T14:17:14+00:00",
-      "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+      "id": "ff4468486bd6",
+      "sectionId": "science",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-20T00:17:49+00:00",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort. Image source, Victoria Gill By Victoria Gill Science correspondent Published 1 hour ago Listen to Victoria read this article Early in 2026, my husband was diagnosed with incurable cancer. I'd love to say I responded with positivity and practicality, but I pretty much fell to bits.",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "bf9c20ca04f8",
-      "sectionId": "business",
-      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-      "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T13:37:15+00:00",
-      "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
+      "id": "8670b5692d5e",
+      "sectionId": "science",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-19T19:17:14+00:00",
+      "summary": "Parts of the country were under drought status for a total of 148 days. Image source, Tudur Davies Image caption, The lack of rain in Wales led to low water levels over the summer, in reservoirs like Llyn Aled Isaf in Conwy Wales experienced its longest drought in 20 years, with parts of the country under drought status for a total of 148 days. It comes as the last remaining parts of the country - north-east and the Upper Severn - move into drought recovery.",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html"
-        }
-      ]
-    },
-    {
-      "id": "8b82806f57e9",
-      "sectionId": "business",
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T13:10:02+00:00",
-      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -494,36 +516,6 @@
       ]
     },
     {
-      "id": "6114a6bf3cfc",
-      "sectionId": "science",
-      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-19T04:11:40+00:00",
-      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-      "coveredBy": [
-        {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
-        }
-      ]
-    },
-    {
-      "id": "3b8f28e33ad0",
-      "sectionId": "science",
-      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-19T02:35:19+00:00",
-      "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-      "coveredBy": [
-        {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
-        }
-      ]
-    },
-    {
       "id": "22afc673b7a6",
       "sectionId": "ai",
       "title": "Modeling agencies urge brands to disclose the use of AI-generated models",
@@ -543,81 +535,17 @@
       ]
     },
     {
-      "id": "7da1d9d29522",
+      "id": "369e81be481b",
       "sectionId": "ai",
-      "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-19T15:17:20+00:00",
-      "summary": "Anthropic Restricts Claude’s AI Research Capabilities Over Fears Of Uncontrolled Development Arise News",
+      "title": "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big Ambitions",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMXFQN0NqdTJ0THJ5VmlTTHpHNGZYN2oxVUtvQUVtS2xjRjB3aDNiMGxzTW5La1F5U3RnendzaDNrU1ZWemR5N0VFMUdsbkR3RjdNb24ybTZMWXo5enVQNFFVQQ?oc=5",
+      "source": "Kingy AI",
+      "publishedAt": "2026-12-20T00:20:43+00:00",
+      "summary": "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big Ambitions Kingy AI",
       "coveredBy": [
         {
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5"
-        },
-        {
-          "source": "Arise News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDItb2MwTWZndEpjd1VUWkhuM1pFVlg3XzJQSGNLNjEtd25HdWktTU9wT3dYQW9KVnpPT3lnazQyQUxPTl9sNWhFSVlZSWNNNldZa0t1ajRMdXduYkdKbnJ1MUUwa1FjUk1HRlhNQXNLcWlkUGFVcVg2T2xMcUo2LXJCcjN1WVRUNkJoTHZQZjkzd2pSU0VrR25kcTFKY1N4cmZ2cFlYRktMYmxtU1dQSnBfTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1d6e2f8b1358",
-      "sectionId": "ai",
-      "title": "NVIDIA launches Nemotron 3.5 decision model for agents",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
-      "source": "AI News",
-      "publishedAt": "2026-12-19T14:54:18+00:00",
-      "summary": "NVIDIA launches Nemotron 3.5 decision model for agents AI News",
-      "coveredBy": [
-        {
-          "source": "AI News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2de056c46f62",
-      "sectionId": "ai",
-      "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
-      "source": "ABC7 Chicago",
-      "publishedAt": "2026-12-19T14:26:15+00:00",
-      "summary": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure ABC7 Chicago",
-      "coveredBy": [
-        {
-          "source": "ABC7 Chicago",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "05c95d49a90c",
-      "sectionId": "ai",
-      "title": "Critics Freak Out After Google Engineer Publicly Quits Because of AI Fears: ‘Really Not Good’",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZUM1Y2U3U3aHFFWHY4VEc1LXBwUU9uX25Bb1YxU2YtM0pZTkx1OXlnQjNQOC15TUwzb2FmZVhaTUQ1Y2tyRzFhSW9ib2NRVXVoS1pXeVRveWo0WG85SVVYY2Q0bDdCTkRxOUhSMjU3MnNRX3R0Y0J6eVI2bkZwam5XbGlzeS1JUnVScUV1V2hnRGZQSGtES3lVZG5aamxXbUdiQjkweU1kdWFJTERDQnd1ZWREdEhob2gxSXctOWNMZWJvNmc?oc=5",
-      "source": "Mediaite",
-      "publishedAt": "2026-12-19T13:18:00+00:00",
-      "summary": "Critics Freak Out After Google Engineer Publicly Quits Because of AI Fears: ‘Really Not Good’ Mediaite",
-      "coveredBy": [
-        {
-          "source": "Mediaite",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZUM1Y2U3U3aHFFWHY4VEc1LXBwUU9uX25Bb1YxU2YtM0pZTkx1OXlnQjNQOC15TUwzb2FmZVhaTUQ1Y2tyRzFhSW9ib2NRVXVoS1pXeVRveWo0WG85SVVYY2Q0bDdCTkRxOUhSMjU3MnNRX3R0Y0J6eVI2bkZwam5XbGlzeS1JUnVScUV1V2hnRGZQSGtES3lVZG5aamxXbUdiQjkweU1kdWFJTERDQnd1ZWREdEhob2gxSXctOWNMZWJvNmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0c6865bf85bd",
-      "sectionId": "ai",
-      "title": "Kelly bill would let federal examiners halt AI model training for 72 hours",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbENlM01uaXNDbW0welN2Rmd4Y0h6MUhtVFN1TG1JZW1qWC1rTE1MRmd2X3VPb1JCeXFlR1BmRFYzUGp6M0ZDUlZXcUEwMTNOd1FGU0lfTnBiV19mOXdLNENtT2NOTmtRaC14cXdmSU02M1BsamJ4aHNIY2N6TXVBRFU5dmxSX2otM0M2QkRJdjhHcVZEUzBj?oc=5",
-      "source": "PPC Land",
-      "publishedAt": "2026-12-19T10:31:23+00:00",
-      "summary": "Kelly bill would let federal examiners halt AI model training for 72 hours PPC Land",
-      "coveredBy": [
-        {
-          "source": "PPC Land",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbENlM01uaXNDbW0welN2Rmd4Y0h6MUhtVFN1TG1JZW1qWC1rTE1MRmd2X3VPb1JCeXFlR1BmRFYzUGp6M0ZDUlZXcUEwMTNOd1FGU0lfTnBiV19mOXdLNENtT2NOTmtRaC14cXdmSU02M1BsamJ4aHNIY2N6TXVBRFU5dmxSX2otM0M2QkRJdjhHcVZEUzBj?oc=5"
+          "source": "Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMXFQN0NqdTJ0THJ5VmlTTHpHNGZYN2oxVUtvQUVtS2xjRjB3aDNiMGxzTW5La1F5U3RnendzaDNrU1ZWemR5N0VFMUdsbkR3RjdNb24ybTZMWXo5enVQNFFVQQ?oc=5"
         }
       ]
     },
@@ -627,7 +555,7 @@
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge AI",
-      "publishedAt": "2026-12-19T05:56:32+00:00",
+      "publishedAt": "2026-12-20T00:06:08+00:00",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
       "coveredBy": [
         {
@@ -637,107 +565,167 @@
       ]
     },
     {
-      "id": "f9f39c075379",
-      "sectionId": "startups",
-      "title": "Pakistanis Warned About Errors That Could Delay Passport Renewal",
-      "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T17:03:48+00:00",
-      "summary": "The Directorate General of Immigration and Passports has urged citizens to check their passport and Computerized National Identity Card (CNIC) details In a public advisory, the department said its system is integrated with the National Database and Registration Authority (NADRA). Differences in the English spelling of names or dates of birth could prevent applicants from completing their online renewal applications or cause delays.",
+      "id": "eb531c1eab76",
+      "sectionId": "ai",
+      "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
+      "source": "Coinpaper",
+      "publishedAt": "2026-12-19T22:39:53+00:00",
+      "summary": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch Coinpaper",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/pakistanis-warned-about-errors-that-could-delay-passport-renewal/"
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5"
         }
       ]
     },
     {
-      "id": "d59aca8fc452",
-      "sectionId": "startups",
-      "title": "Googlebooks Can Now Run Over 100 Desktop Linux Apps in Their Own Windows",
-      "url": "https://propakistani.pk/2026/12/19/googlebooks-can-now-run-over-100-desktop-linux-apps-in-their-own-windows/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T16:33:41+00:00",
-      "summary": "Google has released an early preview of Apps Lab, a new Googlebook feature that installs and runs desktop Linux apps such as GIMP, Blender, Inkscape and Google’s Mishaal Rahman announced the feature on Reddit . Apps Lab is the first feature in Googlebook Labs, a new section for experimental features, and it is available now on Intel and Qualcomm Googlebooks .",
+      "id": "33cbd8eaa7f7",
+      "sectionId": "ai",
+      "title": "Can an AI Model Learn to Read Your Thoughts?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5",
+      "source": "Psychology Today",
+      "publishedAt": "2026-12-19T20:47:22+00:00",
+      "summary": "Can an AI Model Learn to Read Your Thoughts? Psychology Today",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/googlebooks-can-now-run-over-100-desktop-linux-apps-in-their-own-windows/"
+          "source": "Psychology Today",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5"
         }
       ]
     },
     {
-      "id": "64592d5bcd63",
-      "sectionId": "startups",
-      "title": "Android 18 May Finally Explain What Your Phone’s Hidden System Apps Do",
-      "url": "https://propakistani.pk/2026/12/19/android-18-may-finally-explain-what-your-phones-hidden-system-apps-do/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T16:24:26+00:00",
-      "summary": "Google could make it much easier to understand the system apps on your Android phone. Android 18 may group these preinstalled apps by the services they The feature was spotted in Android 18 Beta 2 during an APK teardown by Android Authority . It is based on work-in-progress code, so it may not reach the final release. Android Authority found a new section called System apps and services under Settings > System.",
+      "id": "eaa3d06ee103",
+      "sectionId": "ai",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-19T18:42:05+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/android-18-may-finally-explain-what-your-phones-hidden-system-apps-do/"
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
         }
       ]
     },
     {
-      "id": "7381f7dad61e",
+      "id": "7da1d9d29522",
+      "sectionId": "ai",
+      "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-19T15:17:20+00:00",
+      "summary": "Anthropic expands Claude safeguards to prevent uncontrolled AI development Anadolu Ajansı",
+      "coveredBy": [
+        {
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f037bb772149",
       "sectionId": "startups",
-      "title": "Low Tech Webring Directory",
-      "url": "https://emreed.net/LowTech_Directory",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "source": "Hacker News",
-      "publishedAt": "2026-12-19T16:16:56+00:00",
-      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood.",
+      "publishedAt": "2026-12-20T01:22:26+00:00",
+      "summary": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://emreed.net/LowTech_Directory"
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
         }
       ]
     },
     {
-      "id": "9aeacdb0dc3b",
+      "id": "6918c51f5f2b",
       "sectionId": "startups",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
-      "publishedAt": "2026-12-19T16:14:51+00:00",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2026-12-19T22:47:07+00:00",
+      "summary": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether.",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://github.com/the-shop/mitnc"
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ]
     },
     {
-      "id": "72d6ce0a563c",
+      "id": "3c62bcd79b75",
       "sectionId": "startups",
-      "title": "GPT-6 Makes AI Code Reviews 20% More Useful",
-      "url": "https://propakistani.pk/2026/12/19/gpt-6-makes-ai-code-reviews-20-more-useful/",
-      "source": "ProPakistani",
-      "publishedAt": "2026-12-19T16:14:18+00:00",
-      "summary": "AI code review startup Qodo says moving to OpenAI's GPT-6 models increased the share of bug findings that developers actually acted on by about 20%, while The figures come from an OpenAI customer story published on December 18, based on Qodo’s own internal benchmark and usage data. Qodo tests new models on realistic pull requests that contain validated bugs and rule violations. A finding only counts if it names both the issue and its location.",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/19/gpt-6-makes-ai-code-reviews-20-more-useful/"
-        }
-      ]
-    },
-    {
-      "id": "97c1a9d67b83",
-      "sectionId": "startups",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.",
+      "publishedAt": "2026-12-19T22:27:57+00:00",
+      "summary": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey. Anything running as you can ask your SSH agent to sign: a coding agent, an editor extension, the install script of a package you just added. Most agents leave you a bad choice. Every request shows the app, the full process chain with code signers, the server (checked against its pinned host key) and the repository.",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+          "url": "https://sshu.sh/"
+        }
+      ]
+    },
+    {
+      "id": "ac77c955d7fe",
+      "sectionId": "startups",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T20:49:45+00:00",
+      "summary": "RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Some… Initially, we considered whether these records were remnants of years of backups, restores or migrations, or the result of a bug in an older Signal version that had since been fixed.",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
+        }
+      ]
+    },
+    {
+      "id": "1ed6ef1f5405",
+      "sectionId": "startups",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T20:02:01+00:00",
+      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+        }
+      ]
+    },
+    {
+      "id": "3dc7ba5e1190",
+      "sectionId": "startups",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T19:18:21+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968901"
+        }
+      ]
+    },
+    {
+      "id": "df453bcfd92a",
+      "sectionId": "startups",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T18:29:30+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ]
     },
@@ -761,81 +749,107 @@
       ]
     },
     {
-      "id": "d28e8bec0a94",
+      "id": "03ad4d15dd38",
       "sectionId": "finance",
-      "title": "MacKenzie Scott gives record $5.2 million to central Alabama food bank",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOGJoOTVyNjc2Z1BQQTZzbmwycHBicmc2elMxNElERldrdTJ0ZmFIajBVTzNoMzlCREFhTm01a2JVY2RPMmdmcllNTkg0VlRQaW53TFBmY3Bwajk3UE96Tlc1Q0s0MU9DTWxETW0za182UTFLRkNLQm1EZjRYUmtQcVI4TVAyTU93OHdtSF96TXVudTdBaG9ZN0pQZWxzcFlpRmxwdEhTZnjSAbwBQVVfeXFMTTJEQ3RJWDNpLUx5ZzN3b0xfMEZvV2RzQVdxQ0ZQT2JQNjNSSjU0ajVfV3NZZjZpVENtcXBocF9CUHB5R0pTellRSlVYMnljUklhQWVtM1Mwdnhkb3l6VEU4VHFzYTRKZGthQVBiRzRvdVJtay1NWlRMaFFzWW5VNEc0Q1dfUURBcHlGSjNTTzV1ZzFmb2NVQTNWQU84VFNpZXdSdzBrdnZaaElMUjdRc2pDajZRbEZ0OTZ6Y2k?oc=5",
-      "source": "AL.com",
-      "publishedAt": "2026-12-19T17:22:00+00:00",
-      "summary": "MacKenzie Scott gives record $5.2 million to central Alabama food bank AL.com",
+      "title": "Bank of Korea Relocation Plan Draws BIS Warning on Central Bank Independence",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-20T00:13:11+00:00",
+      "summary": "Bank of Korea Relocation Plan Draws BIS Warning on Central Bank Independence 조선일보",
       "coveredBy": [
         {
-          "source": "AL.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOGJoOTVyNjc2Z1BQQTZzbmwycHBicmc2elMxNElERldrdTJ0ZmFIajBVTzNoMzlCREFhTm01a2JVY2RPMmdmcllNTkg0VlRQaW53TFBmY3Bwajk3UE96Tlc1Q0s0MU9DTWxETW0za182UTFLRkNLQm1EZjRYUmtQcVI4TVAyTU93OHdtSF96TXVudTdBaG9ZN0pQZWxzcFlpRmxwdEhTZnjSAbwBQVVfeXFMTTJEQ3RJWDNpLUx5ZzN3b0xfMEZvV2RzQVdxQ0ZQT2JQNjNSSjU0ajVfV3NZZjZpVENtcXBocF9CUHB5R0pTellRSlVYMnljUklhQWVtM1Mwdnhkb3l6VEU4VHFzYTRKZGthQVBiRzRvdVJtay1NWlRMaFFzWW5VNEc0Q1dfUURBcHlGSjNTTzV1ZzFmb2NVQTNWQU84VFNpZXdSdzBrdnZaaElMUjdRc2pDajZRbEZ0OTZ6Y2k?oc=5"
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5"
         }
       ]
     },
     {
-      "id": "41e7d22e5332",
+      "id": "f0024d7892e6",
       "sectionId": "finance",
-      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjdINzVVMTZVRXlNdmxCY0dXR0FyeHhLbWVQUlZwSHAxMkhxOU1CSEZ3bVNKNTJ4b2YtcUxiWGVOSWQzcHdwMEd1SVNLSGRWRXA1NjJaX1lQS2NKMnlQWUlFWlBTVTNPb3dyajNDQjhPdFlqQ1BUUk8yRTB4T2VZVUxfb0tTTGpxc3ZSWjBWdWh2WU9NOHlzM1I3TlRaM3lpWHFjb2M3VWVDRjFPbGYxRlJDNlM?oc=5",
-      "source": "Daily News Egypt",
-      "publishedAt": "2026-12-19T16:33:48+00:00",
-      "summary": "CBE explains decision to keep interest rates unchanged amid inflation risks Daily News Egypt",
+      "title": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5",
+      "source": "Fortune",
+      "publishedAt": "2026-12-19T22:04:00+00:00",
+      "summary": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks Fortune",
       "coveredBy": [
         {
-          "source": "Daily News Egypt",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjdINzVVMTZVRXlNdmxCY0dXR0FyeHhLbWVQUlZwSHAxMkhxOU1CSEZ3bVNKNTJ4b2YtcUxiWGVOSWQzcHdwMEd1SVNLSGRWRXA1NjJaX1lQS2NKMnlQWUlFWlBTVTNPb3dyajNDQjhPdFlqQ1BUUk8yRTB4T2VZVUxfb0tTTGpxc3ZSWjBWdWh2WU9NOHlzM1I3TlRaM3lpWHFjb2M3VWVDRjFPbGYxRlJDNlM?oc=5"
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5"
         }
       ]
     },
     {
-      "id": "d70252f7195a",
+      "id": "7b607289ceb8",
       "sectionId": "finance",
-      "title": "‘Iran pursues multi-billion-dollar foreign investment contracts, no Central Bank borrowing’",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFdBSWZ3SGRJLVl1RDBUVXZsUHJMY0dNLXFacVdzQzdGWW8tbmJOamllZzJneXB2S3E3clJMU2l6d05RS3dTa3hKRjh3NXJOWjlIaGR4RWRZLTB4TGpBQ2theUVoczhMQmY2WjBPalBqaFZCV1A3cDhSb0laeHNYSEZabVZUdlNpX3NkRUZtbnVLTmpoRVBXSURlRXhUZTZLTkJwSQ?oc=5",
-      "source": "Tehran Times",
-      "publishedAt": "2026-12-19T16:20:06+00:00",
-      "summary": "‘Iran pursues multi-billion-dollar foreign investment contracts, no Central Bank borrowing’ Tehran Times",
+      "title": "ECB set to close tumultuous year with third rate hike",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91THpsZXEwdlAwTG55djdXN2RBRXZHam9DV1hwdThBc1BRclI3Qm92TXJGenMxOHEyOTVweDUxdFE3SjNZY0l1ZDZGNA?oc=5",
+      "source": "AFP.com",
+      "publishedAt": "2026-12-19T20:31:57+00:00",
+      "summary": "ECB set to close tumultuous year with third rate hike AFP.com",
       "coveredBy": [
         {
-          "source": "Tehran Times",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFdBSWZ3SGRJLVl1RDBUVXZsUHJMY0dNLXFacVdzQzdGWW8tbmJOamllZzJneXB2S3E3clJMU2l6d05RS3dTa3hKRjh3NXJOWjlIaGR4RWRZLTB4TGpBQ2theUVoczhMQmY2WjBPalBqaFZCV1A3cDhSb0laeHNYSEZabVZUdlNpX3NkRUZtbnVLTmpoRVBXSURlRXhUZTZLTkJwSQ?oc=5"
+          "source": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91THpsZXEwdlAwTG55djdXN2RBRXZHam9DV1hwdThBc1BRclI3Qm92TXJGenMxOHEyOTVweDUxdFE3SjNZY0l1ZDZGNA?oc=5"
         }
       ]
     },
     {
-      "id": "4adfdbd2cd0e",
+      "id": "16478223f01b",
       "sectionId": "finance",
-      "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
-      "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn.",
+      "title": "Community Food Bank of Central Alabama celebrates largest-ever gift",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb3ExNXdXc1AyOThKYzA0TDkxaUlWbnYxWGpSYmxoZFZXbFVndmxpN1VtOS1wNVVzMUp3TEJzQVB3UGhFNlZ2MmF4TFY1emN6RnpSN01rVnlQR2Y0aGlXRXcxU09XUTNXOG5jWHlhb3kycy1sSHR2NWIxMFNMX0NOTF9sdWozUkVJaGVJcg?oc=5",
+      "source": "wvtm",
+      "publishedAt": "2026-12-19T20:17:00+00:00",
+      "summary": "Community Food Bank of Central Alabama celebrates largest-ever gift wvtm",
       "coveredBy": [
         {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
+          "source": "wvtm",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb3ExNXdXc1AyOThKYzA0TDkxaUlWbnYxWGpSYmxoZFZXbFVndmxpN1VtOS1wNVVzMUp3TEJzQVB3UGhFNlZ2MmF4TFY1emN6RnpSN01rVnlQR2Y0aGlXRXcxU09XUTNXOG5jWHlhb3kycy1sSHR2NWIxMFNMX0NOTF9sdWozUkVJaGVJcg?oc=5"
         }
       ]
     },
     {
-      "id": "45f0172e1e37",
+      "id": "dbd3ce18cd59",
       "sectionId": "finance",
-      "title": "Colombia central bank unexpectedly raises interest rate to 12.5%",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DOVpYNEtBNzV0QlRFZXJUM3FHRVhWQ1R6RVU5VXFqek11NV8xMG41U0Q5QkpoeWRrYzV1M3JNRkR6dmZ0MHUxZVMtelhmWXVMZlVNbVNHajZUcmNhS2dBdF93SGpRZ2lYS2lMVTRkcGJlU3M3VkF0STdhaE1MZw?oc=5",
-      "source": "Lexington Herald Leader",
-      "publishedAt": "2026-12-18T19:00:08+00:00",
-      "summary": "Colombia central bank unexpectedly raises interest rate to 12.5% Lexington Herald Leader",
+      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-19T19:58:03+00:00",
+      "summary": "Philippine Central Bank Raises Rates for Fifth Time This Year WSJ",
       "coveredBy": [
         {
-          "source": "Lexington Herald Leader",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DOVpYNEtBNzV0QlRFZXJUM3FHRVhWQ1R6RVU5VXFqek11NV8xMG41U0Q5QkpoeWRrYzV1M3JNRkR6dmZ0MHUxZVMtelhmWXVMZlVNbVNHajZUcmNhS2dBdF93SGpRZ2lYS2lMVTRkcGJlU3M3VkF0STdhaE1MZw?oc=5"
-        },
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cc7ac3417e69",
+      "sectionId": "innovations",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-19T21:46:30+00:00",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul’s story. Dune: Part Three , while imperfect, is a better movie for it.",
+      "coveredBy": [
         {
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5"
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+        }
+      ]
+    },
+    {
+      "id": "3434abc9099d",
+      "sectionId": "innovations",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2026-12-19T14:00:01+00:00",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing.",
+      "coveredBy": [
+        {
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/california-deepfake-law"
         }
       ]
     },
@@ -870,6 +884,21 @@
       ]
     },
     {
+      "id": "5926ac3ffd51",
+      "sectionId": "innovations",
+      "title": "From atomic layers to exaflops: 7 computing breakthroughs of 2026 - Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZ0bUZMVUtMbzc4cTNPMjhQV09HTi0ta2NxTzEzb2s4b3hQeEpkdF9TdzJuVjZ0U0FGY0p0cXg3M082MHVnSU1CM3cwb0FiQlRWczVTSGRWSnJnbERMSzZ0SVNDWXhWX19wbHdTZlFUTmcyZU5YOHJheFpSeVVPdm5OR3ZtM3FwbGVIQUxQY3l4cjB4anItSlJ5aw?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-19T09:30:00+00:00",
+      "summary": "From atomic layers to exaflops: 7 computing breakthroughs of 2026 Interesting Engineering",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZ0bUZMVUtMbzc4cTNPMjhQV09HTi0ta2NxTzEzb2s4b3hQeEpkdF9TdzJuVjZ0U0FGY0p0cXg3M082MHVnSU1CM3cwb0FiQlRWczVTSGRWSnJnbERMSzZ0SVNDWXhWX19wbHdTZlFUTmcyZU5YOHJheFpSeVVPdm5OR3ZtM3FwbGVIQUxQY3l4cjB4anItSlJ5aw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "9ee2b02ce94c",
       "sectionId": "innovations",
       "title": "🧠 What AI training reveals about problem solving - Buttondown",
@@ -885,137 +914,92 @@
       ]
     },
     {
-      "id": "70026c676d16",
-      "sectionId": "innovations",
-      "title": "Why Incremental Innovation Isn’t the Enemy - System1 Group",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93ekVtTkl3LVlObVRTQ3EwWmRHMHZDOTZubzZicUtvZnN3NUE5ajhKVFZuMzhPWDJSSnlqdDlqV2k4RGRrX05GVTdnRTNSU0t3NHF2N00wRUJxLWM4QTJVRU5hUjc0cGtJMHhRQWV1WlN3aWtvZ1pJUERxUQ?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T03:10:47+00:00",
-      "summary": "Why Incremental Innovation Isn’t the Enemy System1 Group",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93ekVtTkl3LVlObVRTQ3EwWmRHMHZDOTZubzZicUtvZnN3NUE5ajhKVFZuMzhPWDJSSnlqdDlqV2k4RGRrX05GVTdnRTNSU0t3NHF2N00wRUJxLWM4QTJVRU5hUjc0cGtJMHhRQWV1WlN3aWtvZ1pJUERxUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7c40af305c8a",
-      "sectionId": "innovations",
-      "title": "Perfecting job positions: A breakthrough in organizational management innovation. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0gyMGpJR2ZXaEhwREtPQmZxNjdjOFhDWWZUVHVUUGdqNXpQa0xWZmFsdzVCaThWT2RZY2QwelNJeGthZTItSVB4d1BCUUN0bGpBdFJuLTBzSmR6aHBabnVLcE1jN1Zwdmd2VGN0aUVTYXJaZWRoV3ZJRi1NTUlPbVFNQmFsc1oyWmprbG82YnJuQWxh?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T00:53:08+00:00",
-      "summary": "Perfecting job positions: A breakthrough in organizational management innovation. Vietnam.vn",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0gyMGpJR2ZXaEhwREtPQmZxNjdjOFhDWWZUVHVUUGdqNXpQa0xWZmFsdzVCaThWT2RZY2QwelNJeGthZTItSVB4d1BCUUN0bGpBdFJuLTBzSmR6aHBabnVLcE1jN1Zwdmd2VGN0aUVTYXJaZWRoV3ZJRi1NTUlPbVFNQmFsc1oyWmprbG82YnJuQWxh?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0f209f5f56e8",
-      "sectionId": "innovations",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-18T23:23:02+00:00",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral. One of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO 2 straight out of ordinary air.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-        }
-      ]
-    },
-    {
-      "id": "3c0b3f0045e7",
+      "id": "aaefd9c2afee",
       "sectionId": "ideas",
-      "title": "Low Tech Webring Directory",
-      "url": "https://emreed.net/LowTech_Directory",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T16:16:56+00:00",
-      "summary": "If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood.",
+      "publishedAt": "2026-12-20T01:22:26+00:00",
+      "summary": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://emreed.net/LowTech_Directory"
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
         }
       ]
     },
     {
-      "id": "683936657dfb",
+      "id": "3638f30b5c3e",
       "sectionId": "ideas",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T16:14:51+00:00",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2026-12-19T22:47:07+00:00",
+      "summary": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://github.com/the-shop/mitnc"
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ]
     },
     {
-      "id": "ca944af53e76",
+      "id": "91c0e0315a3b",
       "sectionId": "ideas",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T15:58:33+00:00",
-      "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.",
+      "publishedAt": "2026-12-19T22:27:57+00:00",
+      "summary": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey. Anything running as you can ask your SSH agent to sign: a coding agent, an editor extension, the install script of a package you just added. Most agents leave you a bad choice. Every request shows the app, the full process chain with code signers, the server (checked against its pinned host key) and the repository.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+          "url": "https://sshu.sh/"
         }
       ]
     },
     {
-      "id": "daf29a54d826",
+      "id": "1059ae63f4c1",
       "sectionId": "ideas",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T14:06:24+00:00",
-      "summary": "JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.",
+      "publishedAt": "2026-12-19T20:49:45+00:00",
+      "summary": "RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Some… Initially, we considered whether these records were remnants of years of backups, restores or migrations, or the result of a bug in an older Signal version that had since been fixed.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
         }
       ]
     },
     {
-      "id": "a5c0ca3ed113",
+      "id": "db23a0b24e86",
       "sectionId": "ideas",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T13:39:22+00:00",
-      "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face. In lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mrinank Sharma, Mikita Balesni, and Jeff Wu. Sharma worked at Anthropic, Balesni worked at OpenAI and Wu worked at both Anthropic and OpenAI. Courtesy of Mrinank Sharma and Jeff Wu.",
+      "publishedAt": "2026-12-19T20:02:01+00:00",
+      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
         }
       ]
     },
     {
-      "id": "3c51945a166a",
+      "id": "eb467e667976",
       "sectionId": "ideas",
-      "title": "The Wastefulness of Tech",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T13:30:02+00:00",
-      "summary": "I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't ... But here's the thing: the phone refuses to break. I've dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I'm not a heavy phone user anyway. I really only use it to text and send/read email.",
+      "publishedAt": "2026-12-19T19:18:21+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+          "url": "https://news.ycombinator.com/item?id=50968901"
         }
       ]
     }
