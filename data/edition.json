@@ -1,28 +1,28 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-20T07:02:14.320083+05:00",
+  "generatedAt": "2026-12-20T07:13:03.789464+05:00",
   "dateLabel": "Sunday, December 20, 2026",
-  "timeLabel": "07:02 AM PKT",
+  "timeLabel": "07:13 AM PKT",
   "editionPeriod": "Morning Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
-      "detail": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said",
-      "storyId": "5e530d4111e9"
+      "headline": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+      "detail": "Pakistan eyes stronger trade ties with Russia, Tatarstan Dawn International Parliamentarians Congress hosts conference on Russia-Pakistan relations sabahnews.net Russia Calls for Resumption of Afghanistan-Pakistan Border",
+      "storyId": "0d1623e3e297"
     },
     {
       "tag": "World",
-      "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "detail": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising. Image source, Marsha Mumbi Kariuki Image caption, Marsha Mumbi Kariuki never expected to enjoy hiking so much Marsha Mu",
-      "storyId": "bf5d29e8f24d"
+      "headline": "13 year old Iranian girl invades pitch to hug favourite player",
+      "detail": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player. 13 year old Iranian girl invades pitch to hug favourite player",
+      "storyId": "44702b6156a5"
     },
     {
       "tag": "AI & Tech",
-      "headline": "Modeling agencies urge brands to disclose the use of AI-generated models",
-      "detail": "Modeling agencies urge brands to disclose the use of AI-generated models Українські Національні Новини (УНН)",
-      "storyId": "22afc673b7a6"
+      "headline": "The year AI got better, and the backlash got worse",
+      "detail": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age",
+      "storyId": "32fca5c8ac0b"
     },
     {
       "tag": "Startups & Ideas",
@@ -59,28 +59,28 @@
       "group": "main",
       "label": "Economy & Markets",
       "description": "Global business, macroeconomics, markets & trade",
-      "count": 6
+      "count": 2
     },
     {
       "id": "science",
       "group": "main",
       "label": "Science, Health & Climate",
       "description": "Major scientific discoveries, health & energy",
-      "count": 5
+      "count": 4
     },
     {
       "id": "ai",
       "group": "beat",
       "label": "AI & Agents",
       "description": "Frontier models, AI tools, research & real-world impact",
-      "count": 7
+      "count": 3
     },
     {
       "id": "startups",
       "group": "beat",
       "label": "Startups & Venture",
       "description": "Founders, funding rounds, Pakistan & global startup ecosystems",
-      "count": 7
+      "count": 4
     },
     {
       "id": "finance",
@@ -94,109 +94,33 @@
       "group": "beat",
       "label": "Big Innovations & Future",
       "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
-      "count": 6
+      "count": 5
     },
     {
       "id": "ideas",
       "group": "beat",
       "label": "Unique Ideas & Builders",
       "description": "Indie products, new business models, deep essays & contrarian thinking",
-      "count": 6
+      "count": 4
     }
   ],
   "stories": [
     {
-      "id": "5e530d4111e9",
+      "id": "0d1623e3e297",
       "sectionId": "pakistan",
-      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
-      "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh",
+      "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T16:49:23+00:00",
-      "summary": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said party activists had called for a blockade and erected barricades in several parts of Gopalganj, a party stronghold and Hasina’s hometown, as well as neighbouring districts.",
+      "publishedAt": "2026-12-19T23:51:58+00:00",
+      "summary": "Pakistan eyes stronger trade ties with Russia, Tatarstan Dawn International Parliamentarians Congress hosts conference on Russia-Pakistan relations sabahnews.net Russia Calls for Resumption of Afghanistan-Pakistan Border Operations KabulNow Mushahid says ‘Moscow’s now a partner of Pakistan in Asian century Islamabad Post Pakistan, Russia’s Tatarstan Set to Boost Trade Ties Through Business Forum - Aaj News Aaj English TV",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5"
         },
         {
           "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646403/5-die-in-bangladesh-clashes-between-ex-pm-hasina-supporters-security-forces"
-        }
-      ]
-    },
-    {
-      "id": "91b5fdf0d571",
-      "sectionId": "pakistan",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
-      "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T15:00:27+00:00",
-      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646402/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
-        }
-      ]
-    },
-    {
-      "id": "ed2feb1bb24d",
-      "sectionId": "pakistan",
-      "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
-      "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T14:59:03+00:00",
-      "summary": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of Information Technology and Telecommunication, the scheme was launched on Sept 13 on the special instructions of Prime Minister Shehbaz Sharif with an initial estimated cost of Rs50bn.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry"
-        }
-      ]
-    },
-    {
-      "id": "7a72c0ba68c4",
-      "sectionId": "pakistan",
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "url": "https://tribune.com.pk/story/2646392/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
-      "source": "The Express Tribune",
-      "publishedAt": "2026-12-19T08:54:17+00:00",
-      "summary": "Luigi Mangione was sentenced on Friday to 35 years in prison on federal stalking charges related to his deadly shooting of a US health insurance executive in New York. The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024.",
-      "coveredBy": [
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646392/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
-        },
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052330/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
-        }
-      ]
-    },
-    {
-      "id": "4115845ee142",
-      "sectionId": "pakistan",
-      "title": "US approves $6b arms sale to Israel, bypasses Congress",
-      "url": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress",
-      "source": "The Express Tribune",
-      "publishedAt": "2026-12-19T08:01:22+00:00",
-      "summary": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic about new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office , she was concerned the delivery of “tens of thousands of pounds of offensive bombs is premature”.",
-      "coveredBy": [
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress"
-        },
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+          "url": "https://tribune.com.pk/story/2646375/pakistan-seeks-to-strengthen-trade-ties-with-russia-tatarstan-pm-shehbaz"
         }
       ]
     },
@@ -216,32 +140,107 @@
       ]
     },
     {
-      "id": "9f226ffe8ad7",
+      "id": "9e79f5994f73",
       "sectionId": "pakistan",
-      "title": "Society: REWIRING THE ASSEMBLY LINE",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5",
+      "title": "Punjab, Baku sign MoU on agricultural cooperation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T23:56:47+00:00",
-      "summary": "Society: REWIRING THE ASSEMBLY LINE Dawn",
+      "publishedAt": "2026-12-19T23:52:47+00:00",
+      "summary": "Punjab, Baku sign MoU on agricultural cooperation Dawn Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors Dawn Punjab, Azerbaijan sign MoU to enhance cooperation in 16 sectors The Nation (Pakistan ) Azerbaijan and Pakistan sign MoU on agricultural cooperation Azərtac Azerbaijan reaches agreement with Punjab as memorandum is signed TodayPress.tv",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5"
         }
       ]
     },
     {
-      "id": "ed73731d1a88",
+      "id": "a275da81bcfa",
       "sectionId": "pakistan",
-      "title": "Cycle rally to mark Christmas, Quaid Day",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhQlo3OWFpTENRd3F0dmpwb0cybkR3RUpHMkc4TlBlY2NoVXQ2d2hURDZ6bnpualc2TGIzXzhxWG1XWDBlakRRcndvclIzT1IxZTVsMWlKQzJNMzZTSGdFd2Q3cVM0OVNMTFhIajRyZTlHMk0tZExlSlVCOHl1dw?oc=5",
+      "title": "State writ more important than political power: Tariq",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1ZLRWxWNzNMejJKWGFLMzNEeWFZQXA3QmhITEVoOEZoOGxYN3JRbDhwWkVudmJfQ1R5MTR5RWtDWDhXN0VzZ253Y2N2ZDRheHF0VVNDLTluZ2FmVzhBdzlKVHVjelVjS1U1cXdOU2lzbW9PbC1YLWFzYUxLblNGN000SFN3dlpsRUgzcVZWRQ?oc=5",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T23:54:42+00:00",
-      "summary": "Cycle rally to mark Christmas, Quaid Day Dawn The Quaid, 2026 Dawn Embassy celebrates 150th birthday of Quaid-e-Azam The Nation (Pakistan ) Lahore’s Liberty Chowk set for December 25 concert 24 News HD PU Library organizes introductory talk on book... Punjab University",
+      "publishedAt": "2026-12-19T23:51:58+00:00",
+      "summary": "State writ more important than political power: Tariq Dawn State’s writ more important than political power in K-P: Tariq Fazal The Express Tribune Afridi won’t be reinstated: KP Assembly to be restored after six months, NA told Business Recorder Governor's rule could last for six months, says Kundi Dunya News What Changed in KP After Governor’s Rule? Official Figures Released Tribal News Network",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhQlo3OWFpTENRd3F0dmpwb0cybkR3RUpHMkc4TlBlY2NoVXQ2d2hURDZ6bnpualc2TGIzXzhxWG1XWDBlakRRcndvclIzT1IxZTVsMWlKQzJNMzZTSGdFd2Q3cVM0OVNMTFhIajRyZTlHMk0tZExlSlVCOHl1dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1ZLRWxWNzNMejJKWGFLMzNEeWFZQXA3QmhITEVoOEZoOGxYN3JRbDhwWkVudmJfQ1R5MTR5RWtDWDhXN0VzZ253Y2N2ZDRheHF0VVNDLTluZ2FmVzhBdzlKVHVjelVjS1U1cXdOU2lzbW9PbC1YLWFzYUxLblNGN000SFN3dlpsRUgzcVZWRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "06fd1d6762f6",
+      "sectionId": "pakistan",
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-19T23:10:19+00:00",
+      "summary": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs The Hindu Pakistani farmer shot dead by Indian Border Security Force in Kasur village Dawn FO condemns civilian's killing by Indian BSF, warns incidents pushing two countries down a 'dangerous path' The Express Tribune Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF The Times of India Pakistan accuses Indian forces of killing farmer along border, demands probe Arab News PK",
+      "coveredBy": [
+        {
+          "source": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "19a84b038d88",
+      "sectionId": "pakistan",
+      "title": "BOJ Hike Raises Yen Costs, Ripples Through Crypto",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnFPbWhDZGs2cDZmTGhKSjhoaEZseHc5UVY5N0hFUVRYRFk5RkluUzcxVzkwQ2VPMmtjMjZnRlc3d244TWRibVp2bGxqOWFWZjRkZTNQY0lkZTR5Z3JkMnBFS19vRWdZNnRWcWFHSjdiS1BlUTZMMFFzUDNfbnh5MG5jNnJxemhvYy1qVXpIZTZiZw?oc=5",
+      "source": "Briefs Finance",
+      "publishedAt": "2026-12-19T22:15:00+00:00",
+      "summary": "BOJ Hike Raises Yen Costs, Ripples Through Crypto Briefs Finance Japan lifts interest rate again, ending the year with most hikes since 1989 BBC Japan's central bank sets new 31-year high as it raises interest rate Euronews.com What Japan’s Rate Increase Changes for Companies Borrowing in Yen CEOWORLD magazine BOJ governor Ueda sticks to the familiar script as focus turns to upcoming wage talks investingLive",
+      "coveredBy": [
+        {
+          "source": "Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnFPbWhDZGs2cDZmTGhKSjhoaEZseHc5UVY5N0hFUVRYRFk5RkluUzcxVzkwQ2VPMmtjMjZnRlc3d244TWRibVp2bGxqOWFWZjRkZTNQY0lkZTR5Z3JkMnBFS19vRWdZNnRWcWFHSjdiS1BlUTZMMFFzUDNfbnh5MG5jNnJxemhvYy1qVXpIZTZiZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8fd51a0c11ed",
+      "sectionId": "pakistan",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T21:09:33+00:00",
+      "summary": "Houthis claim strikes on Saudi power stations, urge port evacuations Al Jazeera Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com Houthis attack second power station in Jazan Saudi Gazette Saudi-led coalition says it intercepted Houthi missile and drone — Anadolu UA.NEWS",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f0b10630baf8",
+      "sectionId": "pakistan",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T20:59:12+00:00",
+      "summary": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise Al Jazeera US plans to send additional troops to Guantanamo Bay for exercises: Sources ABC News - Breaking News, Latest News and Videos Why a Cuba operation may not be as clean as the Venezuela raid CNN Cuba bolsters defenses as US military surveillance intensifies Reuters Is Cuba next? Trump ramps up pressure on Havana NPR",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "44702b6156a5",
+      "sectionId": "world",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T01:41:09+00:00",
+      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player. 13 year old Iranian girl invades pitch to hug favourite player",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
         }
       ]
     },
@@ -336,21 +335,6 @@
       ]
     },
     {
-      "id": "e5c1afd32344",
-      "sectionId": "world",
-      "title": "Anti-govt protests erupt in Israel",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T00:04:24+00:00",
-      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
-        }
-      ]
-    },
-    {
       "id": "7f0470bb2961",
       "sectionId": "business",
       "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
@@ -377,66 +361,6 @@
         {
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html"
-        }
-      ]
-    },
-    {
-      "id": "47241d521bf4",
-      "sectionId": "business",
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T18:19:58+00:00",
-      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-        }
-      ]
-    },
-    {
-      "id": "6cead5903b46",
-      "sectionId": "business",
-      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T15:30:01+00:00",
-      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes. Promotions, year-end bonuses, shiny accolades: It can feel like everyone else is getting good news as the year comes to a close. And sometimes a friend or colleague's big win can hit you sideways. It can be very confusing and lonely to want to be happy for someone but realize you can't be. This feeling is often chalked up to envy or jealousy.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
-        }
-      ]
-    },
-    {
-      "id": "a61c35a9396e",
-      "sectionId": "business",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T14:59:19+00:00",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. Just two weeks after \" Grand Theft Auto VI ,\" the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
-        }
-      ]
-    },
-    {
-      "id": "d295a4efdb50",
-      "sectionId": "business",
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T14:30:01+00:00",
-      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others. A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress .",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
         }
       ]
     },
@@ -501,55 +425,6 @@
       ]
     },
     {
-      "id": "c5535cb67642",
-      "sectionId": "science",
-      "title": "The growing appeal of a handmade Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-19T07:15:33+00:00",
-      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch. Image source, Getty Images Image caption, People have been finding sustainable ways to decorate their home and buy gifts this Christmas Christmas is traditionally a time for giving. But for some people the most meaningful presents are ones made with love.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "22afc673b7a6",
-      "sectionId": "ai",
-      "title": "Modeling agencies urge brands to disclose the use of AI-generated models",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFlKcEw5ZnZLTUVPd05NaE9WUzZwMjJXclI5VjJ3TDI5OUVrZjliYlhka1ZXQ05NUjB0c3BYS1AxQVlFYmlDQmZnZTZCX3ZPZTMydkE0UU5LMVBOQ0xlU1ZZUmMxN1dQLUlEOWhOUDI2eEkwZUtOSk5ZaUs4a0pjVDV0VW0yYllKWEtkU3BxaS1YRUFWU29ZN29nUdIBmgFBVV95cUxPbVgyNDU1WEREcEMzc0E3eHNPbkVkSEVZYXdzQWJSZmV5UkV1QlRZX2otOXQtUnpVNG9GSTlfblJZWTAteTByX3BUdmVHUUgtV2hTbFJQdnNJQnVPVEpmUmNqNEJ6M3FzNnViNlhDYk9tbi1Uak5KNnF1ZUR6ZUY1Nnc0NjZwc3R0aFcwcVd0eTdLUGlHdFhzR0lR?oc=5",
-      "source": "Українські Національні Новини (УНН)",
-      "publishedAt": "2026-12-19T16:15:53+00:00",
-      "summary": "Modeling agencies urge brands to disclose the use of AI-generated models Українські Національні Новини (УНН)",
-      "coveredBy": [
-        {
-          "source": "Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFlKcEw5ZnZLTUVPd05NaE9WUzZwMjJXclI5VjJ3TDI5OUVrZjliYlhka1ZXQ05NUjB0c3BYS1AxQVlFYmlDQmZnZTZCX3ZPZTMydkE0UU5LMVBOQ0xlU1ZZUmMxN1dQLUlEOWhOUDI2eEkwZUtOSk5ZaUs4a0pjVDV0VW0yYllKWEtkU3BxaS1YRUFWU29ZN29nUdIBmgFBVV95cUxPbVgyNDU1WEREcEMzc0E3eHNPbkVkSEVZYXdzQWJSZmV5UkV1QlRZX2otOXQtUnpVNG9GSTlfblJZWTAteTByX3BUdmVHUUgtV2hTbFJQdnNJQnVPVEpmUmNqNEJ6M3FzNnViNlhDYk9tbi1Uak5KNnF1ZUR6ZUY1Nnc0NjZwc3R0aFcwcVd0eTdLUGlHdFhzR0lR?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "369e81be481b",
-      "sectionId": "ai",
-      "title": "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big Ambitions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMXFQN0NqdTJ0THJ5VmlTTHpHNGZYN2oxVUtvQUVtS2xjRjB3aDNiMGxzTW5La1F5U3RnendzaDNrU1ZWemR5N0VFMUdsbkR3RjdNb24ybTZMWXo5enVQNFFVQQ?oc=5",
-      "source": "Kingy AI",
-      "publishedAt": "2026-12-20T00:20:43+00:00",
-      "summary": "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big Ambitions Kingy AI",
-      "coveredBy": [
-        {
-          "source": "Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMXFQN0NqdTJ0THJ5VmlTTHpHNGZYN2oxVUtvQUVtS2xjRjB3aDNiMGxzTW5La1F5U3RnendzaDNrU1ZWemR5N0VFMUdsbkR3RjdNb24ybTZMWXo5enVQNFFVQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "32fca5c8ac0b",
       "sectionId": "ai",
       "title": "The year AI got better, and the backlash got worse",
@@ -591,36 +466,6 @@
         {
           "source": "Psychology Today",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eaa3d06ee103",
-      "sectionId": "ai",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-19T18:42:05+00:00",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "coveredBy": [
-        {
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-        }
-      ]
-    },
-    {
-      "id": "7da1d9d29522",
-      "sectionId": "ai",
-      "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-19T15:17:20+00:00",
-      "summary": "Anthropic expands Claude safeguards to prevent uncontrolled AI development Anadolu Ajansı",
-      "coveredBy": [
-        {
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5"
         }
       ]
     },
@@ -685,66 +530,17 @@
       ]
     },
     {
-      "id": "1ed6ef1f5405",
-      "sectionId": "startups",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T20:02:01+00:00",
-      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
-        }
-      ]
-    },
-    {
-      "id": "3dc7ba5e1190",
-      "sectionId": "startups",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T19:18:21+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50968901"
-        }
-      ]
-    },
-    {
-      "id": "df453bcfd92a",
-      "sectionId": "startups",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T18:29:30+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50968353"
-        }
-      ]
-    },
-    {
-      "id": "c8043ceb2aff",
+      "id": "bb69c9812e92",
       "sectionId": "finance",
-      "title": "Russia's central bank keeps rates at 14%—but warns borrowing costs could rise in 2027",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdU1faUJvek4wMWVHZlFpdVFZT1RmZE1SQnIzeVVSTlFTWlM2Wl9qWG9IYTl4ekpLa3ByTmpuU0VkT2RkWGZFR1IyTE5ZMVlZTGt5a0g1MlFIYlJuWnZZZmNFempWT2Rzb1FEc3Y1VU5hNVhqWVF3eXlHQ1h3cVRkT3BndVBidw?oc=5",
-      "source": "Latin Times",
-      "publishedAt": "2026-12-19T15:26:51+00:00",
-      "summary": "Russia's central bank keeps rates at 14%—but warns borrowing costs could rise in 2027 Latin Times",
+      "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
+      "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-20T02:12:16+00:00",
+      "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation.",
       "coveredBy": [
         {
-          "source": "Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdU1faUJvek4wMWVHZlFpdVFZT1RmZE1SQnIzeVVSTlFTWlM2Wl9qWG9IYTl4ekpLa3ByTmpuU0VkT2RkWGZFR1IyTE5ZMVlZTGt5a0g1MlFIYlJuWnZZZmNFempWT2Rzb1FEc3Y1VU5hNVhqWVF3eXlHQ1h3cVRkT3BndVBidw?oc=5"
-        },
-        {
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5"
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap"
         }
       ]
     },
@@ -760,6 +556,21 @@
         {
           "source": "조선일보",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "56a2c52af42f",
+      "sectionId": "finance",
+      "title": "PSX extends weekly losses amid geopolitical concerns",
+      "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-19T23:51:39+00:00",
+      "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week on week to close at 169,085 on Friday, according to Arif Habib Ltd (AHL).",
+      "coveredBy": [
+        {
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns"
         }
       ]
     },
@@ -805,21 +616,6 @@
         {
           "source": "wvtm",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb3ExNXdXc1AyOThKYzA0TDkxaUlWbnYxWGpSYmxoZFZXbFVndmxpN1VtOS1wNVVzMUp3TEJzQVB3UGhFNlZ2MmF4TFY1emN6RnpSN01rVnlQR2Y0aGlXRXcxU09XUTNXOG5jWHlhb3kycy1sSHR2NWIxMFNMX0NOTF9sdWozUkVJaGVJcg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "dbd3ce18cd59",
-      "sectionId": "finance",
-      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-12-19T19:58:03+00:00",
-      "summary": "Philippine Central Bank Raises Rates for Fifth Time This Year WSJ",
-      "coveredBy": [
-        {
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
         }
       ]
     },
@@ -899,21 +695,6 @@
       ]
     },
     {
-      "id": "9ee2b02ce94c",
-      "sectionId": "innovations",
-      "title": "🧠 What AI training reveals about problem solving - Buttondown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T04:51:18+00:00",
-      "summary": "🧠 What AI training reveals about problem solving Buttondown",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "aaefd9c2afee",
       "sectionId": "ideas",
       "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
@@ -970,36 +751,6 @@
         {
           "source": "Y Combinator / HN",
           "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-        }
-      ]
-    },
-    {
-      "id": "db23a0b24e86",
-      "sectionId": "ideas",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T20:02:01+00:00",
-      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
-        }
-      ]
-    },
-    {
-      "id": "eb467e667976",
-      "sectionId": "ideas",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T19:18:21+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://news.ycombinator.com/item?id=50968901"
         }
       ]
     }
