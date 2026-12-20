@@ -1,42 +1,42 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-20T07:26:53.613177+05:00",
+  "generatedAt": "2026-12-20T22:07:50.060461+05:00",
   "dateLabel": "Sunday, December 20, 2026",
-  "timeLabel": "07:26 AM PKT",
-  "editionPeriod": "Morning Edition",
+  "timeLabel": "10:07 PM PKT",
+  "editionPeriod": "Evening Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
-      "detail": "Pakistan eyes stronger trade ties with Russia, Tatarstan Dawn International Parliamentarians Congress hosts conference on Russia-Pakistan relations sabahnews.net Russia Calls for Resumption of Afghanistan-Pakistan Border",
-      "storyId": "0d1623e3e297"
+      "headline": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+      "detail": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack to",
+      "storyId": "7cf8e264c340"
     },
     {
       "tag": "World",
-      "headline": "13 year old Iranian girl invades pitch to hug favourite player",
-      "detail": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player. 13 year old Iranian girl invades pitch to hug favourite player",
-      "storyId": "44702b6156a5"
+      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "detail": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July. x whatsapp-stroke copylink google Add Al Jazeera on Google info The Liberian-flagged container ship Contship Jet af",
+      "storyId": "b59171146099"
     },
     {
       "tag": "AI & Tech",
-      "headline": "Modeling agencies urge brands to disclose the use of AI-generated models",
-      "detail": "Modeling agencies urge brands to disclose the use of AI-generated models Українські Національні Новини (УНН)",
-      "storyId": "22afc673b7a6"
+      "headline": "Spanish Firms Partner to Advance AI-Powered Earth Intelligence",
+      "detail": "Spanish Firms Partner to Advance AI-Powered Earth Intelligence Israel Defense",
+      "storyId": "18b314e3e374"
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Claudnt: A chatbot that refuses every request",
-      "detail": "Comments",
-      "storyId": "adb5eabccc12"
+      "headline": "Ask HN: What are your predictions for 2027?",
+      "detail": "7 Fintech Predictions For 2027 Forbes",
+      "storyId": "4bfb0b20d5c0"
     }
   ],
   "spotlight": {
-    "storyId": "adb5eabccc12",
-    "title": "Claudnt: A chatbot that refuses every request",
-    "whatItIs": "Comments",
+    "storyId": "4bfb0b20d5c0",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "whatItIs": "7 Fintech Predictions For 2027 Forbes",
     "whyItMatters": "Featured from Hacker News in today's innovation & startup radar.",
-    "url": "https://www.daniellitt.com/research-preview/",
+    "url": "https://news.ycombinator.com/item?id=50977627",
     "source": "Hacker News"
   },
   "sections": [
@@ -94,7 +94,7 @@
       "group": "beat",
       "label": "Big Innovations & Future",
       "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
-      "count": 6
+      "count": 3
     },
     {
       "id": "ideas",
@@ -106,851 +106,806 @@
   ],
   "stories": [
     {
-      "id": "0d1623e3e297",
+      "id": "7cf8e264c340",
       "sectionId": "pakistan",
-      "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
+      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+      "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T23:51:58+00:00",
-      "summary": "Pakistan eyes stronger trade ties with Russia, Tatarstan Dawn International Parliamentarians Congress hosts conference on Russia-Pakistan relations sabahnews.net Russia Calls for Resumption of Afghanistan-Pakistan Border Operations KabulNow Mushahid says ‘Moscow’s now a partner of Pakistan in Asian century Islamabad Post Pakistan, Russia’s Tatarstan Set to Boost Trade Ties Through Business Forum - Aaj News Aaj English TV",
+      "publishedAt": "2026-12-20T16:42:40+00:00",
+      "summary": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn has sought more details from the FO. 🔊 PR No.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5"
+          "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo"
         },
         {
           "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646375/pakistan-seeks-to-strengthen-trade-ties-with-russia-tatarstan-pm-shehbaz"
+          "url": "https://tribune.com.pk/story/2646544/fo-condemns-cowardly-attack-in-irans-sistan-baluchistan-province-that-killed-four-pakistanis"
         }
       ]
     },
     {
-      "id": "5e530d4111e9",
+      "id": "870eee1df393",
       "sectionId": "pakistan",
-      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
-      "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh",
+      "title": "PM Shehbaz to embark on 2-day Oman visit on Monday",
+      "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
       "source": "Dawn",
-      "publishedAt": "2026-12-19T16:49:23+00:00",
-      "summary": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said party activists had called for a blockade and erected barricades in several parts of Gopalganj, a party stronghold and Hasina’s hometown, as well as neighbouring districts.",
+      "publishedAt": "2026-12-20T13:31:00+00:00",
+      "summary": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday. In a statement, the FO said the premier would visit the Middle Eastern country at the invitation of Sultan of Oman Haitham bin Tariq and hold meetings with him to discuss the “entire spectrum of bilateral relations” between the two nations. He will be accompanied by Deputy Prime Minister and Foreign Minister Ishaq Dar and senior members of the federal cabinet.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh"
+          "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday"
         },
         {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646403/5-die-in-bangladesh-clashes-between-ex-pm-hasina-supporters-security-forces"
+          "source": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVFjYUJzSTFfYjJkRFpBQzNhRWl1Q25NUlUzUmJHOEFmZWpYSHFzQnZ1VmQ4c3hNREw2bG5URUxRNTljeFhPWEd0UTY0aTJRTVFHSkx6NkxyN1FkdzdTSFN4VUJEZUZ6RUJqRnpiRHZlR181c1RDbjJLQ2k4VzNjSEtTWHRPTVJX?oc=5"
         }
       ]
     },
     {
-      "id": "91b5fdf0d571",
+      "id": "047994010b64",
       "sectionId": "pakistan",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
-      "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T15:00:27+00:00",
-      "summary": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.",
+      "title": "SIFC accelerates efforts to strengthen business ties b/w Pakistan, EU",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXItS1p0WTFWLU42ZFpKd01oWXVyTl9zeEJTMHdjTnVUWDYtYXlpRE1ETzhJS3JzaFh0NE1renhfMVNaUkZtRmZDZnp1SkFQX016ODhrMjFLcTdUMjFqbm5rWllUNHYzTHZQVk5MWkY1UXRLNVc2VUlkSXdIX1Z4amVtaEpTejNBTVgtTC0wSkQwOXdOQi1ncUJTenZ3MHVackd5d2V3?oc=5",
+      "source": "RADIO PAKISTAN",
+      "publishedAt": "2026-12-20T06:09:18+00:00",
+      "summary": "SIFC accelerates efforts to strengthen business ties b/w Pakistan, EU RADIO PAKISTAN SIFC steps up efforts to strengthen Pakistan-EU business ties Dunya News Pakistan and the GSP+ Window Business Recorder Pak steps up diplomatic efforts to save GSP+ trade benefits Islamabad Post SIFC hosts EU business dialogue Investify",
       "coveredBy": [
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers"
+          "source": "RADIO PAKISTAN",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXItS1p0WTFWLU42ZFpKd01oWXVyTl9zeEJTMHdjTnVUWDYtYXlpRE1ETzhJS3JzaFh0NE1renhfMVNaUkZtRmZDZnp1SkFQX016ODhrMjFLcTdUMjFqbm5rWllUNHYzTHZQVk5MWkY1UXRLNVc2VUlkSXdIX1Z4amVtaEpTejNBTVgtTC0wSkQwOXdOQi1ncUJTenZ3MHVackd5d2V3?oc=5"
         },
         {
           "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646402/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
+          "url": "https://tribune.com.pk/story/2646418/sifc-hosts-eu-business-dialogue"
         }
       ]
     },
     {
-      "id": "0296a9afb6b6",
+      "id": "c0a66451f5bd",
       "sectionId": "pakistan",
-      "title": "Pakistan govt to end fuel subsidy scheme on Dec 20",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAydFI4U3VfS0lfZFBlSEtZbGNBSVVURl9zNXVwbTU5RGxqNnJNX0RhMHFPVW1yWkpTOGVfVUU4UTRjWlNZQXZRX0x2SjBWMXFV0gFWQVVfeXFMT2ZxRF9HQ21Zb2JCMzFoQzlNVk1NbjdXd1BrSkcxWUxGSDVRUUpPU0t2eFNBcW1XdkRYbkxjZVQ2RTdyV3JPdE5VZmRsS2pNNVBMYzctMWc?oc=5",
-      "source": "Business Recorder",
-      "publishedAt": "2026-12-19T14:59:18+00:00",
-      "summary": "Pakistan govt to end fuel subsidy scheme on Dec 20 Business Recorder PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief Dawn Govt commits to IMF against fuel, cross-subsidies Geo News Govt pulls the plug on petrol discount scheme The Express Tribune Pakistan announces end to fuel relief scheme after doling out $289 million in subsidies during Gulf conflict Arab News PK",
+      "title": "Punjab official suspended over alleged misuse of Pera vehicle",
+      "url": "https://www.dawn.com/news/2052587/punjab-official-suspended-over-alleged-misuse-of-pera-vehicle",
+      "source": "Dawn",
+      "publishedAt": "2026-12-20T16:49:13+00:00",
+      "summary": "LAHORE: The Punjab Enforcement and Regulatory Authority (Pera) has suspended an official over the alleged misuse of a Pera vehicle, it emerged on Sunday. According to an order dated Dec 18, the authority ordered the suspension of Sub-Divisional Enforcement Officer (SDEO) Saba Asghar “on account of misuse of official vehicle”, and relevant proceedings were initiated against her. Asghar was directed to report to the Pera headquarters on Monday.",
       "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052587/punjab-official-suspended-over-alleged-misuse-of-pera-vehicle"
+        }
+      ]
+    },
+    {
+      "id": "f52dd637fa6c",
+      "sectionId": "pakistan",
+      "title": "Pakistan says four nationals killed in Iran",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-20T15:47:30+00:00",
+      "summary": "Pakistan says four nationals killed in Iran Reuters 4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO Dawn Four Pakistanis martyred, two injured in attack in Iran; Pakistan condemns incident Business Recorder 4 Pakistanis killed after attack in Iran's Sistan & Balochistan province, 2 injured The Times of India Pakistan condemns deadly attack on its citizens in Iran Arab News PK",
+      "coveredBy": [
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "49753ff440b9",
+      "sectionId": "pakistan",
+      "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
+      "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+      "source": "Dawn",
+      "publishedAt": "2026-12-20T14:49:53+00:00",
+      "summary": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him. The Indian Under-19 women’s team beat Sri Lanka by 65 runs, but the prize ceremony was cancelled after the winners objected to the role of Naqvi.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi"
+        }
+      ]
+    },
+    {
+      "id": "fbbb2e867292",
+      "sectionId": "pakistan",
+      "title": "Economic agenda ’27",
+      "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
+      "source": "Dawn",
+      "publishedAt": "2026-12-20T13:40:44+00:00",
+      "summary": "GLOBAL governance stands fractured. International law is losing respect, while multilateralism is in retreat. The unilateral use of force is becoming the primary tool to handle conflicts. This world disorder is impacting global geoeconomics in many ways. First, energy price volatility has shaken up global markets. As a result, inflation has gripped the world, causing social unrest. Second, unilateral tariffs imposed by the US have hurt free international trade.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052466/economic-agenda-27"
+        }
+      ]
+    },
+    {
+      "id": "4a854e712de4",
+      "sectionId": "pakistan",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T13:26:34+00:00",
+      "summary": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says CNBC Houthi drone attacks Jeddah LPG firm Arab News Houthis claim strikes on Saudi power stations, urge port evacuations Al Jazeera Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters Middle East war: Houthis threaten Saudi ports; Israeli strikes kill 8 in Gaza Gulf News",
+      "coveredBy": [
+        {
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b59171146099",
+      "sectionId": "world",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T16:46:28+00:00",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July. x whatsapp-stroke copylink google Add Al Jazeera on Google info The Liberian-flagged container ship Contship Jet after it was struck by drones in Bulgaria's exclusive economic zone in the Black Sea on October 28, 2026 [File: AFP] By Caolán Magee Published On 20 Dec 2026 20 Dec 2026 Romanian President Nicusor Dan has accused Russia of carrying out drone attacks on three commercial vessels...",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "5562b413338e",
+      "sectionId": "world",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T16:39:47+00:00",
+      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "aade259ba04b",
+      "sectionId": "world",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T16:17:54+00:00",
+      "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians. x whatsapp-stroke copylink google Add Al Jazeera on Google info Dozens of Palestinians have been killed in Gaza since Israel's new government was sworn in on December 10, 2026 [Ramadan Abed/Reuters] By Al Jazeera Staff Published On 20 Dec 2026 20 Dec 2026 At least four Palestinians have been killed in Gaza as the new Israeli government continues the policies of its predecessor by regularly violating last...",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "257a7767bc2c",
+      "sectionId": "world",
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T16:02:09+00:00",
+      "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk. x whatsapp-stroke copylink google Add Al Jazeera on Google info A Palestinian child holds a cat as she warms herself next to a makeshift stove on a rainy day at a tent camp for Palestinians displaced by the Israel war, in Gaza City, December 2, 2026 [Dawoud Abu Alkas/Reuters] By Al Jazeera Staff Published On 20 Dec 2026 20 Dec 2026 Another baby in Gaza has died from exposure to extreme...",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "45cb327e70c6",
+      "sectionId": "world",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T15:59:49+00:00",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. To play this video you need to enable JavaScript in your browser. This video can not be played Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "b790c6ce1462",
+      "sectionId": "world",
+      "title": "Hidden In Plain Sight | True Crime Reports",
+      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T15:58:26+00:00",
+      "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years. play video Video Duration 35 minutes 38 seconds play-arrow 35:38 A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years. A house fire in Connecticut leads firefighters to a stunning discovery: a severely malnourished 32-year-old man who says he has been hidden away by his father and stepmother for nearly two decades.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "f656f194583f",
+      "sectionId": "world",
+      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-20T15:57:23+00:00",
+      "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed. Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "2cafe03ea37f",
+      "sectionId": "business",
+      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "url": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T15:30:27+00:00",
+      "summary": "Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks. New Ukrainian strikes on the strategic Crimean Bridge connecting Russia with the occupied Black Sea peninsula have \"completely halted\" transport, Kyiv said on Sunday. Ukraine has repeatedly targeted the bridge prized by Vladimir Putin as part of its campaign to strangle Russian logistics in the nearly five-year war.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html"
+        }
+      ]
+    },
+    {
+      "id": "d3ac611a312c",
+      "sectionId": "business",
+      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T14:30:01+00:00",
+      "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate. Federal student loan borrowers still have time to cut their interest rate for a few years — but the deadline is fast approaching. The Trump administration is offering a temporary, larger interest break to borrowers who enroll in autopay by Dec. 31.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html"
+        }
+      ]
+    },
+    {
+      "id": "4a66c0b3ef35",
+      "sectionId": "business",
+      "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T14:00:01+00:00",
+      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need. Financial planners often repeat the same advicte to clients and our readers, regardless of income and assets: keep an emergency fund .",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html"
+        }
+      ]
+    },
+    {
+      "id": "c8d13385df31",
+      "sectionId": "business",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T13:26:34+00:00",
+      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah. Iran -backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday, as concerns about energy supply disruptions in the Middle East persist.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+        }
+      ]
+    },
+    {
+      "id": "8321a9dc6445",
+      "sectionId": "business",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T13:08:38+00:00",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future. Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the last century. Airline executives say this shift is the key to steady profits , something that has eluded large carriers' first 100 years in business.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+        }
+      ]
+    },
+    {
+      "id": "902b2e85e7cc",
+      "sectionId": "business",
+      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-20T13:04:02+00:00",
+      "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers. The couples who reach the new year feeling rested and closer to each other tend to share one habit: They pace themselves during the holidays. They spend their time, money and patience deliberately.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
+        }
+      ]
+    },
+    {
+      "id": "e740d7365bc0",
+      "sectionId": "science",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-20T09:23:15+00:00",
+      "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley. Image source, David J Holt Image caption, The great grey shrike was spotted during a routine survey of winter visitors to the Tarras Valley A bird which has been described as one of the deadliest on the planet has caused a stir by popping up on a nature reserve in the south of Scotland. The sighting of the great grey shrike in the Tarras Valley was made during a routine winter survey.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "48735a0dd256",
+      "sectionId": "science",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-20T07:05:49+00:00",
+      "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\". Image source, Legacy Forestry Image caption, Kent Wildlife Trust has bought South Bishops Den wood from Legacy Forestry The purchase of ancient woodland in Kent will see the area form part of a wider nature reserve, managed for nature and conservation, according to a wildlife organisation.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "18b314e3e374",
+      "sectionId": "ai",
+      "title": "Spanish Firms Partner to Advance AI-Powered Earth Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3QXZ2TV9uTGk2Zm1jaEtWTzRVZHJ1clpWUTgyNTVoVkhZT2ExUjZvMHhCRGc3SGhWR19FTlROQms1VlFOaDF3cDlnMGNGZlN2cDZIWWd1d2o?oc=5",
+      "source": "Israel Defense",
+      "publishedAt": "2026-12-20T14:00:10+00:00",
+      "summary": "Spanish Firms Partner to Advance AI-Powered Earth Intelligence Israel Defense",
+      "coveredBy": [
+        {
+          "source": "Israel Defense",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3QXZ2TV9uTGk2Zm1jaEtWTzRVZHJ1clpWUTgyNTVoVkhZT2ExUjZvMHhCRGc3SGhWR19FTlROQms1VlFOaDF3cDlnMGNGZlN2cDZIWWd1d2o?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fddf7e448e7f",
+      "sectionId": "ai",
+      "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
+      "source": "International Business Times",
+      "publishedAt": "2026-12-20T12:31:53+00:00",
+      "summary": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic International Business Times",
+      "coveredBy": [
+        {
+          "source": "International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "36011ac39529",
+      "sectionId": "ai",
+      "title": "Meta Launches Muse Glimmer 1.5 to Run AI Agents Offline",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0Rqa2pNUUR6Nm9OZU5FQmpiWDd6QVFTNTljdDJEdWs4cWZYeHAzSjZXR0dwUklYYXJIczZVQV9RNHhvWmhMeDRlWDN0Y01Bb3ZsWTBiekVKQ2FZRFNKSU1nekNobXVyeGxqb2hTRFgzLWJuTmk5RkRkMUMwTWpfTjFGU1NJNUNLaVBPRGd6ZWI?oc=5",
+      "source": "entARABI",
+      "publishedAt": "2026-12-20T12:31:40+00:00",
+      "summary": "Meta Launches Muse Glimmer 1.5 to Run AI Agents Offline entARABI",
+      "coveredBy": [
+        {
+          "source": "entARABI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0Rqa2pNUUR6Nm9OZU5FQmpiWDd6QVFTNTljdDJEdWs4cWZYeHAzSjZXR0dwUklYYXJIczZVQV9RNHhvWmhMeDRlWDN0Y01Bb3ZsWTBiekVKQ2FZRFNKSU1nekNobXVyeGxqb2hTRFgzLWJuTmk5RkRkMUMwTWpfTjFGU1NJNUNLaVBPRGd6ZWI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d0a374d4d612",
+      "sectionId": "ai",
+      "title": "GPT-5.6 Sol Is Retiring. Should AI Models Be Preserved?",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94UEJvMWNJckNmMVNXem04dE1XQlZwVTdxSktGVFllT1g0WEJ3M1JJS0ZZTk84bWRpclpVUWRVVThmenQ3Q0FwUVNaSkpXYjh4RWYtRlRONHZxUENNNTlMaDBmM1JVVExWOXpwY1RJcEZRVEhhZmRV0gF8QVVfeXFMTXRPQVkxS0JtUm9CSmpxTzRSS1ptZGR6eEpIVHhjTENETHhIM044UVl0LTd3YkZIaklmWjRfb0NVSGpPZkZWRGtsYWVnbjNOSjJ3S24wM1ppUXZRanZHdG9XUHgyVzF5c3JYdDRpZnN5d3RSTWVkUFBJQmJ5eg?oc=5",
+      "source": "Luxurious Magazine",
+      "publishedAt": "2026-12-20T12:20:34+00:00",
+      "summary": "GPT-5.6 Sol Is Retiring. Should AI Models Be Preserved? Luxurious Magazine",
+      "coveredBy": [
+        {
+          "source": "Luxurious Magazine",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94UEJvMWNJckNmMVNXem04dE1XQlZwVTdxSktGVFllT1g0WEJ3M1JJS0ZZTk84bWRpclpVUWRVVThmenQ3Q0FwUVNaSkpXYjh4RWYtRlRONHZxUENNNTlMaDBmM1JVVExWOXpwY1RJcEZRVEhhZmRV0gF8QVVfeXFMTXRPQVkxS0JtUm9CSmpxTzRSS1ptZGR6eEpIVHhjTENETHhIM044UVl0LTd3YkZIaklmWjRfb0NVSGpPZkZWRGtsYWVnbjNOSjJ3S24wM1ppUXZRanZHdG9XUHgyVzF5c3JYdDRpZnN5d3RSTWVkUFBJQmJ5eg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "42575bde4b5a",
+      "sectionId": "ai",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "coveredBy": [
+        {
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "id": "773059a161da",
+      "sectionId": "ai",
+      "title": "Anthropic Imposes New Restrictions on Using Claude in AI Model Development",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzZobEdKZlNkVTE5bmQ2Qi1TX2ZhQ2I3emhSbk1YUkNkaGdMbTVFVWNMY3VxNzRITlhHZFhldWxubGkyR3RIVXlUMUxCQXZRZEo2NmVRSF9zMi1uV1VWakxhRktOUHktMjBuZGliYl9ZSlE1NkY5TU80ZXFSR05YRk5yZm9KcHFzTVdBTUc4VDJmeEdDRHIzMnh2Q1JidjQ5dXRhRFg1YTVGLU0?oc=5",
+      "source": "entARABI",
+      "publishedAt": "2026-12-20T11:14:27+00:00",
+      "summary": "Anthropic Imposes New Restrictions on Using Claude in AI Model Development entARABI",
+      "coveredBy": [
+        {
+          "source": "entARABI",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzZobEdKZlNkVTE5bmQ2Qi1TX2ZhQ2I3emhSbk1YUkNkaGdMbTVFVWNMY3VxNzRITlhHZFhldWxubGkyR3RIVXlUMUxCQXZRZEo2NmVRSF9zMi1uV1VWakxhRktOUHktMjBuZGliYl9ZSlE1NkY5TU80ZXFSR05YRk5yZm9KcHFzTVdBTUc4VDJmeEdDRHIzMnh2Q1JidjQ5dXRhRFg1YTVGLU0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2c1f31ed8f1c",
+      "sectionId": "ai",
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONlRBLWhTdVZBMDc1YWVnOXl3aHVoNklXQWxqODR3bUxYbDVmazVDSmtMY3VnQURSOS03aGd5MzJyd1htYU5zX0xPNzJldWZlcWVieFRhN1R6TVpCSDQ0NXY1YldOUG9ZaksxNlRNMDREWWdqdWpiaFVyWktVTXgtcmZfell0eHFZMHRCVUlvS0Q1aDBadVlEbW92LVRhWUJ5RGVUMTR3dWZNMkxTN21XX0RZQ0RxSVdySkxkU01qbzMyeEtMRkM1QUt4V1BTYWI30gHWAUFVX3lxTE1kRUxqcGZpR3ZDS2oxeF9RTHlKbmc0R1h4WXJubnkyQ1NlZG15R0FqZGNEaDJMaVRKVTBiUTZWcXZab1pmekFKS1JZM29WYW50YzhxT0lNRnZHTEMxaXBxcng1ampEdDdoTWVYSXhaNEEzOGZDWWV1dll1bmRkR1BJVnI3VXMxUk84UWJhQUllYzhCalBlNERUcF9fYVlDNzFpSS1CU0xkQURXcUU1bzVEbXJTR2VDWGtHUnUyV0E4ZWtpSkhDY212OUJPbW92S05IWWJUaEE?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-20T11:11:15+00:00",
+      "summary": "OpenAI faces harsher demands from lenders, FT reports The Economic Times",
+      "coveredBy": [
+        {
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONlRBLWhTdVZBMDc1YWVnOXl3aHVoNklXQWxqODR3bUxYbDVmazVDSmtMY3VnQURSOS03aGd5MzJyd1htYU5zX0xPNzJldWZlcWVieFRhN1R6TVpCSDQ0NXY1YldOUG9ZaksxNlRNMDREWWdqdWpiaFVyWktVTXgtcmZfell0eHFZMHRCVUlvS0Q1aDBadVlEbW92LVRhWUJ5RGVUMTR3dWZNMkxTN21XX0RZQ0RxSVdySkxkU01qbzMyeEtMRkM1QUt4V1BTYWI30gHWAUFVX3lxTE1kRUxqcGZpR3ZDS2oxeF9RTHlKbmc0R1h4WXJubnkyQ1NlZG15R0FqZGNEaDJMaVRKVTBiUTZWcXZab1pmekFKS1JZM29WYW50YzhxT0lNRnZHTEMxaXBxcng1ampEdDdoTWVYSXhaNEEzOGZDWWV1dll1bmRkR1BJVnI3VXMxUk84UWJhQUllYzhCalBlNERUcF9fYVlDNzFpSS1CU0xkQURXcUU1bzVEbXJTR2VDWGtHUnUyV0E4ZWtpSkhDY212OUJPbW92S05IWWJUaEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4bfb0b20d5c0",
+      "sectionId": "startups",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T15:06:01+00:00",
+      "summary": "7 Fintech Predictions For 2027 Forbes",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50977627"
+        },
+        {
+          "source": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelFiUlV4TnZZOUpGV1ZBbnc4aWlra0dkRFNqXy1jNmxxV01TZEZseUxRUTBwQUdVcUN6eFlnRDdaNU1mMVhnREl6dVhSY2VMM0tyaldCWlZDTEdMUUM4S25fSUFEbXVzRkVBQXBGUzAwSzlfWjhEMTFZT1FMSTc5ODFNY215S25qVnc4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "07a49be08f83",
+      "sectionId": "startups",
+      "title": "Climate Innovation Pakistan Grows Portfolio to 23 Startups",
+      "url": "https://propakistani.pk/2026/12/20/climate-innovation-pakistan-grows-portfolio-to-23-startups/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-20T14:20:39+00:00",
+      "summary": "Climate Innovation Pakistan (CLIP), an incubator run by Renewables First and New Energy Nexus, has expanded its portfolio to 23 climate startups after The startups work in clean energy, electric mobility, agriculture and water, the circular economy, climate monitoring and sustainable tourism. They presented their businesses to investors, companies and policymakers at the CLIP Cohort 2 Startup Showcase in Islamabad on December 18.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/20/climate-innovation-pakistan-grows-portfolio-to-23-startups/"
+        },
         {
           "source": "Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAydFI4U3VfS0lfZFBlSEtZbGNBSVVURl9zNXVwbTU5RGxqNnJNX0RhMHFPVW1yWkpTOGVfVUU4UTRjWlNZQXZRX0x2SjBWMXFV0gFWQVVfeXFMT2ZxRF9HQ21Zb2JCMzFoQzlNVk1NbjdXd1BrSkcxWUxGSDVRUUpPU0t2eFNBcW1XdkRYbkxjZVQ2RTdyV3JPdE5VZmRsS2pNNVBMYzctMWc?oc=5"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lQXBHUk9nZTZ4OEhxdzVxTDlGTEFTazh5N3NzUVJGT0VCLVNRQTVyWVVGcEsxVjAtTmNVMDE2eDlvbWdpMGt5c2ZFZmh1MUJ10gFWQVVfeXFMUHRleDdUemFzMjRySEFzUzFoYTJaeFU0blZQNmp2a3dOSHRtR1dVd0k0SFpsYkpOc1FMU1ZTQzZLMXFvZnlRNUQyZVJ3RDZyYnZGSjYyUlE?oc=5"
         }
       ]
     },
     {
-      "id": "fe9f5ef2d882",
-      "sectionId": "pakistan",
-      "title": "Food exports surge 23.96pc",
-      "url": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc",
-      "source": "Dawn",
-      "publishedAt": "2026-12-20T02:20:29+00:00",
-      "summary": "ISLAMABAD: Pakistan’s sugar exports more than tripled to 37,893 metric tonnes in November from 10,346 tonnes in October, while wheat imports surged more than six-fold as the country sought to bridge domestic supply shortages and contain rising wheat prices. Overall food exports rose 23.96pc to $2.42bn in 5MFY27 from $1.95bn in the corresponding period last year. In November alone, food exports increased 28.64pc to $536.25m from $416.87m in the same month last year.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc"
-        }
-      ]
-    },
-    {
-      "id": "f43d894d2723",
-      "sectionId": "pakistan",
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmhQaWd4NWE1eXl4V0ZYQ1B3akNoMUd0bGdhZDg0RTViMGozT1gtRmZxeE1lN3hhaFRkMnNrU0JrUXJIek1OVFhwS1FoYmFEem1zOXVya1lOLXFYTTU3NGJnWjhDN3BCWDJlaFlJQkpDRVFuSTQtY0JvSFFpdHgtd1ljUHhHWEFSc3NzV0JpUjY2TVE5b2NVV1BGdFk5SjhiYVZWaFhXRUZJYkpGdExKTU41RTJ4QUE5TlJ1WGkxLTAyTmhWVU12U2NscVd3N0E?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T00:26:00+00:00",
-      "summary": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet The Guardian UK's Prince William takes his Earthshot Prize to Australia in 2027 Reuters Sydney to host William's environmental Earthshot Prize in 2027 BBC Prince William and Kate plan Australia trip with the children The Times Kylie Minogue reacts to Prince William's Earthshot Prize announcement The News International",
-      "coveredBy": [
-        {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmhQaWd4NWE1eXl4V0ZYQ1B3akNoMUd0bGdhZDg0RTViMGozT1gtRmZxeE1lN3hhaFRkMnNrU0JrUXJIek1OVFhwS1FoYmFEem1zOXVya1lOLXFYTTU3NGJnWjhDN3BCWDJlaFlJQkpDRVFuSTQtY0JvSFFpdHgtd1ljUHhHWEFSc3NzV0JpUjY2TVE5b2NVV1BGdFk5SjhiYVZWaFhXRUZJYkpGdExKTU41RTJ4QUE5TlJ1WGkxLTAyTmhWVU12U2NscVd3N0E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9f226ffe8ad7",
-      "sectionId": "pakistan",
-      "title": "Society: REWIRING THE ASSEMBLY LINE",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T23:56:47+00:00",
-      "summary": "Society: REWIRING THE ASSEMBLY LINE Dawn",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbDJYM1JJdURLZWdRYjF4akZ1cFpPaVYxSUlEaEVfSG1XUG8ycXB1MWVFYnJwODY4M1pwOHJwb1BiRWJhVnhudlBCLTlwdVkxMkdQZWFpeEhVQVVXNWhNZkR4TFJTRG9qS2VjTlVjS0pWVTA0R0x3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9e79f5994f73",
-      "sectionId": "pakistan",
-      "title": "Punjab, Baku sign MoU on agricultural cooperation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5",
-      "source": "Dawn",
-      "publishedAt": "2026-12-19T23:52:47+00:00",
-      "summary": "Punjab, Baku sign MoU on agricultural cooperation Dawn Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors Dawn Punjab, Azerbaijan sign MoU to enhance cooperation in 16 sectors The Nation (Pakistan ) Azerbaijan and Pakistan sign MoU on agricultural cooperation Azərtac Azerbaijan reaches agreement with Punjab as memorandum is signed TodayPress.tv",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0dvUWQ3YW9hX19jTDQzMFJYRmpnbEV0bmhCRU9oaXVqMlA1YTNpTmdkRDRjekw1NUYwSW51RngxdHZubmMyMVBteWhIVDZ6cjBsTnk2QllHMGxzalVhZklnUHd4WjctLTFEdWNfVEc1b0tZQXRUQjN6LW10anJzMERuN1JfNGVBUHc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "44702b6156a5",
-      "sectionId": "world",
-      "title": "13 year old Iranian girl invades pitch to hug favourite player",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T01:41:09+00:00",
-      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player. 13 year old Iranian girl invades pitch to hug favourite player",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "bf5d29e8f24d",
-      "sectionId": "world",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T01:15:27+00:00",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising. Image source, Marsha Mumbi Kariuki Image caption, Marsha Mumbi Kariuki never expected to enjoy hiking so much Marsha Mumbi Kariuki, 32, spends almost every weekend hiking, whatever the season. She says she discovered it by \"accident\" at a corporate team-building event near the Kenyan capital, Nairobi.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "2ba02ecbb413",
-      "sectionId": "world",
-      "title": "Why are US servicemen leaving the military?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T01:12:41+00:00",
-      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "eca732e79bf2",
-      "sectionId": "world",
-      "title": "Iraqi militias protest government disarmament order",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T01:00:05+00:00",
-      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Supporters of Iraq’s Iran-backed armed group Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Amid US pressure, Iraq’s government is seeking to bring all weapons under state control.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "ef40c64db425",
-      "sectionId": "world",
-      "title": "Jordan to execute three men for deadly church attack, state media say",
-      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T00:54:42+00:00",
-      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November. x whatsapp-stroke copylink google Add Al Jazeera on Google info People attend a funeral for victims of an attack on a Greek Orthodox church on October 25, 2026, in Jordan [Salah Malkawi/Getty Images] By Al Jazeera Staff Published On 20 Dec 2026 20 Dec 2026 Jordan will soon execute three men sentenced to death for carrying out a deadly church attack in October, state media have reported.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "81f86f34ccbf",
-      "sectionId": "world",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T00:49:44+00:00",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life? Image caption, The prisoners are \"really respectful with my daughter and treat her like their little sister,\" says Debbie It's 8am and five-year-old Naomi (not her real name) is eating breakfast at a large wooden table. Sitting alongside her, three young men quietly drink their morning coffee before heading out to the carpentry workshop.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "1f50d9805e94",
-      "sectionId": "world",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-20T00:05:33+00:00",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation. Cuban President Miguel Diaz-Canel says he does not want a military confrontation with the US, but warns there will be ‘Hell on Earth’ if anyone attacks. President Donald Trump has repeatedly bragged that the US could ‘take’ Cuba, ending more than six decades of communist rule.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "7f0470bb2961",
-      "sectionId": "business",
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T23:05:22+00:00",
-      "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces. Police arrested hundreds and fired tear gas on Saturday in an effort to contain protests over the cost of living that hit cities across France, disrupting one of the busiest shopping days of the year.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
-        }
-      ]
-    },
-    {
-      "id": "b071d41a5f34",
-      "sectionId": "business",
-      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
-      "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T21:56:50+00:00",
-      "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans. Vice President JD Vance pitched his populist vision to a gathering of young conservatives on Saturday, attacking illegal immigration and corporate America in a speech that attracted plenty of applause but also occasional jeers.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html"
-        }
-      ]
-    },
-    {
-      "id": "47241d521bf4",
-      "sectionId": "business",
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T18:19:58+00:00",
-      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-        }
-      ]
-    },
-    {
-      "id": "6cead5903b46",
-      "sectionId": "business",
-      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T15:30:01+00:00",
-      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes. Promotions, year-end bonuses, shiny accolades: It can feel like everyone else is getting good news as the year comes to a close. And sometimes a friend or colleague's big win can hit you sideways. It can be very confusing and lonely to want to be happy for someone but realize you can't be. This feeling is often chalked up to envy or jealousy.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
-        }
-      ]
-    },
-    {
-      "id": "a61c35a9396e",
-      "sectionId": "business",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T14:59:19+00:00",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. Just two weeks after \" Grand Theft Auto VI ,\" the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
-        }
-      ]
-    },
-    {
-      "id": "d295a4efdb50",
-      "sectionId": "business",
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-19T14:30:01+00:00",
-      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others. A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress .",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "ff4468486bd6",
-      "sectionId": "science",
-      "title": "Discovering birdsong's secret language during my painful year",
-      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-20T00:17:49+00:00",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort. Image source, Victoria Gill By Victoria Gill Science correspondent Published 2 hours ago Listen to Victoria read this article Early in 2026, my husband was diagnosed with incurable cancer. I'd love to say I responded with positivity and practicality, but I pretty much fell to bits.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "8670b5692d5e",
-      "sectionId": "science",
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-19T19:17:14+00:00",
-      "summary": "Parts of the country were under drought status for a total of 148 days. Image source, Tudur Davies Image caption, The lack of rain in Wales led to low water levels over the summer, in reservoirs like Llyn Aled Isaf in Conwy Wales experienced its longest drought in 20 years, with parts of the country under drought status for a total of 148 days. It comes as the last remaining parts of the country - north-east and the Upper Severn - move into drought recovery.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "22afc673b7a6",
-      "sectionId": "ai",
-      "title": "Modeling agencies urge brands to disclose the use of AI-generated models",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFlKcEw5ZnZLTUVPd05NaE9WUzZwMjJXclI5VjJ3TDI5OUVrZjliYlhka1ZXQ05NUjB0c3BYS1AxQVlFYmlDQmZnZTZCX3ZPZTMydkE0UU5LMVBOQ0xlU1ZZUmMxN1dQLUlEOWhOUDI2eEkwZUtOSk5ZaUs4a0pjVDV0VW0yYllKWEtkU3BxaS1YRUFWU29ZN29nUdIBmgFBVV95cUxPbVgyNDU1WEREcEMzc0E3eHNPbkVkSEVZYXdzQWJSZmV5UkV1QlRZX2otOXQtUnpVNG9GSTlfblJZWTAteTByX3BUdmVHUUgtV2hTbFJQdnNJQnVPVEpmUmNqNEJ6M3FzNnViNlhDYk9tbi1Uak5KNnF1ZUR6ZUY1Nnc0NjZwc3R0aFcwcVd0eTdLUGlHdFhzR0lR?oc=5",
-      "source": "Українські Національні Новини (УНН)",
-      "publishedAt": "2026-12-19T16:15:53+00:00",
-      "summary": "Modeling agencies urge brands to disclose the use of AI-generated models Українські Національні Новини (УНН)",
-      "coveredBy": [
-        {
-          "source": "Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFlKcEw5ZnZLTUVPd05NaE9WUzZwMjJXclI5VjJ3TDI5OUVrZjliYlhka1ZXQ05NUjB0c3BYS1AxQVlFYmlDQmZnZTZCX3ZPZTMydkE0UU5LMVBOQ0xlU1ZZUmMxN1dQLUlEOWhOUDI2eEkwZUtOSk5ZaUs4a0pjVDV0VW0yYllKWEtkU3BxaS1YRUFWU29ZN29nUdIBmgFBVV95cUxPbVgyNDU1WEREcEMzc0E3eHNPbkVkSEVZYXdzQWJSZmV5UkV1QlRZX2otOXQtUnpVNG9GSTlfblJZWTAteTByX3BUdmVHUUgtV2hTbFJQdnNJQnVPVEpmUmNqNEJ6M3FzNnViNlhDYk9tbi1Uak5KNnF1ZUR6ZUY1Nnc0NjZwc3R0aFcwcVd0eTdLUGlHdFhzR0lR?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "32fca5c8ac0b",
-      "sectionId": "ai",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-20T00:06:08+00:00",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "coveredBy": [
-        {
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-        }
-      ]
-    },
-    {
-      "id": "eb531c1eab76",
-      "sectionId": "ai",
-      "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
-      "source": "Coinpaper",
-      "publishedAt": "2026-12-19T22:39:53+00:00",
-      "summary": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch Coinpaper",
-      "coveredBy": [
-        {
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "33cbd8eaa7f7",
-      "sectionId": "ai",
-      "title": "Can an AI Model Learn to Read Your Thoughts?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5",
-      "source": "Psychology Today",
-      "publishedAt": "2026-12-19T20:47:22+00:00",
-      "summary": "Can an AI Model Learn to Read Your Thoughts? Psychology Today",
-      "coveredBy": [
-        {
-          "source": "Psychology Today",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmFPeGlVaEYxVlNZLXA1TFNrU283bnpFRkhWT2pDODhXbDdhTWRicFlGT1Q5cjJnOGVjbUxjYnJoR1J5cmJzSTI5VmhWSTRyYmVlSHJ6ZFhNSkRSV0dTQm5WdkRNVFgtVVlGbURlNE9Mc3VqRVVyN0RyMGs1NVl5V0dFdFRZRy1RN2kyVTNXZXhuYzktX2phcS1BalNFd1NmZVdITzR6VEhZaThJMzJxdXRFd0NKOEx2WnVWSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eaa3d06ee103",
-      "sectionId": "ai",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-19T18:42:05+00:00",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "coveredBy": [
-        {
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-        }
-      ]
-    },
-    {
-      "id": "7da1d9d29522",
-      "sectionId": "ai",
-      "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-19T15:17:20+00:00",
-      "summary": "Anthropic expands Claude safeguards to prevent uncontrolled AI development Anadolu Ajansı",
-      "coveredBy": [
-        {
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1d6e2f8b1358",
-      "sectionId": "ai",
-      "title": "NVIDIA launches Nemotron 3.5 decision model for agents",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
-      "source": "AI News",
-      "publishedAt": "2026-12-19T14:54:18+00:00",
-      "summary": "NVIDIA launches Nemotron 3.5 decision model for agents AI News",
-      "coveredBy": [
-        {
-          "source": "AI News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "adb5eabccc12",
+      "id": "cc52135f6c38",
       "sectionId": "startups",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "It's (Already) Too Late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
       "source": "Hacker News",
-      "publishedAt": "2026-12-20T02:16:33+00:00",
+      "publishedAt": "2026-12-20T16:41:00+00:00",
+      "summary": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction” This strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing).",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+        }
+      ]
+    },
+    {
+      "id": "d5891a2adf59",
+      "sectionId": "startups",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T15:23:44+00:00",
       "summary": "Comments",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://www.daniellitt.com/research-preview/"
+          "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
         }
       ]
     },
     {
-      "id": "f037bb772149",
+      "id": "510a3187c270",
       "sectionId": "startups",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "title": "Dolmen Shopping Festival Takes Shoppers All Around the World!",
+      "url": "https://propakistani.pk/2026/12/20/dolmen-shopping-festival-takes-shoppers-all-around-the-world/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-20T15:17:35+00:00",
+      "summary": "Dolmen Mall is set to bring the festive season to life with the highly anticipated Dolmen Shopping Festival 2026–27, taking place from 18 December 2026 to Celebrating a legacy of bringing communities together since 1992, this year’s Dolmen Shopping Festival embraces the theme “Around the World with Dolmen,” transforming its four malls into vibrant destinations inspired by iconic landmarks, diverse cultures, international cuisines and global experiences.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/20/dolmen-shopping-festival-takes-shoppers-all-around-the-world/"
+        }
+      ]
+    },
+    {
+      "id": "ca12bc0d3c39",
+      "sectionId": "startups",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
       "source": "Hacker News",
-      "publishedAt": "2026-12-20T01:22:26+00:00",
-      "summary": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2026-12-20T14:40:15+00:00",
+      "summary": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes). - hitxueliang/cancel-without-pain You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+          "url": "https://github.com/hitxueliang/cancel-without-pain"
         }
       ]
     },
     {
-      "id": "6918c51f5f2b",
+      "id": "176c909e7289",
       "sectionId": "startups",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T22:47:07+00:00",
-      "summary": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether.",
+      "title": "IMF Thinks Measuring Wealth by Land Size Helps Rich Farmers Avoid Taxes",
+      "url": "https://propakistani.pk/2026/12/20/imf-thinks-measuring-wealth-by-land-size-helps-rich-farmers-avoid-taxes/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-20T14:33:59+00:00",
+      "summary": "The International Monetary Fund (IMF) says land size is a poor measure of agricultural income and using acreage to identify taxable farmers could leave The findings appear in the IMF’s report, Tax Reform Priorities in Pakistan, which highlights how agriculture contributes a disproportionately small share of direct tax revenue despite its significant contribution to the economy. The Fund estimates that taxing both crop and livestock income could generate Rs.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/20/imf-thinks-measuring-wealth-by-land-size-helps-rich-farmers-avoid-taxes/"
         }
       ]
     },
     {
-      "id": "3c62bcd79b75",
-      "sectionId": "startups",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T22:27:57+00:00",
-      "summary": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey. Anything running as you can ask your SSH agent to sign: a coding agent, an editor extension, the install script of a package you just added. Most agents leave you a bad choice. Every request shows the app, the full process chain with code signers, the server (checked against its pinned host key) and the repository.",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://sshu.sh/"
-        }
-      ]
-    },
-    {
-      "id": "ac77c955d7fe",
-      "sectionId": "startups",
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T20:49:45+00:00",
-      "summary": "RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Some… Initially, we considered whether these records were remnants of years of backups, restores or migrations, or the result of a bug in an older Signal version that had since been fixed.",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-        }
-      ]
-    },
-    {
-      "id": "1ed6ef1f5405",
-      "sectionId": "startups",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T20:02:01+00:00",
-      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
-        }
-      ]
-    },
-    {
-      "id": "3dc7ba5e1190",
-      "sectionId": "startups",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T19:18:21+00:00",
-      "summary": "Comments",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50968901"
-        }
-      ]
-    },
-    {
-      "id": "c8043ceb2aff",
+      "id": "080523c55e4d",
       "sectionId": "finance",
-      "title": "Russia's central bank keeps rates at 14%—but warns borrowing costs could rise in 2027",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdU1faUJvek4wMWVHZlFpdVFZT1RmZE1SQnIzeVVSTlFTWlM2Wl9qWG9IYTl4ekpLa3ByTmpuU0VkT2RkWGZFR1IyTE5ZMVlZTGt5a0g1MlFIYlJuWnZZZmNFempWT2Rzb1FEc3Y1VU5hNVhqWVF3eXlHQ1h3cVRkT3BndVBidw?oc=5",
-      "source": "Latin Times",
-      "publishedAt": "2026-12-19T15:26:51+00:00",
-      "summary": "Russia's central bank keeps rates at 14%—but warns borrowing costs could rise in 2027 Latin Times",
+      "title": "Central Banks Own Tons of Gold. Should Your Retirement Account Own Any?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHdTVlEyQmZEZl9aY1NRc0dJS3JReWFyU3paTzByRGlpY3gwSGp6SkhNaTU5QUhpemxBckpmaGw4ekhvXy1CamRhbDctTWNUYjZlRXVILXVEMzJndG5OclBzdkxBdnI0SlRpakZtQjVRSHhhQ1oxS2xlYUlQeUNjQUpzWTkxNmJVZlVLWVdqQ0NsU2lrYnFCN0tBcTVGUQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-20T15:00:50+00:00",
+      "summary": "Central Banks Own Tons of Gold. Should Your Retirement Account Own Any? Yahoo Finance",
       "coveredBy": [
         {
-          "source": "Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdU1faUJvek4wMWVHZlFpdVFZT1RmZE1SQnIzeVVSTlFTWlM2Wl9qWG9IYTl4ekpLa3ByTmpuU0VkT2RkWGZFR1IyTE5ZMVlZTGt5a0g1MlFIYlJuWnZZZmNFempWT2Rzb1FEc3Y1VU5hNVhqWVF3eXlHQ1h3cVRkT3BndVBidw?oc=5"
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHdTVlEyQmZEZl9aY1NRc0dJS3JReWFyU3paTzByRGlpY3gwSGp6SkhNaTU5QUhpemxBckpmaGw4ekhvXy1CamRhbDctTWNUYjZlRXVILXVEMzJndG5OclBzdkxBdnI0SlRpakZtQjVRSHhhQ1oxS2xlYUlQeUNjQUpzWTkxNmJVZlVLWVdqQ0NsU2lrYnFCN0tBcTVGUQ?oc=5"
         },
         {
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5"
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG9lYUxJNzhLRzY5czlVOEdDaklWa3c3WVlmX0hJMTNMMmpWR2IyNDA3c2d4ZWVPNkVTM0YtTDdUWWxUbklKamcxbmFUOVhfQXNOYldjTS05SzU3MTRmYXVPaXZCcjRJaFBPQkNFZlY5dFk5aDR1ME43M0Vzb09QSVdsZWNzVVJHcGZmSUVhRXNUT1MyTTdNRGhZTl93RnpjakpOT3Z2S2dSRVJqbUxoVnlfS096OS1sTWE3QQ?oc=5"
         }
       ]
     },
     {
-      "id": "d21dec3d98d4",
+      "id": "416b90a57f8f",
       "sectionId": "finance",
-      "title": "Food exports surge 23.96pc YoY in first five months of the fiscal year",
-      "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year",
+      "title": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SOWlwRUg2UWdubXZBejdOMTg4MUF5WWJ5ZGZQQWVnUUtVOGgtQmlZeUdCdlg5d0hWdU9HdHVOcV9mdHItdDJaa2gwUVlyazNFcHphVXN2MldsLXJBbnRlY3VFRQ?oc=5",
+      "source": "The Korea Daily",
+      "publishedAt": "2026-12-20T15:44:24+00:00",
+      "summary": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation The Korea Daily",
+      "coveredBy": [
+        {
+          "source": "The Korea Daily",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SOWlwRUg2UWdubXZBejdOMTg4MUF5WWJ5ZGZQQWVnUUtVOGgtQmlZeUdCdlg5d0hWdU9HdHVOcV9mdHItdDJaa2gwUVlyazNFcHphVXN2MldsLXJBbnRlY3VFRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "391d7ee8c927",
+      "sectionId": "finance",
+      "title": "“Debanking” Circus Continues with New Department of Justice Report",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWdBRjl0SEdUS1JoWV9uX3pwZXRWbldHbzFDR2ZERFJ2Rk5iUHJfUVRyZ0dPSnZmY1Zab3ZDRU0xM1c4ZVhFMkJtQ3NtYndZbXlYdXFtTlhoSFd0RF8xTHZVTlBJYmVGWW9LOW9ZeHNweHlsWmpkYnppcmhFbjJOS2tKSUlVbnc?oc=5",
+      "source": "Fintech Business Weekly | Jason Mikula",
+      "publishedAt": "2026-12-20T14:01:48+00:00",
+      "summary": "“Debanking” Circus Continues with New Department of Justice Report Fintech Business Weekly | Jason Mikula",
+      "coveredBy": [
+        {
+          "source": "Fintech Business Weekly | Jason Mikula",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWdBRjl0SEdUS1JoWV9uX3pwZXRWbldHbzFDR2ZERFJ2Rk5iUHJfUVRyZ0dPSnZmY1Zab3ZDRU0xM1c4ZVhFMkJtQ3NtYndZbXlYdXFtTlhoSFd0RF8xTHZVTlBJYmVGWW9LOW9ZeHNweHlsWmpkYnppcmhFbjJOS2tKSUlVbnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6723229f68b7",
+      "sectionId": "finance",
+      "title": "Statement by the Central Bank of Syria Welcome the Ministerial Decisions Restricting the Use of Currencies Other than the Syrian Pound",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZkZGOThMN3N1VWlDVThmZDFJN3NjeWt3SHVRUGkwamhzNFpPaFVCYWlHWC1LUnd5UVBYUXZwLVFmSnVRU0w0WWN5T1ptdlI5SHp1bHhPU2RYYVFKT1NTSXprMk50dV9XNFRfeGx1dmI0VzctOHlvdWZHMVJsZWJDb0FZbUlWR19idmdSM1Z2OF9aakJOWGkwdURxd1Qxc3pycUpralFMNnktUU0wTWZjVU5mZU9FcFM4RVBHYW5tYnYwY3BwRnJkMXlMdms4d2hDT25lMzZORkFxRS10NWJJWkVQXzdkaGR6Zi1wS2kyOU80UQ?oc=5",
+      "source": "Syria Report",
+      "publishedAt": "2026-12-20T13:46:22+00:00",
+      "summary": "Statement by the Central Bank of Syria Welcome the Ministerial Decisions Restricting the Use of Currencies Other than the Syrian Pound Syria Report",
+      "coveredBy": [
+        {
+          "source": "Syria Report",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZkZGOThMN3N1VWlDVThmZDFJN3NjeWt3SHVRUGkwamhzNFpPaFVCYWlHWC1LUnd5UVBYUXZwLVFmSnVRU0w0WWN5T1ptdlI5SHp1bHhPU2RYYVFKT1NTSXprMk50dV9XNFRfeGx1dmI0VzctOHlvdWZHMVJsZWJDb0FZbUlWR19idmdSM1Z2OF9aakJOWGkwdURxd1Qxc3pycUpralFMNnktUU0wTWZjVU5mZU9FcFM4RVBHYW5tYnYwY3BwRnJkMXlMdms4d2hDT25lMzZORkFxRS10NWJJWkVQXzdkaGR6Zi1wS2kyOU80UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2d5cfe7d4f9c",
+      "sectionId": "finance",
+      "title": "Taliban central bank grants Islamic banking licenses to six private banks",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9ZOC1XMDY2YWlQR2pzaFF4Zk1RdXJ1SzR3UTNTTkFPdmMzMUxJSDJSbEowM0lRRXlHbVE?oc=5",
+      "source": "Amu TV",
+      "publishedAt": "2026-12-20T11:13:57+00:00",
+      "summary": "Taliban central bank grants Islamic banking licenses to six private banks Amu TV",
+      "coveredBy": [
+        {
+          "source": "Amu TV",
+          "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9ZOC1XMDY2YWlQR2pzaFF4Zk1RdXJ1SzR3UTNTTkFPdmMzMUxJSDJSbEowM0lRRXlHbVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e97cef64247e",
+      "sectionId": "finance",
+      "title": "BCCI reports 'no financial loss' after wider $10m bank cyberattack impacts cricket board, govt funds",
+      "url": "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds",
       "source": "Dawn Business",
-      "publishedAt": "2026-12-20T02:22:42+00:00",
-      "summary": "Pakistan’s sugar exports have more than tripled to 37,893 metric tonnes in November from 10,346 tonnes in October. Your Name * Recipient Email * Send Email Cancel 0 Pakistan witnesses a sharp rise in sugar exports.",
+      "publishedAt": "2026-12-20T11:10:43+00:00",
+      "summary": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after India’s Bank of Maharashtra on Saturday said cybercriminals had allegedly siphoned off over 925 million Indian rupees ($10m) by exploiting vulnerabilities in its online portal between Dec 14 and 17.",
       "coveredBy": [
         {
           "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year"
+          "url": "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds"
         }
       ]
     },
     {
-      "id": "1bcfc82882ea",
-      "sectionId": "finance",
-      "title": "Rice proceeds cross $1bn in first five months of FY27",
-      "url": "https://www.dawn.com/news/2052517/rice-proceeds-cross-1bn-in-first-five-months-of-fy27",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-20T02:17:15+00:00",
-      "summary": "Between July and November, total rice shipments climbed 24.8pc in volume to 1,779,486 tonnes. Your Name * Recipient Email * Send Email Cancel 0 Workers unload sacks at a rice mill in Lahore.",
-      "coveredBy": [
-        {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052517/rice-proceeds-cross-1bn-in-first-five-months-of-fy27"
-        }
-      ]
-    },
-    {
-      "id": "bb69c9812e92",
-      "sectionId": "finance",
-      "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
-      "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-20T02:12:16+00:00",
-      "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation.",
-      "coveredBy": [
-        {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap"
-        }
-      ]
-    },
-    {
-      "id": "03ad4d15dd38",
-      "sectionId": "finance",
-      "title": "Bank of Korea Relocation Plan Draws BIS Warning on Central Bank Independence",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-20T00:13:11+00:00",
-      "summary": "Bank of Korea Relocation Plan Draws BIS Warning on Central Bank Independence 조선일보",
-      "coveredBy": [
-        {
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "56a2c52af42f",
-      "sectionId": "finance",
-      "title": "PSX extends weekly losses amid geopolitical concerns",
-      "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-19T23:51:39+00:00",
-      "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week on week to close at 169,085 on Friday, according to Arif Habib Ltd (AHL).",
-      "coveredBy": [
-        {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns"
-        }
-      ]
-    },
-    {
-      "id": "cc7ac3417e69",
+      "id": "47334067c167",
       "sectionId": "innovations",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "title": "Science names AI’s impact on math its 2026 Breakthrough of the Year - Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHh3dC1jb1RMdkdVSU5kbVhXWVFtaXdhSXVCVWlXMVNHMk9ZaWRzdDlqTjBOWXM1dTZxRmM1YWk0MWs1QzR5TzJCeUdNS3R2a0pKWTItcTlsb0dhWnh1THhYdG1YQVpReXN4V2FmRDdwTk5PNjlmMGFfdjRRaHc1c19IWDNZcUYxb2ZxQmN2MFdfT2h1cTBnQ0lSZkVpSW50MGpR?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-20T16:26:00+00:00",
+      "summary": "Science names AI’s impact on math its 2026 Breakthrough of the Year Interesting Engineering",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHh3dC1jb1RMdkdVSU5kbVhXWVFtaXdhSXVCVWlXMVNHMk9ZaWRzdDlqTjBOWXM1dTZxRmM1YWk0MWs1QzR5TzJCeUdNS3R2a0pKWTItcTlsb0dhWnh1THhYdG1YQVpReXN4V2FmRDdwTk5PNjlmMGFfdjRRaHc1c19IWDNZcUYxb2ZxQmN2MFdfT2h1cTBnQ0lSZkVpSW50MGpR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a2f68354af54",
+      "sectionId": "innovations",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-19T21:46:30+00:00",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul’s story. Dune: Part Three , while imperfect, is a better movie for it.",
+      "publishedAt": "2026-12-20T12:05:36+00:00",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life.",
       "coveredBy": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
         }
       ]
     },
     {
-      "id": "3434abc9099d",
+      "id": "91b71891ab0a",
       "sectionId": "innovations",
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "source": "IEEE Spectrum",
-      "publishedAt": "2026-12-19T14:00:01+00:00",
-      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing.",
-      "coveredBy": [
-        {
-          "source": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/california-deepfake-law"
-        }
-      ]
-    },
-    {
-      "id": "411fd8caa80b",
-      "sectionId": "innovations",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-19T12:15:32+00:00",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure. Methane, an invisible gas, remains effectively unregulated , casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
-        }
-      ]
-    },
-    {
-      "id": "43e8ebb5c259",
-      "sectionId": "innovations",
-      "title": "Congressman Yakym, Colleagues introduce bipartisan bill to expand seniors' access to breakthrough medical devices - am1050.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkJyWEkxV0FkVndCbWt6VHBBTThCU0NBeGtPZ0JSUFBEQ3MwNlVBV3FCQUxycENOd21KTE04ZFVSMUhWbnZLaEV4QXFCYlZub1lJUHA1UEtfWmhHX2VNLTI3UW5Nc2hLYTFuc2hkM3FxdExPcmdYbVNiTDY5NHBGcWFWT3ZNZnBvSjBXaUdXSm5oMFlsVE1QRVdocFNrNVJKTVo2eTBQTUNLeF9SdElDMkpUelRhTWJEQld2UERBa0E1MmtDNlFfUzBKbUREQ3ptUWctTWVmZmwwdlJMbjV4YWVwOGVYcENSdS12Sk04OXd0NFF2WWY0Rw?oc=5",
+      "title": "Fosun Pharma's HLX43 Wins FDA Breakthrough Therapy Designation; Marketing Application for Thymic Cancer Planned for Next Year - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWEt3Ui1JTWliYjE0anktVERVdFBkOHF5aU1tSDJoZ3gwNlkweU5kMGFCaUFPbjEtWS1LLW9JM0t0VFBmbTdJQlRRSlIxc2tYODFYTHFhaHZxZHc4a3U0OExfQkRSVmtKemZIeG02MXdkUFk1X2c?oc=5",
       "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T09:42:18+00:00",
-      "summary": "Congressman Yakym, Colleagues introduce bipartisan bill to expand seniors' access to breakthrough medical devices am1050.com",
+      "publishedAt": "2026-12-20T10:35:00+00:00",
+      "summary": "Fosun Pharma's HLX43 Wins FDA Breakthrough Therapy Designation; Marketing Application for Thymic Cancer Planned for Next Year BigGo Finance",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkJyWEkxV0FkVndCbWt6VHBBTThCU0NBeGtPZ0JSUFBEQ3MwNlVBV3FCQUxycENOd21KTE04ZFVSMUhWbnZLaEV4QXFCYlZub1lJUHA1UEtfWmhHX2VNLTI3UW5Nc2hLYTFuc2hkM3FxdExPcmdYbVNiTDY5NHBGcWFWT3ZNZnBvSjBXaUdXSm5oMFlsVE1QRVdocFNrNVJKTVo2eTBQTUNLeF9SdElDMkpUelRhTWJEQld2UERBa0E1MmtDNlFfUzBKbUREQ3ptUWctTWVmZmwwdlJMbjV4YWVwOGVYcENSdS12Sk04OXd0NFF2WWY0Rw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWEt3Ui1JTWliYjE0anktVERVdFBkOHF5aU1tSDJoZ3gwNlkweU5kMGFCaUFPbjEtWS1LLW9JM0t0VFBmbTdJQlRRSlIxc2tYODFYTHFhaHZxZHc4a3U0OExfQkRSVmtKemZIeG02MXdkUFk1X2c?oc=5"
         }
       ]
     },
     {
-      "id": "5926ac3ffd51",
-      "sectionId": "innovations",
-      "title": "From atomic layers to exaflops: 7 computing breakthroughs of 2026 - Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZ0bUZMVUtMbzc4cTNPMjhQV09HTi0ta2NxTzEzb2s4b3hQeEpkdF9TdzJuVjZ0U0FGY0p0cXg3M082MHVnSU1CM3cwb0FiQlRWczVTSGRWSnJnbERMSzZ0SVNDWXhWX19wbHdTZlFUTmcyZU5YOHJheFpSeVVPdm5OR3ZtM3FwbGVIQUxQY3l4cjB4anItSlJ5aw?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T09:30:00+00:00",
-      "summary": "From atomic layers to exaflops: 7 computing breakthroughs of 2026 Interesting Engineering",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZ0bUZMVUtMbzc4cTNPMjhQV09HTi0ta2NxTzEzb2s4b3hQeEpkdF9TdzJuVjZ0U0FGY0p0cXg3M082MHVnSU1CM3cwb0FiQlRWczVTSGRWSnJnbERMSzZ0SVNDWXhWX19wbHdTZlFUTmcyZU5YOHJheFpSeVVPdm5OR3ZtM3FwbGVIQUxQY3l4cjB4anItSlJ5aw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9ee2b02ce94c",
-      "sectionId": "innovations",
-      "title": "🧠 What AI training reveals about problem solving - Buttondown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-19T04:51:18+00:00",
-      "summary": "🧠 What AI training reveals about problem solving Buttondown",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFhleVZLc0VicU52VVRva0VtUDYwRnB5eXRLdjZCYnA0UDR3ZklFdTlLaDRsWXFuWmZjNzFrUlFXUDJfcGlLaHVBelUwQXVCbnFsZ2lCZkd4bUF6QjByS21ZZFdLcDJxOEFvSHZDVnVIcFZLc01YbFVna1hVZTJpTHVXYml3bEFHN3J1NE14eVFidw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cd3ec690a7ae",
+      "id": "298fb6ddae51",
       "sectionId": "ideas",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "It's (Already) Too Late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-20T02:16:33+00:00",
+      "publishedAt": "2026-12-20T16:41:00+00:00",
+      "summary": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction” This strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing).",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+        }
+      ]
+    },
+    {
+      "id": "186ac0ab841a",
+      "sectionId": "ideas",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-20T15:23:44+00:00",
       "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.daniellitt.com/research-preview/"
+          "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
         }
       ]
     },
     {
-      "id": "aaefd9c2afee",
+      "id": "33c808be3e1f",
       "sectionId": "ideas",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-20T01:22:26+00:00",
-      "summary": "Contribute to openai/math development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2026-12-20T15:06:01+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+          "url": "https://news.ycombinator.com/item?id=50977627"
         }
       ]
     },
     {
-      "id": "3638f30b5c3e",
+      "id": "594b37b65bc5",
       "sectionId": "ideas",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T22:47:07+00:00",
-      "summary": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether.",
+      "publishedAt": "2026-12-20T14:40:15+00:00",
+      "summary": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes). - hitxueliang/cancel-without-pain You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+          "url": "https://github.com/hitxueliang/cancel-without-pain"
         }
       ]
     },
     {
-      "id": "91c0e0315a3b",
+      "id": "9c4f18ea64ff",
       "sectionId": "ideas",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T22:27:57+00:00",
-      "summary": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey. Anything running as you can ask your SSH agent to sign: a coding agent, an editor extension, the install script of a package you just added. Most agents leave you a bad choice. Every request shows the app, the full process chain with code signers, the server (checked against its pinned host key) and the repository.",
+      "publishedAt": "2026-12-20T13:27:42+00:00",
+      "summary": "How AI models learn from human examples, rankings, and corrections, and why people stay in the loop after a model can already write. A model can copy patterns from text. Human feedback teaches which answers are helpful, careful, and worth repeating. People compare model answers. Those choices train a scoring model, and the AI is then tuned to earn a higher score. People write examples, rank answers, test weak spots, and check the next version. The model improves in rounds.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://sshu.sh/"
+          "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean"
         }
       ]
     },
     {
-      "id": "1059ae63f4c1",
+      "id": "57a54c026b20",
       "sectionId": "ideas",
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T20:49:45+00:00",
-      "summary": "RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Some… Initially, we considered whether these records were remnants of years of backups, restores or migrations, or the result of a bug in an older Signal version that had since been fixed.",
+      "publishedAt": "2026-12-20T12:37:23+00:00",
+      "summary": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-        }
-      ]
-    },
-    {
-      "id": "db23a0b24e86",
-      "sectionId": "ideas",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-19T20:02:01+00:00",
-      "summary": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min The artist and inventor Mateo Florez during the creation of a Grapel work Cedida...",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+          "url": "https://github.com/LEXUGE/robotic"
         }
       ]
     }
