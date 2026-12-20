@@ -29,6 +29,8 @@ OUTPUT_PATH = ROOT_DIR / "data" / "edition.json"
 
 USER_AGENT = "TheDailySignal/1.0 (+https://github.com/daily-signal)"
 REQUEST_TIMEOUT = 8
+MAX_STORY_AGE_HOURS = 6
+FALLBACK_AGE_HOURS = 18
 
 STOPWORDS = {
     "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has",
@@ -240,8 +242,14 @@ def cluster_and_rank(items: list[dict[str, Any]], section_id: str, max_items: in
                 matched["timestamp"] = item["timestamp"]
                 matched["publishedAt"] = item["publishedAt"]
 
-    # Rank: multi-source coverage boosts importance ("main main news"), then recency
+    # Keep only fresh stories (<= 6h old; if a section has < 2 stories, allow up to 18h)
     now_ts = dt.datetime.now(dt.timezone.utc).timestamp()
+    fresh = [c for c in clusters if (now_ts - c["timestamp"]) <= MAX_STORY_AGE_HOURS * 3600]
+    if len(fresh) < 2:
+        fresh = [c for c in clusters if (now_ts - c["timestamp"]) <= FALLBACK_AGE_HOURS * 3600]
+    clusters = fresh
+
+    # Rank: multi-source coverage boosts importance ("main main news"), then recency
     for c in clusters:
         age_hours = max(0.0, (now_ts - c["timestamp"]) / 3600.0)
         coverage_bonus = (len(c["coveredBy"]) - 1) * 18.0
