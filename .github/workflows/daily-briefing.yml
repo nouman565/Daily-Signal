@@ -2,8 +2,8 @@ name: Daily Briefing Update
 
 on:
   schedule:
-    # 6:17 AM PKT (01:17 UTC) and 6:17 PM PKT (13:17 UTC) — off-peak minute avoids GitHub's :00 queue
-    - cron: "17 1,13 * * *"
+    # Every 6 hours: 6:17 AM, 12:17 PM, 6:17 PM, 12:17 AM PKT
+    - cron: "17 1,7,13,19 * * *"
   workflow_dispatch:
 
 permissions:
