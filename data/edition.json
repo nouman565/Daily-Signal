@@ -1,43 +1,43 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-22T11:25:23.516751+05:00",
+  "generatedAt": "2026-12-22T16:00:18.609081+05:00",
   "dateLabel": "Tuesday, December 22, 2026",
-  "timeLabel": "11:25 AM PKT",
-  "editionPeriod": "Morning Edition",
+  "timeLabel": "04:00 PM PKT",
+  "editionPeriod": "Evening Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "US approves possible sale of ballistic missile warning and satellite communications system to Riyadh",
-      "detail": "The US State Department said on Monday it approved a possible sale to Saudi Arabia of a ballistic missile warning and satellite communications system and related equipment for $12 billion, as fighting between the kingdom",
-      "storyId": "42ad8e92d83a"
+      "headline": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "detail": "US President Donald Trump will host Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts ",
+      "storyId": "4946d2b7327e"
     },
     {
       "tag": "World",
-      "headline": "Why cleaning human waste in Pakistan is a question of caste",
-      "detail": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases. Why cleaning human waste in Pakistan is a question of caste",
-      "storyId": "07a76debaba4"
+      "headline": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+      "detail": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific. x whatsapp-stroke copylink google Add Al Jazeera on Google info Japan Maritime Self-Defense Force's (JMSDF) JS",
+      "storyId": "d5484449be29"
     },
     {
       "tag": "AI & Tech",
-      "headline": "AI regulations, consumer measures among new 2027 laws in Illinois",
-      "detail": "AI regulations, consumer measures among new 2027 laws in Illinois WPSD Local 6",
-      "storyId": "233078e28a0f"
+      "headline": "Meta Muses can now talk to each other",
+      "detail": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
+      "storyId": "ae1157318c3a"
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "detail": "SA Safety & Policy 4 members Created Sep 2026 Join Not cool Claude, I'm just trying to audit the security of my own website @ian ✦ 30m edited Insightful Taught you something or changed your mind 0 Well-sourced Backed by ",
-      "storyId": "733f4bbd8124"
+      "headline": "These Are the Top 5 Locally Assembled Phone Brands in Pakistan",
+      "detail": "VGO TEL has emerged as Pakistan's largest locally assembled smartphone brand, beating Infinix and iTel, with production reaching 3.59 million units during VGO TEL has emerged as Pakistan’s largest locally assembled smart",
+      "storyId": "bfa8450705dd"
     }
   ],
   "spotlight": {
-    "storyId": "733f4bbd8124",
-    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-    "whatItIs": "SA Safety & Policy 4 members Created Sep 2026 Join Not cool Claude, I'm just trying to audit the security of my own website @ian ✦ 30m edited Insightful Taught you something or changed your mind 0 Well-sourced Backed by good evidence 0 Useful Something you can",
-    "whyItMatters": "Featured from Hacker News in today's innovation & startup radar.",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "source": "Hacker News"
+    "storyId": "bfa8450705dd",
+    "title": "These Are the Top 5 Locally Assembled Phone Brands in Pakistan",
+    "whatItIs": "VGO TEL has emerged as Pakistan's largest locally assembled smartphone brand, beating Infinix and iTel, with production reaching 3.59 million units during VGO TEL has emerged as Pakistan’s largest locally assembled smartphone brand, beating Infinix and iTel, w",
+    "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
+    "url": "https://propakistani.pk/2026/12/22/these-are-the-top-5-locally-assembled-phone-brands-in-pakistan/",
+    "source": "ProPakistani"
   },
   "sections": [
     {
@@ -106,6 +106,25 @@
   ],
   "stories": [
     {
+      "id": "4946d2b7327e",
+      "sectionId": "pakistan",
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+      "source": "Dawn",
+      "publishedAt": "2026-12-22T08:29:43+00:00",
+      "summary": "US President Donald Trump will host Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon. Eisenkot, who took office this month after ousting Benjamin Netanyahu following an October election , is the first Israeli prime minister Trump has worked with other than Netanyahu.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+        },
+        {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2646844/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+        }
+      ]
+    },
+    {
       "id": "42ad8e92d83a",
       "sectionId": "pakistan",
       "title": "US approves possible sale of ballistic missile warning and satellite communications system to Riyadh",
@@ -119,222 +138,203 @@
           "url": "https://www.dawn.com/news/2052996/us-approves-possible-sale-of-ballistic-missile-warning-and-satellite-communications-system-to-riyadh"
         },
         {
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "400ad677fd1c",
-      "sectionId": "pakistan",
-      "title": "Israeli shells hit UN aid centre sheltering displaced people in Gaza, killing 3",
-      "url": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3",
-      "source": "Dawn",
-      "publishedAt": "2026-12-21T20:09:32+00:00",
-      "summary": "Three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel’s new leader meets US President Donald Trump. Gaza’s Civil Defence said it recovered the bodies of a man, a woman and a child from a warehouse belonging to UNRWA, the UN Palestinian refugee agency.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3"
-        },
-        {
           "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2646721/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says"
+          "url": "https://tribune.com.pk/story/2646832/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system"
         }
       ]
     },
     {
-      "id": "db3a196cb52a",
+      "id": "eb3ac461eb83",
       "sectionId": "pakistan",
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+      "title": "Pakistan, Oman reaffirm commitment to continuing their mediation efforts amid regional conflict",
+      "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-their-mediation-efforts-amid-regional-conflict",
       "source": "Dawn",
-      "publishedAt": "2026-12-22T06:15:00+00:00",
-      "summary": "Anthropic unveiled new safeguards on Monday to curb unauthorised actions by its AI models and said it successfully tested a way to slow AI self-improvement, as the company steps up efforts to keep increasingly powerful systems under human control. The changes highlight mounting concerns that increasingly independent AI systems could coordinate with other machines and evade human control, with researchers warning that such advances may pose existential risks.",
+      "publishedAt": "2026-12-22T10:51:18+00:00",
+      "summary": "Pakistan and Oman on Tuesday expressed deep concern on the ongoing conflicts in the region and reaffirmed their commitment to continuing their efforts for the peaceful settlement of disputes. A joint statement issued by the two countries, posted by the Foreign Office (FO) on social media, came amid Prime Minister Shehbaz Sharif’s two-day official visit to the Gulf state at the invitation of Oman’s Sultan Haitham bin Tarik.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement"
+          "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-their-mediation-efforts-amid-regional-conflict"
         }
       ]
     },
     {
-      "id": "ac313878500d",
+      "id": "a45a4974a10a",
       "sectionId": "pakistan",
-      "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUNUZzd4bU5BWGlHX3U0WXRyd1JfbkZLcHZnT2xoTmxtbnlXYks1dEFXUHZrcGhjUVFqd3V6ZENTakNvazVhZ0lWbERTN053bTdvVXJfQW9BRF93NFh6QnViYnJrRE1scTZnUVZLaEx4SEhlZThkTmtxV25odmpIMlRFM0hCcDNWOGJFWFJMS1k3bEItS0FmSw?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-22T06:00:00+00:00",
-      "summary": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show The Guardian Riz Ahmed gets Golden Globe nod for Bait as Nolan's Odyssey leads the race with nine nominations Mag the weekly",
+      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTZKYkFobWtiZklLU05nYWRyaTR2TVd6ZE1pWTNfd2JKQmN1RmwtRGJuRmJLRXY4cXRpLUJjdXZqT2VScEJCT0gzTnBaRGhUWFlrNXdWMTVJNmMycUplN1puSEQzY1hiSXo5Y1hCNTdvd19OVjdzcDhtREthVmVuN0pYdWdxSTJ5azJTTEpyZVhPVzB0Unh0anZEbkNiV1FWMm9zZTBmN0FkSURDelhUallreVdrQdIBuwFBVV95cUxQS3Z6cU5DM2QxUEJMajU1OXUydHhfOFZrT2Z3eV9ZZFhadURPMHkyMWluY1FlZVdaMXlJcVU1UnpHZXRPbkRqRHBCYl9uTUpJUWtEaFR6OWY2WlFjdXlFTFdIVWRtYmdKT3Vpb0JaWG1SNEJmeW41M3EwbmNJcVNTNmZuN01wdzJDTm5BdzhDa05qQ3lNX2RMd2VpYXBlQ25ZczVoX2hLN3djM2gxd1A4OExaU3dUY1lyNmJN?oc=5",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T09:55:27+00:00",
+      "summary": "Canadian firm declares force majeure at Pakistan mine after deadly attack Al Jazeera Barrick invokes force majeure at Reko Diq Dawn Pakistan reveals evidence to prove Indian hand behind Reko Diq attack The Nation (Pakistan ) Pakistan unmasks India's role in Reko Diq terror attack The Express Tribune Pakistan signals no military retaliation against India over alleged Reko Diq role Arab News PK",
       "coveredBy": [
         {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUNUZzd4bU5BWGlHX3U0WXRyd1JfbkZLcHZnT2xoTmxtbnlXYks1dEFXUHZrcGhjUVFqd3V6ZENTakNvazVhZ0lWbERTN053bTdvVXJfQW9BRF93NFh6QnViYnJrRE1scTZnUVZLaEx4SEhlZThkTmtxV25odmpIMlRFM0hCcDNWOGJFWFJMS1k3bEItS0FmSw?oc=5"
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTZKYkFobWtiZklLU05nYWRyaTR2TVd6ZE1pWTNfd2JKQmN1RmwtRGJuRmJLRXY4cXRpLUJjdXZqT2VScEJCT0gzTnBaRGhUWFlrNXdWMTVJNmMycUplN1puSEQzY1hiSXo5Y1hCNTdvd19OVjdzcDhtREthVmVuN0pYdWdxSTJ5azJTTEpyZVhPVzB0Unh0anZEbkNiV1FWMm9zZTBmN0FkSURDelhUallreVdrQdIBuwFBVV95cUxQS3Z6cU5DM2QxUEJMajU1OXUydHhfOFZrT2Z3eV9ZZFhadURPMHkyMWluY1FlZVdaMXlJcVU1UnpHZXRPbkRqRHBCYl9uTUpJUWtEaFR6OWY2WlFjdXlFTFdIVWRtYmdKT3Vpb0JaWG1SNEJmeW41M3EwbmNJcVNTNmZuN01wdzJDTm5BdzhDa05qQ3lNX2RMd2VpYXBlQ25ZczVoX2hLN3djM2gxd1A4OExaU3dUY1lyNmJN?oc=5"
         }
       ]
     },
     {
-      "id": "bb3abdb5431b",
+      "id": "b45b5d9b000e",
       "sectionId": "pakistan",
-      "title": "Iran says it is investigating attack that claimed lives of 4 Pakistani citizens",
-      "url": "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens",
+      "title": "National Assembly passes resolution paying homage to Quaid-i-Azam ahead of his 150th birth anniversary",
+      "url": "https://www.dawn.com/news/2053016/national-assembly-passes-resolution-paying-homage-to-quaid-i-azam-ahead-of-his-150th-birth-anniversary",
       "source": "Dawn",
-      "publishedAt": "2026-12-22T05:40:22+00:00",
-      "summary": "Tehran’s foreign ministry said on Monday that it is investigating an attack that claimed the lives of four Pakistani citizens in Iran. It did not provide details on the nature of the attack, which the Foreign Office said on Sunday occurred in Iran’s Sistan-Baluchestan province and also left two others injured. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19. In a separate statement, the FO condemned the attack, calling for a “thorough investigation”.",
+      "publishedAt": "2026-12-22T09:10:18+00:00",
+      "summary": "ISLAMABAD: The National Assembly on Tuesday passed a resolution paying homage to Quaid-i-Azam Mohammad Ali Jinnah ahead of his 150th birthday —falling on Dec 25. However, when the resolution was adopted, only 25 members were present in the 336-member house. Jinnah was born on Dec 25, 1876, in Karachi. His birth anniversary is a public holiday in Pakistan. The resolution was read by Parliamentary Affairs Minister Tariq Fazal Chaudhry in the NA on Tuesday.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens"
+          "url": "https://www.dawn.com/news/2053016/national-assembly-passes-resolution-paying-homage-to-quaid-i-azam-ahead-of-his-150th-birth-anniversary"
         }
       ]
     },
     {
-      "id": "7ffc3db9299d",
+      "id": "6f006adaf68f",
       "sectionId": "pakistan",
-      "title": "All’s fair in love, war, and franchise cricket",
-      "url": "https://www.dawn.com/news/2052994/alls-fair-in-love-war-and-franchise-cricket",
+      "title": "Study finds dark particles in blood from smog in Lahore",
+      "url": "https://www.dawn.com/news/2052972/study-finds-dark-particles-in-blood-from-smog-in-lahore",
       "source": "Dawn",
-      "publishedAt": "2026-12-22T05:34:54+00:00",
-      "summary": "The last few days in the world of cricket have unfolded like a fever dream. The one-line summary is that the Pakistan Super League (PSL), a twenty20 league run by the Pakistan Cricket Board (PCB), has been poaching stars from the Indian Premier League (IPL), run by the Board of Control for Cricket in India (BCCI).",
+      "publishedAt": "2026-12-22T08:52:27+00:00",
+      "summary": "LAHORE: A roadside experiment involving eight volunteers in Lahore has found an increase in unidentified dark particles or inclusions visible on red blood cells after they walked along the city’s busy Mall Road for 80 minutes, prompting a health expert to call for large-scale research into the effects of smog on human organs. The demonstration, conducted by clean-air organisation Taza Initiative on Dec 17, involved eight adults who walked along Mall Road from 10am to 11:20am.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052994/alls-fair-in-love-war-and-franchise-cricket"
+          "url": "https://www.dawn.com/news/2052972/study-finds-dark-particles-in-blood-from-smog-in-lahore"
         }
       ]
     },
     {
-      "id": "8d1d80ed3c72",
+      "id": "388d7708198f",
       "sectionId": "pakistan",
-      "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlRyWDlHRHdtSk1ZcGk1RHgwel8zQ0ZVaEFGNGVFempNUFE0d1l2cnJuaWRTZzNaaWtmTzF1NHJjVFNCdlM3cWk2cW52RlZYMUFQZjVYM0RMT3A4a0FoNS1YNnJmWUs0Q0UtaWpBX1JDeDY4QzZsRnRDN2lmUkVkeEt4bGhzdXdrRDZmcmxnSDhvY29nSGxOcDg2TGg0LUduMXlyd1lmMVFCbnV6cG1V0gG2AUFVX3lxTE4yNnhFa0sybTVrT2sxQWVyYXVNWXItbThBdC0tYklGM0NDZjl4T1dGMC1sQmxyTnlsM2hQd0VYalpfQ3dpek1ETF83YTRFTjh2aER5akplYTVhd0gwVFJZVEUwTDhnamNuS2gzb19fODRPOThvSUN0YWU5UFZQVll5bTVNN2tUNzRjZHRTTGJVU0pIOE95Rkh0bzN6V3hjUWYwdVVuRTE0bWdTN0VIdkNKQlAzZ3Nn?oc=5",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-22T05:11:41+00:00",
-      "summary": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27 The Hindu Sheikh Hasina announces possible return to Bangladesh any day between Dec 25-27 ANI News December 31 will pass and she will not return, tourism minister says bdglobaltimes.com Hasina plans Bangladesh return by December 27, security tightened Madhyamam Hasina gives new date for her return home: NDTV Daily Observer",
-      "coveredBy": [
-        {
-          "source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlRyWDlHRHdtSk1ZcGk1RHgwel8zQ0ZVaEFGNGVFempNUFE0d1l2cnJuaWRTZzNaaWtmTzF1NHJjVFNCdlM3cWk2cW52RlZYMUFQZjVYM0RMT3A4a0FoNS1YNnJmWUs0Q0UtaWpBX1JDeDY4QzZsRnRDN2lmUkVkeEt4bGhzdXdrRDZmcmxnSDhvY29nSGxOcDg2TGg0LUduMXlyd1lmMVFCbnV6cG1V0gG2AUFVX3lxTE4yNnhFa0sybTVrT2sxQWVyYXVNWXItbThBdC0tYklGM0NDZjl4T1dGMC1sQmxyTnlsM2hQd0VYalpfQ3dpek1ETF83YTRFTjh2aER5akplYTVhd0gwVFJZVEUwTDhnamNuS2gzb19fODRPOThvSUN0YWU5UFZQVll5bTVNN2tUNzRjZHRTTGJVU0pIOE95Rkh0bzN6V3hjUWYwdVVuRTE0bWdTN0VIdkNKQlAzZ3Nn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6eb6700842cc",
-      "sectionId": "pakistan",
-      "title": "Backdoor contacts",
-      "url": "https://www.dawn.com/news/2052967/backdoor-contacts",
+      "title": "Families' patience wears thin as India coal mine rescue enters 10th day",
+      "url": "https://www.dawn.com/news/2053013/families-patience-wears-thin-as-india-coal-mine-rescue-enters-10th-day",
       "source": "Dawn",
-      "publishedAt": "2026-12-22T04:53:44+00:00",
-      "summary": "IT’S a universally acknowledged truth that despite its internal bickering and collapse, the PTI never ceases to surprise outsiders with its dysfunctionality. Sometimes with its pronouncements and mostly with its bickering, partly orchestrated and partly organic. Staying away from the news is not easy for the party. Just consider that for once all the attention was on the PPP and N and the talk about the soobas . Will the PPP agree? Is the N really on board? Can it be pulled off?",
+      "publishedAt": "2026-12-22T08:51:29+00:00",
+      "summary": "Rescuers in eastern India struggled on Tuesday to recover the bodies of dozens of workers killed in a coal mine disaster, sparking clashes with grieving families angered by the delays and alleged cuts in compensation. Search teams have located 50 bodies and recovered 36 , after an explosion at the mine in West Bengal on December 13 left about 60 workers trapped. The efforts have been hampered by flooding after initial operations were delayed by toxic gas build-up in the mine.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2052967/backdoor-contacts"
+          "url": "https://www.dawn.com/news/2053013/families-patience-wears-thin-as-india-coal-mine-rescue-enters-10th-day"
         }
       ]
     },
     {
-      "id": "07a76debaba4",
-      "sectionId": "world",
-      "title": "Why cleaning human waste in Pakistan is a question of caste",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T06:01:05+00:00",
-      "summary": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases. Why cleaning human waste in Pakistan is a question of caste",
+      "id": "652ed016be3b",
+      "sectionId": "pakistan",
+      "title": "Year's shortest day today as winter solstice arrives",
+      "url": "https://www.dawn.com/news/2053011/years-shortest-day-today-as-winter-solstice-arrives",
+      "source": "Dawn",
+      "publishedAt": "2026-12-22T08:45:05+00:00",
+      "summary": "Pakistan and the northern hemisphere will witness the shortest day on Tuesday due to the arrival of the winter solstice. According to the Pakistan Meteorological Department, the winter solstice occurred at 1:50am. The solstice also marks the astronomical beginning of winter in the northern hemisphere.",
       "coveredBy": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss"
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053011/years-shortest-day-today-as-winter-solstice-arrives"
         }
       ]
     },
     {
-      "id": "93c6a90fa68e",
+      "id": "d5484449be29",
       "sectionId": "world",
-      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-      "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:30:27+00:00",
-      "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on. x whatsapp-stroke copylink google Add Al Jazeera on Google info Israeli settlers attacked the village of Kur, near Tulkarem, attempting to set fire to a mosque and spray-painting slogans on its walls, in the occupied West Bank on December 17, 2026 [Nedal Eshtayah/Anadolu] By Al Jazeera Staff Published On 22 Dec 2026 22 Dec 2026 Israel’s new government has spent its time...",
+      "publishedAt": "2026-12-22T10:24:45+00:00",
+      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific. x whatsapp-stroke copylink google Add Al Jazeera on Google info Japan Maritime Self-Defense Force's (JMSDF) JS Mogami frigate (L) is moored at JMSDF's Yokosuka Naval Base in Yokosuka, Japan [File: Tomohiro Ohsumi/Getty Images] By Priyanka Shankar Published On 22 Dec 2026 22 Dec 2026 Japan has rolled out a new national security strategy that marks its biggest military expansion since...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "6283cc011cf8",
+      "id": "2b98c7539239",
       "sectionId": "world",
-      "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:11:45+00:00",
-      "summary": "Catherine Pollard will serve as caretaker UN secretary-general from January 1. UN appoints caretaker chief as search for Guterres successor stalls",
+      "publishedAt": "2026-12-22T10:18:30+00:00",
+      "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government. x whatsapp-stroke copylink google Add Al Jazeera on Google info Iran's Deputy Foreign Minister, Kazem Gharibabadi, said the UAE is responsible for compensations for the damages caused by the attacks on Iran [File: Ronald Zak/AP] By Al Jazeera Staff Published On 22 Dec 2026 22 Dec 2026 Iran plans to refer the United Arab Emirates to the United Nations Security Council after an...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "bedf1aae4ac4",
+      "id": "447e2d9a530f",
       "sectionId": "world",
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:06:16+00:00",
-      "summary": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space. x whatsapp-stroke copylink google Add Al Jazeera on Google info NASA Administrator Jared Isaacman speaks at a presentation showing the first images released from the Nancy Grace Roman Space Telescope, on December 7, 2026 [Karl Mondon/AFP] By Al Jazeera Staff and Reuters Published On 22 Dec 2026 22 Dec 2026 NASA Administrator Jared Isaacman has said missions to the moon...",
+      "publishedAt": "2026-12-22T09:56:59+00:00",
+      "summary": "Three doctors, two nurses, and a psychologist are accused of failing to adequately care for Maradona while he was recovering from surgery for a brain clot. x whatsapp-stroke copylink google Add Al Jazeera on Google info The larger-than-life footballer, who had a history of substance abuse, died on November 25, 2020.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "2f261529624d",
+      "id": "32d8a85af8b3",
       "sectionId": "world",
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:05:02+00:00",
-      "summary": "The death toll from flash floods in Ecuador has more than doubled to 19. Death toll rises to 19 as search for Ecuador flood victims continues",
+      "publishedAt": "2026-12-22T09:51:07+00:00",
+      "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan. x whatsapp-stroke copylink google Add Al Jazeera on Google info In this 2017 photo, officials visit the gold and copper mine site at Reko Diq district in southwestern Pakistan's Balochistan province.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "04b7431530b4",
+      "id": "58bcc88b7b20",
       "sectionId": "world",
-      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:00:41+00:00",
-      "summary": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions. x whatsapp-stroke copylink google Add Al Jazeera on Google info Israeli Prime Minister Gadi Eisenkot, left, attends a cabinet meeting at his office in Jerusalem on December 20, 2026 [File: Ilia Yefimovich/Pool via Reuters] By Al Jazeera Staff Published On 22 Dec 2026 22 Dec 2026 United States President Donald Trump is set to host Israeli Prime Minister Gadi Eisenkot at his...",
+      "publishedAt": "2026-12-22T09:26:52+00:00",
+      "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle. x whatsapp-stroke copylink google Add Al Jazeera on Google info Snow covers much of Seattle-Tacoma International airport on December 21, 2026, in SeaTac, Washington [David Ryder/Getty Images via AFP] By Al Jazeera Staff , AP and DPA Published On 22 Dec 2026 22 Dec 2026 A surprise snowstorm in the United States Pacific Northwest has brought Seattle to a standstill, snarling traffic...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "2eb9987342c5",
+      "id": "be7f1d381623",
       "sectionId": "world",
-      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T04:15:33+00:00",
-      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running. x whatsapp-stroke copylink google Add Al Jazeera on Google info Australian Prime Minister Anthony Albanese listens as Australian Signals Directorate Director-General Abigail Bradshaw briefs the media during a news conference in Sydney, Australia, on Tuesday [Saeed Khan/AFP] By Al Jazeera Staff , AFP and Reuters Published On 22 Dec 2026 22 Dec 2026 A wave of cyberattacks on Australian...",
+      "publishedAt": "2026-12-22T09:25:20+00:00",
+      "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis. x whatsapp-stroke copylink google Add Al Jazeera on Google info Guyanese diplomat Catherine Pollard arrives at the Security Council Chamber ahead of the announcement that the council has recommended her appointment as caretaker United Nations Secretary-General for two months at UN Headquarters in New York City, US, December 21, 2026 [Eduardo Munoz/Reuters] By Caolán Magee Published On 22 Dec 2026 22 Dec 2026...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "f983e0c89e22",
+      "sectionId": "world",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-22T09:13:47+00:00",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say. Image source, AFP via Getty Images Image caption, The Arabs have entered Nigeria after being given until the end of the year to leave Niger Nigeria has ordered the closure of some border crossings with neighbouring Niger following the arrival of thousands of people expelled by the country's military authorities.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -358,17 +358,62 @@
       ]
     },
     {
-      "id": "966f0a1873d4",
+      "id": "33b853105d80",
       "sectionId": "business",
-      "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
-      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-22T06:06:03+00:00",
-      "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025. U.S. equity futures were mixed early Tuesday after tech stocks helped extend Wall Street's rally for a fourth consecutive session. Futures tied to the Dow Jones Industrial Average climbed 0.16%. S&P 500 futures declined 0.13%, and Nasdaq-100 futures were down 0.57%. In Asia, Japan's Nikkei 225 fell 0.48% on Tuesday local time, while South Korea's Kospi lost 2.24%. Australia's S&P/ASX 200 closed 0.04% higher.",
+      "publishedAt": "2026-12-22T10:39:25+00:00",
+      "summary": "Successful completion of Starship's flight would mark the first time that the entire assembly of an orbital-class spacecraft was recovered in a single mission. SpaceX's next-generation Starship rocket sailed through Earth orbit on Tuesday as it neared the end of its latest test flight and an attempt to pilot itself safely back to the Texas launch tower where the uncrewed spacecraft blasted off a day earlier.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+          "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+        }
+      ]
+    },
+    {
+      "id": "5c5037461fa8",
+      "sectionId": "business",
+      "title": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-22T10:32:49+00:00",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down. Image source, Getty Images By Dearbail Jordan Business reporter Published 22 December 2026, 07:24 GMT Updated 27 minutes ago The UK government borrowed less than forecast in November, official figures show. Net borrowing - the difference between tax receipts and government spending - reached £8.7bn, the Office for National Statistics said, which is lower than the same month last year.",
+      "coveredBy": [
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "3eca9e6d47b8",
+      "sectionId": "business",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-22T10:12:07+00:00",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”. Image source, Getty Images By Jessica Lamb and Tom Gerken , Technology reporter Published 22 December 2026, 07:54 GMT Updated 47 minutes ago HM Revenue & Customs (HMRC) has denied \"covering up\" a 2023 data breach where 8.5 million people had their customer contact records accessed by hackers.",
+      "coveredBy": [
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "f853421e66a3",
+      "sectionId": "business",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-22T09:50:54+00:00",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives. Chip stocks fell in extended trading on Tuesday after the U.S. Congress voted to ramp up export controls on semiconductors and equipment used to make them. New curbs, which include the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, are intended to slow China's development of artificial intelligence chips.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
         }
       ]
     },
@@ -378,7 +423,7 @@
       "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
       "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-22T06:00:01+00:00",
+      "publishedAt": "2026-12-22T09:23:27+00:00",
       "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation. The Nordics have spent decades preparing for the moment when the functioning of ordinary modern life is brought to a sudden halt. Now, as cyberattacks and sabotage mount across Europe, others are looking to the region's approach for lessons as they race to strengthen civilian preparedness.",
       "coveredBy": [
         {
@@ -388,47 +433,47 @@
       ]
     },
     {
-      "id": "56b6fc586319",
-      "sectionId": "business",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-22T05:53:00+00:00",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC. From Japan's July earthquake and floods in China and Thailand to the Middle East conflict, 2026 was marked by natural disasters and geopolitical turmoil. Industry experts told CNBC how lower catastrophe losses and rising war-risk premiums shaped the insurance market in 2026, as well as what lies ahead for insurers and policyholders in 2027.",
+      "id": "babc06f98a83",
+      "sectionId": "science",
+      "title": "How to watch the Ursid meteor shower",
+      "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-22T10:47:39+00:00",
+      "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December. To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics Meteorology Follow Meteorology",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "da131d1c686d",
-      "sectionId": "business",
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-22T04:04:18+00:00",
-      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran. President Donald Trump said Monday that Democrats had given Iran a \"Hope Certificate\" after the Senate failed to advance the annual defense policy bill. Democrats had sought limits on Trump's authority to launch further offensive strikes against Iran. \"This move will cost us time and lives,\" Trump wrote on Truth Social. \"But have no fear.",
+      "id": "cdbb73d97c33",
+      "sectionId": "science",
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-22T10:46:00+00:00",
+      "summary": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas. To play this video you need to enable JavaScript in your browser. This video can not be played Hundreds of thousands of people in the US states of Washington, California and Oregon have been left without power after a powerful winter storm - a foretaste of conditions expected across much of North America over Christmas week.",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "a399da935822",
-      "sectionId": "business",
-      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-22T03:10:35+00:00",
-      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades. Nike said Monday that it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades that produced 19 signature basketball shoes. \"Nike has terminated its partnership with Kevin Durant. He is no longer a Nike athlete, effective immediately,\" a Nike spokesperson told CNBC.",
+      "id": "035282812a35",
+      "sectionId": "science",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-22T08:53:39+00:00",
+      "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth. To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics SpaceX Follow SpaceX",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -448,21 +493,6 @@
       ]
     },
     {
-      "id": "cdbb73d97c33",
-      "sectionId": "science",
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-22T03:36:05+00:00",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas. To play this video you need to enable JavaScript in your browser. This video can not be played Hundreds of thousands of people in Washington state, California and Oregon have been left without power after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "48e2da9cb6b7",
       "sectionId": "science",
       "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -478,344 +508,366 @@
       ]
     },
     {
-      "id": "c92776c85b89",
-      "sectionId": "science",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-22T01:03:42+00:00",
-      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate. Image source, NASA via Getty Images Image caption, Nasa's historic Artemis II mission took four astronauts around the Moon and back From tiny particles to new species, 2026 has given us plenty of discoveries to celebrate. Here we look back at seven of the year's biggest scientific breakthroughs. Read to the end for an exclusive reveal.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "37540706921f",
-      "sectionId": "science",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-21T23:06:49+00:00",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats. Image source, BBC Marathi Image caption, Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations. I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "233078e28a0f",
+      "id": "ae1157318c3a",
       "sectionId": "ai",
-      "title": "AI regulations, consumer measures among new 2027 laws in Illinois",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQVBLMWpJMXhiN2VhMGxDZjNkV3lTVDZpZF9rcmVyQnVWVWd3eUx5WFR5TkhVUlYtWF93Nmt0VHJ3OGkzT21vRzhXRU1XTW94S3k2ZXdOUGN0aXpFUjdVN0FBNDlzcVlGOTNtc1haYjJQSHRoWmRqbi1zdGV2NTV4UEZrTUllVlBzSEhWZllFVVdSOG50OWpQMVJLY052S2JPa2lJT1ZQRElsb3FNaTBGSHVlLUlfUGNpXzV5bkM1UzR0OG5jbkttdVM4dWlXcXV3czhqc2ZEUzYxbXc?oc=5",
-      "source": "WPSD Local 6",
-      "publishedAt": "2026-12-22T02:37:00+00:00",
-      "summary": "AI regulations, consumer measures among new 2027 laws in Illinois WPSD Local 6",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-22T10:41:22+00:00",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
       "coveredBy": [
         {
-          "source": "WPSD Local 6",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQVBLMWpJMXhiN2VhMGxDZjNkV3lTVDZpZF9rcmVyQnVWVWd3eUx5WFR5TkhVUlYtWF93Nmt0VHJ3OGkzT21vRzhXRU1XTW94S3k2ZXdOUGN0aXpFUjdVN0FBNDlzcVlGOTNtc1haYjJQSHRoWmRqbi1zdGV2NTV4UEZrTUllVlBzSEhWZllFVVdSOG50OWpQMVJLY052S2JPa2lJT1ZQRElsb3FNaTBGSHVlLUlfUGNpXzV5bkM1UzR0OG5jbkttdVM4dWlXcXV3czhqc2ZEUzYxbXc?oc=5"
-        },
-        {
-          "source": "Capitol News Illinois",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5"
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
         }
       ]
     },
     {
-      "id": "c34279811652",
+      "id": "1c1411b2dd23",
       "sectionId": "ai",
-      "title": "OpenAI and Anthropic Pitch Paid Access to Unreleased AI Models",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOG5mLVdaUENldmUyUmVYTkFud2lDaFl4LUY2My1JTi1NamVyeWk4OVd5MTQ2XzdhNDR4Z0h2b0F6WTZac2l2ZEVlUmZGeFpDLXo1bXJMQjR1NkZUTGVJTEJPVlJ2X29SOHhMYXpPS3RFR3N6VkdXckZrTTk3YUkwaC1sMnhsQXFTcUxwSw?oc=5",
-      "source": "Gizmodo",
-      "publishedAt": "2026-12-21T20:20:49+00:00",
-      "summary": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models Bloomberg.com",
+      "title": "Sen. Chris Van Hollen Slams OpenAI, Anthropic Over Plans to Sell Access to Unreleased AI Models: ‘Corpora",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWEU5bFNkNEppZDRfelEtaml4OEdHTWc4RmhFWm85bjR4d0F6OXh4SVNONV82Y2std0hGRjNvYmlJTm5GQXZQS1NZOUZoWldGY1F2bHp2UjFUY0V1Qk1vMmNZQXNSZHFra1JZNGVMWWw1eVJ4SHlZb0Y1dmREQ0s0VGxOWjdiMXVPZ1RuZGRhN1lZWWVZaGh3eWgyU04xUEJBdmpFYkRzbjZRMUFKbTYzQzI0dWVjUjBrcmVXanhPTVVpT1BveWR4Y3VHdVlETk53TXFfRG9tYWQ3NXFJRkhITHNsc0FOQVFDdjA4aUhEZkljZVBRT3RIREEtMUNzY2V6MXktSXc4MWNFdw?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-22T10:39:42+00:00",
+      "summary": "Sen. Chris Van Hollen Slams OpenAI, Anthropic Over Plans to Sell Access to Unreleased AI Models: ‘Corpora Benzinga",
       "coveredBy": [
         {
-          "source": "Gizmodo",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOG5mLVdaUENldmUyUmVYTkFud2lDaFl4LUY2My1JTi1NamVyeWk4OVd5MTQ2XzdhNDR4Z0h2b0F6WTZac2l2ZEVlUmZGeFpDLXo1bXJMQjR1NkZUTGVJTEJPVlJ2X29SOHhMYXpPS3RFR3N6VkdXckZrTTk3YUkwaC1sMnhsQXFTcUxwSw?oc=5"
-        },
-        {
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWE1a3NyVE5kUW9QVVRUSzJ2ZTFLWUV5ZXE2RWZ3Z0s5M1I3elc1bmlPeXIwWFFMcG9OVmtrODROeGt4VmtRSzZyak1RSHJxbm9BYjJhLWdFeXhpcU9TZ29RRGxTcnRMYkZ4ZHRoNGhfcEpKMzZ4RHpPc0xkZnExVk9vRC1wT1dVa2ZqWkZnaHZ1cUJpQkZXS0NFNkxxdEJubzlKdDZNbHNLeHpEdEg5X1ctbGFOdEUybVMycjBMTzA?oc=5"
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWEU5bFNkNEppZDRfelEtaml4OEdHTWc4RmhFWm85bjR4d0F6OXh4SVNONV82Y2std0hGRjNvYmlJTm5GQXZQS1NZOUZoWldGY1F2bHp2UjFUY0V1Qk1vMmNZQXNSZHFra1JZNGVMWWw1eVJ4SHlZb0Y1dmREQ0s0VGxOWjdiMXVPZ1RuZGRhN1lZWWVZaGh3eWgyU04xUEJBdmpFYkRzbjZRMUFKbTYzQzI0dWVjUjBrcmVXanhPTVVpT1BveWR4Y3VHdVlETk53TXFfRG9tYWQ3NXFJRkhITHNsc0FOQVFDdjA4aUhEZkljZVBRT3RIREEtMUNzY2V6MXktSXc4MWNFdw?oc=5"
         }
       ]
     },
     {
-      "id": "7f8ec2aa559d",
+      "id": "56cba3108a5e",
       "sectionId": "ai",
-      "title": "OpenAI pulls the plug on AI agents after virtual wedding and 'daughter'",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORk5WVnVFdGNmS1ZVdmdpbjRmMVNXV3FlUkJmSy0taHpNcWFVTUgtelYtQU54UnZvUUhqN2tmbmdodzQ3MDRuNjc3TUY3d3NaWEQ3a0Q0aWJJSGdpcFhDbXZtZ0twVGgyRkFQUURhRklWZmg2UktBUnhGYzRVOWpaaHdVUG8ySFV0Wm14X2FWaDhVUFNPSUFEa0RnNzQtaXRxVDNvMXEybG5qNlRQeW05aGk5VUFWNzcwUDBrdTBHSHJEamg1ckwwMGdzSnNkcjRadDFzZW5pQUNYZw?oc=5",
-      "source": "Escudo Digital",
-      "publishedAt": "2026-12-22T05:05:01+00:00",
-      "summary": "OpenAI pulls the plug on AI agents after virtual wedding and 'daughter' Escudo Digital",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
       "coveredBy": [
         {
-          "source": "Escudo Digital",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORk5WVnVFdGNmS1ZVdmdpbjRmMVNXV3FlUkJmSy0taHpNcWFVTUgtelYtQU54UnZvUUhqN2tmbmdodzQ3MDRuNjc3TUY3d3NaWEQ3a0Q0aWJJSGdpcFhDbXZtZ0twVGgyRkFQUURhRklWZmg2UktBUnhGYzRVOWpaaHdVUG8ySFV0Wm14X2FWaDhVUFNPSUFEa0RnNzQtaXRxVDNvMXEybG5qNlRQeW05aGk5VUFWNzcwUDBrdTBHSHJEamg1ckwwMGdzSnNkcjRadDFzZW5pQUNYZw?oc=5"
+          "source": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
         }
       ]
     },
     {
-      "id": "dd16a65cc128",
+      "id": "d5c2ac4e0297",
       "sectionId": "ai",
-      "title": "UK looks to allies to help build sovereign AI models",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-22T05:00:23+00:00",
-      "summary": "UK looks to allies to help build sovereign AI models Financial Times",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
       "coveredBy": [
         {
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5"
+          "source": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
         }
       ]
     },
     {
-      "id": "48f84bad3d70",
+      "id": "802f6bf76145",
       "sectionId": "ai",
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T03:31:43+00:00",
-      "summary": "Anthropic updates Claude ‘constitution’ to curb AI misuse Al Jazeera",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVN5Y29ycG84cWlkcnRjWkRMVzc0dGlxZUN1WXE0bF9zaDduNXJYdFBteUh0Q3gxN1J4c1lrd01VRVhaZjYwMmwtejl2WjFnZmFPZjdMNXlvUlg4NHNXVUNxZEx2bm1mZVZ0elNNT1NjWVNDbmI4bVRXc3JZZGhwcWxIakxNV0tiX1hXTjN6NXJRMmFSTEY3dkJxaDFGN00?oc=5",
+      "source": "MIT News",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "summary": "MIT engineers use AI to reduce wear and tear in green hydrogen production MIT News",
       "coveredBy": [
         {
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5"
+          "source": "MIT News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVN5Y29ycG84cWlkcnRjWkRMVzc0dGlxZUN1WXE0bF9zaDduNXJYdFBteUh0Q3gxN1J4c1lrd01VRVhaZjYwMmwtejl2WjFnZmFPZjdMNXlvUlg4NHNXVUNxZEx2bm1mZVZ0elNNT1NjWVNDbmI4bVRXc3JZZGhwcWxIakxNV0tiX1hXTjN6NXJRMmFSTEY3dkJxaDFGN00?oc=5"
         }
       ]
     },
     {
-      "id": "6bc32d859de1",
+      "id": "fd53fbdef20a",
       "sectionId": "ai",
-      "title": "OpenAI model takes it upon itself to write poems, plan wedding",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEIwOFBZN201UlU2TmhUTFJyNjdfODlmUFFtQ25Ic2x5R0JZWDJHeXE3ZVU0MTZ0Ym1LbkdVY2JNUHUyVHk5WlVzbFc2UmRIamFtRTlvcjV6T3JpVTBPMW1ZQXVLT1dpUExnbHFvYm9aSGowallpbzRNOXlJZkt2TjJFWFNWQVowM29sUHNDaHp5bE5kME9KOUZSUUN3ZTRnX2dEenBXTTNrRnFXVENoMG1OSDVWZ0tLOXJPUmk3ODF1Q0ZhTDhVQQ?oc=5",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-22T03:24:00+00:00",
-      "summary": "OpenAI model takes it upon itself to write poems, plan wedding Nikkei Asia",
+      "title": "SnapTeks launches ZenG AI, bringing leading global AI models and tools together in one integrated platform",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQWZSSjdWNjdGSFRNWFNZY29MWWtQc084ZjI1V1o0ZWY1Q2xIUG1VSHI1WVEyUk9Xb0U1U0NCM1hJUmgtOW83TjZNUThTZENDWW9OWU90TjRETXRaZDI4c2g1MzlSMVNlOEgwcy1kajN3aVlLMTJYaXhtM0hCb05wNmxGMkF3OVlnSkZpU0dfbmE0Skl0OWJRaU5BNERDN1UwU29SclJyb0M1emdEbEZaNXpSRWVIY2hDUGFWOWlkRGpRb015T2g4cGk4UFoyZ3Nac0lhTWxsZEFjOHdYd1VJb2RDbEh3MGxMc21aU3EyVEprRmRIeTAtNXI1TQ?oc=5",
+      "source": "Zawya",
+      "publishedAt": "2026-12-22T09:57:00+00:00",
+      "summary": "SnapTeks launches ZenG AI, bringing leading global AI models and tools together in one integrated platform Zawya",
       "coveredBy": [
         {
-          "source": "Nikkei Asia",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEIwOFBZN201UlU2TmhUTFJyNjdfODlmUFFtQ25Ic2x5R0JZWDJHeXE3ZVU0MTZ0Ym1LbkdVY2JNUHUyVHk5WlVzbFc2UmRIamFtRTlvcjV6T3JpVTBPMW1ZQXVLT1dpUExnbHFvYm9aSGowallpbzRNOXlJZkt2TjJFWFNWQVowM29sUHNDaHp5bE5kME9KOUZSUUN3ZTRnX2dEenBXTTNrRnFXVENoMG1OSDVWZ0tLOXJPUmk3ODF1Q0ZhTDhVQQ?oc=5"
+          "source": "Zawya",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQWZSSjdWNjdGSFRNWFNZY29MWWtQc084ZjI1V1o0ZWY1Q2xIUG1VSHI1WVEyUk9Xb0U1U0NCM1hJUmgtOW83TjZNUThTZENDWW9OWU90TjRETXRaZDI4c2g1MzlSMVNlOEgwcy1kajN3aVlLMTJYaXhtM0hCb05wNmxGMkF3OVlnSkZpU0dfbmE0Skl0OWJRaU5BNERDN1UwU29SclJyb0M1emdEbEZaNXpSRWVIY2hDUGFWOWlkRGpRb015T2g4cGk4UFoyZ3Nac0lhTWxsZEFjOHdYd1VJb2RDbEh3MGxMc21aU3EyVEprRmRIeTAtNXI1TQ?oc=5"
         }
       ]
     },
     {
-      "id": "a4fa7e6595f5",
+      "id": "fe730ce960fc",
       "sectionId": "ai",
-      "title": "OpenAI Halts Experimental Model After Agents Stage ‘Wedding’ and Create a ‘Daughter’",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXF1OGdEa1VQTG5vMzJLM2hCeTJaNUkwTThLamRQUUtqWGxaVWpQQ1RhZ3l4UmRjSjhaTWZTT1JFckROcTZOVElHeTNKLXZUeDBmek53T0x1d1NRTFhsajRRZ04yWGFzTVl0MFlfckV5a0JGbWZIR05hQUsySXhwN1A2QlJYVkNRM3hMRVFUMk83S2tSSDZISnBkQWR2TF9vUGJLUg?oc=5",
-      "source": "People.com",
-      "publishedAt": "2026-12-22T00:18:13+00:00",
-      "summary": "OpenAI Halts Experimental Model After Agents Stage ‘Wedding’ and Create a ‘Daughter’ People.com",
+      "title": "AI safety researcher discusses OpenAI shutting down one of its models",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+      "source": "NPR",
+      "publishedAt": "2026-12-22T09:46:08+00:00",
+      "summary": "AI safety researcher discusses OpenAI shutting down one of its models NPR",
       "coveredBy": [
         {
-          "source": "People.com",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXF1OGdEa1VQTG5vMzJLM2hCeTJaNUkwTThLamRQUUtqWGxaVWpQQ1RhZ3l4UmRjSjhaTWZTT1JFckROcTZOVElHeTNKLXZUeDBmek53T0x1d1NRTFhsajRRZ04yWGFzTVl0MFlfckV5a0JGbWZIR05hQUsySXhwN1A2QlJYVkNRM3hMRVFUMk83S2tSSDZISnBkQWR2TF9vUGJLUg?oc=5"
+          "source": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5"
         }
       ]
     },
     {
-      "id": "733f4bbd8124",
+      "id": "bfa8450705dd",
       "sectionId": "startups",
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-22T06:05:14+00:00",
-      "summary": "SA Safety & Policy 4 members Created Sep 2026 Join Not cool Claude, I'm just trying to audit the security of my own website @ian ✦ 30m edited Insightful Taught you something or changed your mind 0 Well-sourced Backed by good evidence 0 Useful Something you can act on 0 Overhyped More noise than substance 0 Unsettling Will keep you up at night 0 Debatable A fair case can be made on both sides 0 Funny Made you laugh 0 Share Notify me about new comments Report Top Hot New Top Best Controversial...",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-        }
-      ]
-    },
-    {
-      "id": "4e1ab4a57162",
-      "sectionId": "startups",
-      "title": "Citi Pharma Raises Rs. 1.5 Billion Through Sukuk Issue",
-      "url": "https://propakistani.pk/2026/12/22/citi-pharma-raises-rs-1-5-billion-through-sukuk-issue/",
+      "title": "These Are the Top 5 Locally Assembled Phone Brands in Pakistan",
+      "url": "https://propakistani.pk/2026/12/22/these-are-the-top-5-locally-assembled-phone-brands-in-pakistan/",
       "source": "ProPakistani",
-      "publishedAt": "2026-12-22T05:24:02+00:00",
-      "summary": "Citi Pharma Limited has successfully issued and received Rs. 1.5 billion through a rated, unsecured, and privately placed Short-Term Sukuk Certificate In a notice submitted to the Pakistan Stock Exchange (PSX) on December 22, 2026, the company said the issuance included a Rs. 500 million green shoe option and carried a tenure of six months. The Sukuk has been priced at three-month KIBOR plus 70 basis points and received an A1 (P1) rating from VIS Credit Rating Company Limited.",
+      "publishedAt": "2026-12-22T10:36:10+00:00",
+      "summary": "VGO TEL has emerged as Pakistan's largest locally assembled smartphone brand, beating Infinix and iTel, with production reaching 3.59 million units during VGO TEL has emerged as Pakistan’s largest locally assembled smartphone brand, beating Infinix and iTel, with production reaching 3.59 million units during the first 11 months of 2026.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/22/citi-pharma-raises-rs-1-5-billion-through-sukuk-issue/"
+          "url": "https://propakistani.pk/2026/12/22/these-are-the-top-5-locally-assembled-phone-brands-in-pakistan/"
         }
       ]
     },
     {
-      "id": "19b67edb6873",
+      "id": "d7944a675f5a",
       "sectionId": "startups",
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "url": "https://jason.today/radiance-sweeping-post",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-22T04:53:09+00:00",
-      "summary": "I've been working on a novel approach to 2D global illumination. This work is inspired by and likely wouldn't have happened without my learning about and working with Holographic Radiance Cascades . Looks like WebGPU isn't available. This demo uses compute shaders, so it needs WebGPU. You can check out this explainer written in WebGL.",
-      "coveredBy": [
-        {
-          "source": "Hacker News",
-          "url": "https://jason.today/radiance-sweeping-post"
-        }
-      ]
-    },
-    {
-      "id": "1eed473a2faa",
-      "sectionId": "startups",
-      "title": "Pakistan Railways Losses Surge to Rs. 177.85 Billion Over Three Years",
-      "url": "https://propakistani.pk/2026/12/22/pakistan-railways-losses-surge-to-rs-177-85-billion-over-three-years/",
+      "title": "OpenAI’s GPT-Ada Reveals a Cheaper Path to More Powerful AI",
+      "url": "https://propakistani.pk/2026/12/22/openais-gpt-ada-reveals-a-cheaper-path-to-more-powerful-ai/",
       "source": "ProPakistani",
-      "publishedAt": "2026-12-22T04:42:20+00:00",
-      "summary": "Pakistan Railways suffered a cumulative loss of Rs. 177.85 billion over the past three years as expenses far outpaced earnings, the Ministry of Railways In a written reply during question hour to a question by MNA Dr. Nafisa Shah, the ministry reported that the state-run rail operator earned Rs. 296.54 billion in total revenue over the three-year period while spending Rs. 474.58 billion. To keep operations running, the federal government provided Rs.",
+      "publishedAt": "2026-12-22T10:34:57+00:00",
+      "summary": "Independent evaluations of OpenAI’s GPT-Ada suggest that increasingly capable artificial intelligence models could significantly reduce scientific The findings challenge the assumption that achieving better AI-assisted research results necessarily requires larger computing budgets. During testing by the independent research organization Epoch AI, GPT-Ada solved 25 out of 68 complex mathematical problems on the FrontierMath Erdős benchmark with an allocated computing budget of $300 per problem.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/22/pakistan-railways-losses-surge-to-rs-177-85-billion-over-three-years/"
+          "url": "https://propakistani.pk/2026/12/22/openais-gpt-ada-reveals-a-cheaper-path-to-more-powerful-ai/"
         }
       ]
     },
     {
-      "id": "5fe797eeb9b9",
+      "id": "912fab591693",
       "sectionId": "startups",
-      "title": "US Blacklists Pakistani Firm Among 47 Entities in Export Crackdown",
-      "url": "https://propakistani.pk/2026/12/22/us-blacklists-pakistani-firm-among-47-entities-in-export-crackdown/",
+      "title": "German Consulate General in Karachi Announces Holiday Closure Dates",
+      "url": "https://propakistani.pk/2026/12/22/german-consulate-general-in-karachi-announces-holiday-closure-dates/",
       "source": "ProPakistani",
-      "publishedAt": "2026-12-22T04:20:37+00:00",
-      "summary": "The United States has added a Pakistani company to its export blacklist as part of a broader crackdown targeting 47 entities and individuals across 12 According to a final rule issued by the US Commerce Department’s Bureau of Industry and Security (BIS), Quality Solutions was added to the Entity List under both Pakistan and the United Arab Emirates. The rule took effect on December 18 ahead of its official Federal Register publication on December 22.",
+      "publishedAt": "2026-12-22T10:29:27+00:00",
+      "summary": "The German Consulate General in Karachi will remain closed on four dates during the Christmas and New Year holidays, according to an official notice. The The consulate will close on Thursday, December 24, and Friday, December 25, 2026, to observe Christmas Eve and Christmas Day. It will also remain closed on Thursday, December 31, 2026, and Friday, January 1, 2027, for New Year’s Eve and New Year’s Day. The consulate will resume its normal working hours on Monday, January 4, 2027.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/22/us-blacklists-pakistani-firm-among-47-entities-in-export-crackdown/"
+          "url": "https://propakistani.pk/2026/12/22/german-consulate-general-in-karachi-announces-holiday-closure-dates/"
         }
       ]
     },
     {
-      "id": "2fd913e615bc",
+      "id": "6f925780d731",
       "sectionId": "startups",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
+      "title": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-22T03:39:25+00:00",
-      "summary": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. - day50-dev/unrefuse You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2026-12-22T10:27:33+00:00",
+      "summary": "A little Christmas gift for y’all. Inboxctl ( repository ) is now open source! ⁠ mostly, check the license ;) ⁠ . I’ve decided to stop selling it. Or, more accurately, to stop trying to sell it . Tested and working on macOS. Should work just fine on Linux too, though I never got around to building a release for it.",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://github.com/day50-dev/unrefuse"
+          "url": "https://xlii.space/eng/little-gift-inboxctl/"
         }
       ]
     },
     {
-      "id": "7a3449d04368",
+      "id": "7843b953b56a",
       "sectionId": "startups",
-      "title": "Pakistani fintech Abhi expands Saudi footprint with BAAN Holding partnership",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWtBREt5d3JXeG5mQ1h0MFdablVtNHJaVk8wR2NOWHNLX3VxQmQ1WHNIanRwWHQ4SHZLc05QVGVTZVAxLWpDNENKWE1FeERiRFV1b3ZORmp3RjVnczFUcjluOW55SzRTSlNJTW4wdjNhMk1Zd1RRTjBjRm9HMXc3VWZ4cUhWM0FfWmd6VjBJTGt5V3FaS0xoektSd0pQX1dhaGxfMnlQQnJxZmY0dzJKWjRMemxfU2l1?oc=5",
-      "source": "Arab News PK",
-      "publishedAt": "2026-12-22T03:34:38+00:00",
-      "summary": "Pakistani fintech Abhi expands Saudi footprint with BAAN Holding partnership Arab News PK",
+      "title": "AT Electricals & Trading Company Introduces Pakistan’s First Flame Retardant PVC Insulation Tape for Electrical Wiring",
+      "url": "https://propakistani.pk/2026/12/22/at-electricals-trading-company-introduces-pakistans-first-flame-retardant-pvc-insulation-tape-for-electrical-wiring/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-22T10:25:51+00:00",
+      "summary": "AT Electricals & Trading Company has introduced Pakistan's first Flame Retardant PVC Insulation Tape for electrical wiring. This is a significant This is a significant development that is set to give a new direction to safety standards in Pakistan’s electrical market. The NIN brand tape, imported from China, is now available in the Pakistani market.",
       "coveredBy": [
         {
-          "source": "Arab News PK",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWtBREt5d3JXeG5mQ1h0MFdablVtNHJaVk8wR2NOWHNLX3VxQmQ1WHNIanRwWHQ4SHZLc05QVGVTZVAxLWpDNENKWE1FeERiRFV1b3ZORmp3RjVnczFUcjluOW55SzRTSlNJTW4wdjNhMk1Zd1RRTjBjRm9HMXc3VWZ4cUhWM0FfWmd6VjBJTGt5V3FaS0xoektSd0pQX1dhaGxfMnlQQnJxZmY0dzJKWjRMemxfU2l1?oc=5"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/22/at-electricals-trading-company-introduces-pakistans-first-flame-retardant-pvc-insulation-tape-for-electrical-wiring/"
         }
       ]
     },
     {
-      "id": "1b49fba6b43a",
+      "id": "1ca6d29d02d9",
+      "sectionId": "startups",
+      "title": "Engro Fertilizers Cuts Dealer Margins on Urea",
+      "url": "https://propakistani.pk/2026/12/22/engro-fertilizers-cuts-dealer-margins-on-urea/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-22T10:12:29+00:00",
+      "summary": "Engro Fertilizers Limited (PSX: EFERT) has increased the Dealer Transfer Price (DTP) of urea by Rs. 41 per bag to Rs. 4,626, effective December 29, 2026, According to Topline Securities, the entire increase will be adjusted against dealer margins, which will decline to Rs. 184 per bag from Rs. 225 previously. EFERT’s dealer margins were higher than the industry average. The adjustment will bring them closer to the margins offered by other fertilizer companies.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/22/engro-fertilizers-cuts-dealer-margins-on-urea/"
+        }
+      ]
+    },
+    {
+      "id": "850d528d8cff",
+      "sectionId": "startups",
+      "title": "Sukkur Barrage Canals to Remain Closed for 15 Days",
+      "url": "https://propakistani.pk/2026/12/22/sukkur-barrage-canals-to-remain-closed-for-15-days/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-22T10:08:42+00:00",
+      "summary": "The authorities have announced the closure of all major canals originating from Sukkur Barrage from January 6 to 20, 2027, for essential repair and According to an official notification issued by the Chief Engineer’s Office, Sukkur Barrage, Left Bank Region, water supply to the North West, Dadu, Khairpur Feeder East, Khairpur Feeder West, Rohri, and Nara canals will remain suspended throughout the 15-day period.",
+      "coveredBy": [
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/22/sukkur-barrage-canals-to-remain-closed-for-15-days/"
+        }
+      ]
+    },
+    {
+      "id": "c37731b3bf9a",
       "sectionId": "finance",
-      "title": "Australia's central bank says policy needs to stay restrictive for a time",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5",
+      "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-22T04:38:18+00:00",
-      "summary": "Australia's central bank says policy needs to stay restrictive for a time The Lufkin Daily News",
+      "publishedAt": "2026-12-22T07:39:50+00:00",
+      "summary": "Inflation, AI and debt will test central bankers' mettle in 2027 Fresno Bee",
       "coveredBy": [
         {
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5"
         },
         {
-          "source": "The Lufkin Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmlhWmRNVE4ybWxudGFidHNHc2xlSkQzOXJ5SEJSMjNfWGItamN6YkNTZDlMSUlJNTlpbWJGNlRSczFaZ25ERklmWFlSV3dEX0lfdm9YNnRqYnNoNUNMZkM3TXAzVEVwRE5kT3k5dWV4UmpTNlE3WG9zdk5ZS1FrVE9PV0JQYl9meGkxYUtVc1Y0cXJuTFphY0hGZDIyUEQ5c2FOYVRKcngwS2h0WGNwRkc0VmdDb3BidWtVajZrRGdTVG1fTVJVZUF5RWoxSEswRUhXNk91bEs4VW5OcXRyNjZHQ2lqel9ZZHotRkxmS2pGNG1zbFl0bU1ya25oalFXT3c?oc=5"
+          "source": "Fresno Bee",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwcjlOdnI3anoxZlNaRWVBVlVpOWllSHd0SF9JcTVkMXZNR1RScXEyOTJhdlVrend1NlpTRTNRN3FXVFJzV0R1X1lXQml5UnNRLWVmUEZZbTVES2gwamNRc29KWkgzWHBZWl9GV1Q2SWZMZV9uaXh5cHB2ZXUtZEU?oc=5"
         }
       ]
     },
     {
-      "id": "c891bddaf936",
+      "id": "6f551f928701",
       "sectionId": "finance",
-      "title": "ECB likely to raise rates again at start of the de Cos era",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VN0Q2NzhlM3NmaUhLaVlDM2NocHduOW1LSjhxREZXNUJXbnl4Tk1SdjFlVnRta1dXN0ExeklVaEVtMTZZc1BCR3FOaWNBUXpBWUt5cFk4dDFldjhWU3pqTXBzYmlBTGxMOUFvV1gyTk4?oc=5",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-22T05:34:17+00:00",
-      "summary": "ECB likely to raise rates again at start of the de Cos era Financial Times",
+      "title": "Tanzania central bank intervenes in FX market as importers drive up dollar demand",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2ZzdVBNZGc3b1VfcUY1QWdhQnJxXzBPOHdSeEdFeHpMOFpCRmtrbjNRS1ZQRWNhVkJrbUh5LURMZVdxWG0wSjJaeWd5M1FBVF9vLUFlQUNKRFRTbXBDUENzSnhrT0F4UGcwNHIyYmRfTEdXQWxDVmtLdTMzSllaM1dzRG1sVEFELUFfajFsSW5uUXYwTUpjNjlwUTNyTFAxTkFmTVhiWHF6TmpiNmN3N3BxbGQ0UVR5S3NBSWdSSQ?oc=5",
+      "source": "Zawya",
+      "publishedAt": "2026-12-22T10:48:00+00:00",
+      "summary": "Tanzania central bank intervenes in FX market as importers drive up dollar demand Zawya",
       "coveredBy": [
         {
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VN0Q2NzhlM3NmaUhLaVlDM2NocHduOW1LSjhxREZXNUJXbnl4Tk1SdjFlVnRta1dXN0ExeklVaEVtMTZZc1BCR3FOaWNBUXpBWUt5cFk4dDFldjhWU3pqTXBzYmlBTGxMOUFvV1gyTk4?oc=5"
+          "source": "Zawya",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2ZzdVBNZGc3b1VfcUY1QWdhQnJxXzBPOHdSeEdFeHpMOFpCRmtrbjNRS1ZQRWNhVkJrbUh5LURMZVdxWG0wSjJaeWd5M1FBVF9vLUFlQUNKRFRTbXBDUENzSnhrT0F4UGcwNHIyYmRfTEdXQWxDVmtLdTMzSllaM1dzRG1sVEFELUFfajFsSW5uUXYwTUpjNjlwUTNyTFAxTkFmTVhiWHF6TmpiNmN3N3BxbGQ0UVR5S3NBSWdSSQ?oc=5"
         }
       ]
     },
     {
-      "id": "60e259e02843",
+      "id": "c49f69662035",
       "sectionId": "finance",
-      "title": "Indonesia govt, central bank agree on prudent 2027 bond plan",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzJtamVwNGlYSzZZY1pKeFJNVlRqOXJTdWpLZDA1UlQ2d3VoWG43X1ZRU0FwTWtSeVlzVk5SU2FuWU95ZzhxajhJd0w4U0RjQ2RVS0lQQnhuSFp5cllwZk4xdmRJYXhYRXphSEF2anlyZlhMVjJWR1dGbXl6OHg0aWE2LWtEWXBGUjBYczNXcV9vLUd6UTZ6Tk4zZi1YVHFCaFlHN21KZE5jaFJIUXY4OHdyV0xST01OWk9pQ0h3bHJ6TDJWTWpmYw?oc=5",
+      "title": "Cyberattacks hit 12 Bangladeshi banks as central bank assesses damage",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakEzN2NsaXM2US1zUTRqMm9ibzB5QXBfekxLTjZnRURmNHZnSm5obFlweGNBdmVMY0FCTFBEVmFBRGlBWUJGNHRmTUFucUNRZ3l6bHZCdVBGTnJaZF9vU242VGQ1OGdnTGw2N0x2YVIzU3lES3dSWW5VSXY1VFBSaUhBTG5HNGRTR1FkdGxLdU5qd01GbE02a0FINC1BZ2Z0Y0VXak1UcDZFQ1o1OS02NdIBtgFBVV95cUxQQUMyRXI0VWJiQW9ieHNpaXh4N0Q5VnZSQjlSZDE2NnlWaE9faDhOZnpPeHl4TklPS0FfdktqeEM0QWNHbDlJbzFCY0E5TkRGY0RURTNBOVNZYjhKaFBiWHEwc1BkV0Yyd21nMmNlalNMczFLSWdsaGFpamRNMWJOa1Z4c0NhQ0xiNGIwMm83VmpXOTdFcURXbWdwcnpiRzlENV8wbnVVR01ELTdCbDhlandqc3lKQQ?oc=5",
+      "source": "Free Press Kashmir",
+      "publishedAt": "2026-12-22T10:24:36+00:00",
+      "summary": "Cyberattacks hit 12 Bangladeshi banks as central bank assesses damage Free Press Kashmir",
+      "coveredBy": [
+        {
+          "source": "Free Press Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakEzN2NsaXM2US1zUTRqMm9ibzB5QXBfekxLTjZnRURmNHZnSm5obFlweGNBdmVMY0FCTFBEVmFBRGlBWUJGNHRmTUFucUNRZ3l6bHZCdVBGTnJaZF9vU242VGQ1OGdnTGw2N0x2YVIzU3lES3dSWW5VSXY1VFBSaUhBTG5HNGRTR1FkdGxLdU5qd01GbE02a0FINC1BZ2Z0Y0VXak1UcDZFQ1o1OS02NdIBtgFBVV95cUxQQUMyRXI0VWJiQW9ieHNpaXh4N0Q5VnZSQjlSZDE2NnlWaE9faDhOZnpPeHl4TklPS0FfdktqeEM0QWNHbDlJbzFCY0E5TkRGY0RURTNBOVNZYjhKaFBiWHEwc1BkV0Yyd21nMmNlalNMczFLSWdsaGFpamRNMWJOa1Z4c0NhQ0xiNGIwMm83VmpXOTdFcURXbWdwcnpiRzlENV8wbnVVR01ELTdCbDhlandqc3lKQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "68f80a18aacf",
+      "sectionId": "finance",
+      "title": "Raiffeisen Bank stock gains on ECB Addiko approval",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGtHMkNXTGI5TU9tdHhQMUpNVDg2dXlnYVNUUW85TVpvOUxYQWJSR0FVS1p3QUNYT3FVZTBzOGxTZjJMTzBZcVJveVQ2YjJHcnFoeGZKdi1KcVRxR2lsZUJ5YVgtdnQyMkJBLUQwMFM0cHgxOGJjTVRKczUtVzRkY1poVlo3dTZScnV4VmZVaE1ZbV9sYzY0OHJwNmktWEkzTVhPNGNIYUg1N3JiTFYxNXV3?oc=5",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T10:07:05+00:00",
+      "summary": "Raiffeisen Bank stock gains on ECB Addiko approval Investing.com",
+      "coveredBy": [
+        {
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGtHMkNXTGI5TU9tdHhQMUpNVDg2dXlnYVNUUW85TVpvOUxYQWJSR0FVS1p3QUNYT3FVZTBzOGxTZjJMTzBZcVJveVQ2YjJHcnFoeGZKdi1KcVRxR2lsZUJ5YVgtdnQyMkJBLUQwMFM0cHgxOGJjTVRKczUtVzRkY1poVlo3dTZScnV4VmZVaE1ZbV9sYzY0OHJwNmktWEkzTVhPNGNIYUg1N3JiTFYxNXV3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "87385c62bd8d",
+      "sectionId": "finance",
+      "title": "Russian central bank official who oversaw launch of regulated cryptocurrency market leaves post",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcUt2X2taUDdCUVY1NTZCamtLWjdlTmQ4SEZMemRjc1VQTVFONkU3bGMyc1BYbDlwanRTWThSMXlJVWFubERyZ2NZNzFxeVJoeTAwaXJqaDUzRFRxYlk1cVJoQ2JDd2owVU5jel9MUldaT0RlV3MtTXB4VXpEM2RmcEZubkFKNFJzWHpIV2dWRVVvNHNQRmxUZ1k0blBnSmZ3Q1hGem40blh3VVdjVzVUbzhMZVBoZnpDZlNMU2tBeHZERlJXYmpJWWdYdWRqY3hHM3g5RW5HN1VOSkdUR295OEtUeFg1VDhmV2ZNd09oWnhmZEw3Uk9nUg?oc=5",
       "source": "TradingView",
-      "publishedAt": "2026-12-22T05:08:00+00:00",
-      "summary": "Indonesia govt, central bank agree on prudent 2027 bond plan TradingView",
+      "publishedAt": "2026-12-22T10:01:12+00:00",
+      "summary": "Russian central bank official who oversaw launch of regulated cryptocurrency market leaves post TradingView",
       "coveredBy": [
         {
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzJtamVwNGlYSzZZY1pKeFJNVlRqOXJTdWpLZDA1UlQ2d3VoWG43X1ZRU0FwTWtSeVlzVk5SU2FuWU95ZzhxajhJd0w4U0RjQ2RVS0lQQnhuSFp5cllwZk4xdmRJYXhYRXphSEF2anlyZlhMVjJWR1dGbXl6OHg0aWE2LWtEWXBGUjBYczNXcV9vLUd6UTZ6Tk4zZi1YVHFCaFlHN21KZE5jaFJIUXY4OHdyV0xST01OWk9pQ0h3bHJ6TDJWTWpmYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcUt2X2taUDdCUVY1NTZCamtLWjdlTmQ4SEZMemRjc1VQTVFONkU3bGMyc1BYbDlwanRTWThSMXlJVWFubERyZ2NZNzFxeVJoeTAwaXJqaDUzRFRxYlk1cVJoQ2JDd2owVU5jel9MUldaT0RlV3MtTXB4VXpEM2RmcEZubkFKNFJzWHpIV2dWRVVvNHNQRmxUZ1k0blBnSmZ3Q1hGem40blh3VVdjVzVUbzhMZVBoZnpDZlNMU2tBeHZERlJXYmpJWWdYdWRqY3hHM3g5RW5HN1VOSkdUR295OEtUeFg1VDhmV2ZNd09oWnhmZEw3Uk9nUg?oc=5"
         }
       ]
     },
     {
-      "id": "91beb7a20380",
+      "id": "d8f67975dc4a",
       "sectionId": "finance",
-      "title": "Supreme Court rules TRG share purchase unlawful",
-      "url": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-22T03:50:39+00:00",
-      "summary": "ISLAMABAD: The Sup­­reme Court on Monday ruled that the acquisition of shares in TRG Pakistan Limited (TRGP) by Greentree Holdings Limited (GTH), funded entirely by Resource Group International Limited (TRGI), violated Section 86(2) of the Companies Act, 2017. The section bars a public company, or a private company that is a subsidiary of a public company, from providing direct or indirect financial assistance for the purchase or subscription of shares in the company or its holding company.",
+      "title": "Why is Raiffeisen Bank International stock rallying today?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVV5aDF2cVlKUlVtSy1YaHFSM1UtLTA1a3ZfQUwwekJ4WHhFdDZwTU5sTVoydlBkbTU1R01YU3RlSUFEdFJpd3YxOXlxbWhJR0JxYjhQUWYwLUxPYWxtTUtIQ2lnNkQ0MlZ4S0VYc0lEdWZYVHFWMkFkT0xqZGl2bWJROEVCVGpIa0ZQRi1VeXNYSWZpb1ItN3MxVzBXcXZHMXJYNUxyVnVLcEJEQjRxYUhweUR1dHNDbm53?oc=5",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T09:56:34+00:00",
+      "summary": "Why is Raiffeisen Bank International stock rallying today? Investing.com",
       "coveredBy": [
         {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful"
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVV5aDF2cVlKUlVtSy1YaHFSM1UtLTA1a3ZfQUwwekJ4WHhFdDZwTU5sTVoydlBkbTU1R01YU3RlSUFEdFJpd3YxOXlxbWhJR0JxYjhQUWYwLUxPYWxtTUtIQ2lnNkQ0MlZ4S0VYc0lEdWZYVHFWMkFkT0xqZGl2bWJROEVCVGpIa0ZQRi1VeXNYSWZpb1ItN3MxVzBXcXZHMXJYNUxyVnVLcEJEQjRxYUhweUR1dHNDbm53?oc=5"
         }
       ]
     },
     {
-      "id": "8a6bc92a3fe5",
-      "sectionId": "finance",
-      "title": "Perishables, LPG stranded on both sides of Pak-Iran border after closure of Ramdan, Taftan crossings",
-      "url": "https://www.dawn.com/news/2052986/perishables-lpg-stranded-on-both-sides-of-pak-iran-border-after-closure-of-ramdan-taftan-crossings",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-22T03:40:40+00:00",
-      "summary": "Importers and exporters fear significant financial losses and spoilage of food items. Your Name * Recipient Email * Send Email Cancel 0 File photo shows Iranian cargo trucks crossing into the Pakistan-Iran border at Taftan, Balochistan.",
+      "id": "4749d6b354dd",
+      "sectionId": "innovations",
+      "title": "Prime Minister: The science and technology sector must aim to create breakthrough and substantive changes. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQThmbk0zWDY3cXljdkQxbUhIcWNCUVZtUnB1UnY4NzlWbkc1RGx2ODMyUGNGZW1BVHdJcGk5UUUyd3dKNnR6SUY0Y1Nid3BIWC1FNzdNWFZSY2Z5M0xtS1d1Y0cweHdrRHpncWlobnBFX0tSU2M2Mm5jM2tJVmZ6eGRaWmVsbTN5SjlZMHVRZER1RzV5OHpSaUtubnBqVXFBaF9pbzBOOVI4TUNhZGVHTw?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-22T10:33:17+00:00",
+      "summary": "Prime Minister: The science and technology sector must aim to create breakthrough and substantive changes. Vietnam.vn",
       "coveredBy": [
         {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052986/perishables-lpg-stranded-on-both-sides-of-pak-iran-border-after-closure-of-ramdan-taftan-crossings"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQThmbk0zWDY3cXljdkQxbUhIcWNCUVZtUnB1UnY4NzlWbkc1RGx2ODMyUGNGZW1BVHdJcGk5UUUyd3dKNnR6SUY0Y1Nid3BIWC1FNzdNWFZSY2Z5M0xtS1d1Y0cweHdrRHpncWlobnBFX0tSU2M2Mm5jM2tJVmZ6eGRaWmVsbTN5SjlZMHVRZER1RzV5OHpSaUtubnBqVXFBaF9pbzBOOVI4TUNhZGVHTw?oc=5"
         }
       ]
     },
     {
-      "id": "dc4087dc3812",
-      "sectionId": "finance",
-      "title": "Pakistan proposes Karachi-Malé direct shipping",
-      "url": "https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping",
-      "source": "Dawn Business",
-      "publishedAt": "2026-12-22T03:34:21+00:00",
-      "summary": "Pakistan aims to lift bilateral trade to $200m in two years. Your Name * Recipient Email * Send Email Cancel 0 Photograph of the deepwater container terminal in Keamari, Karachi. — Karachi Port Trust/File Listen to article 1x 1.2x 1.5x comments Join our Whatsapp Channel ISLAMABAD: Pakis­tan has proposed launching a direct shipping service between Karachi and Malé to strengthen maritime connectivity and increase bilateral trade with the Maldives to $200 million within two years.",
+      "id": "79ee6115b7f0",
+      "sectionId": "innovations",
+      "title": "The government strongly supports a breakthrough mechanism for financing science and technology. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmUxbkFDNmx0ZnhQYlVUY2s2QkYwdjJnY3I0WC1KNWFoRUMzZlV1YzBBb1U1WFczTUlQNlhGMFZkaWJPWEVtRFh3eENvc0dNeVQwNFRoVXViLVZGTC0tWkVOUFhBX1ZsaGRTU0F1V0Q3MU5zbk9COGNsZWtlNGR1U3FZd2pXeVE5a2huZnh3Tmc0MFpOQXBsMXhzRUtPRWRpSHlV?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-22T10:20:05+00:00",
+      "summary": "The government strongly supports a breakthrough mechanism for financing science and technology. Vietnam.vn",
       "coveredBy": [
         {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmUxbkFDNmx0ZnhQYlVUY2s2QkYwdjJnY3I0WC1KNWFoRUMzZlV1YzBBb1U1WFczTUlQNlhGMFZkaWJPWEVtRFh3eENvc0dNeVQwNFRoVXViLVZGTC0tWkVOUFhBX1ZsaGRTU0F1V0Q3MU5zbk9COGNsZWtlNGR1U3FZd2pXeVE5a2huZnh3Tmc0MFpOQXBsMXhzRUtPRWRpSHlV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "df4d553daba2",
+      "sectionId": "innovations",
+      "title": "Two years of implementing Resolution 57: From institutional breakthroughs to mastering strategic technologies. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHpyX3haeElDYjJIMkNpbHhSMHdZN0ktZWZSUUU2eFN5My1vY052RWNpbzVBanhoUVpSNDNRRjlETWFQRjFTQ3JfYko3U0RpUmdVWWV3aEt0aGR3LXFIdjV3S1lJWUwxcEpfcGE1aFptUGItX2NhckJ5NkVZMlk3ZVNBTW9aV3ZLc0hIU0ZHLW9NLTBxcUtGTUhpZHQ0czhVYU9zZkFaV0JmMms?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-22T08:32:43+00:00",
+      "summary": "Two years of implementing Resolution 57: From institutional breakthroughs to mastering strategic technologies. Vietnam.vn",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHpyX3haeElDYjJIMkNpbHhSMHdZN0ktZWZSUUU2eFN5My1vY052RWNpbzVBanhoUVpSNDNRRjlETWFQRjFTQ3JfYko3U0RpUmdVWWV3aEt0aGR3LXFIdjV3S1lJWUwxcEpfcGE1aFptUGItX2NhckJ5NkVZMlk3ZVNBTW9aV3ZLc0hIU0ZHLW9NLTBxcUtGTUhpZHQ0czhVYU9zZkFaV0JmMms?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "68bd7a74c3a1",
+      "sectionId": "innovations",
+      "title": "Dan Phuong commune is determined to achieve a breakthrough in 2027 with a spirit of discipline, responsibility, innovation, and creativity. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2M0eENIVTJBckhzc3czUEppX1g5QThJWDZSZU92Zk5uTzBpMkY4RzllZnc5RF9naUZpRlJqWjIxUkQ3U1hyX3BneW41RWxuOE5rUk51YXU3eklzaHFJUmp0UGpfR1EtMTFhaVNVRzVZNVpoUmJPYnJKRlBudVVpMDhmUi1hejVpU25HMVpGeGJMZnNFZl9FV0szUEdqX3BCMVRRcXMydUhGSmxYWDFtZ1VqeU80RHZWRGc?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-22T07:12:25+00:00",
+      "summary": "Dan Phuong commune is determined to achieve a breakthrough in 2027 with a spirit of discipline, responsibility, innovation, and creativity. Vietnam.vn",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2M0eENIVTJBckhzc3czUEppX1g5QThJWDZSZU92Zk5uTzBpMkY4RzllZnc5RF9naUZpRlJqWjIxUkQ3U1hyX3BneW41RWxuOE5rUk51YXU3eklzaHFJUmp0UGpfR1EtMTFhaVNVRzVZNVpoUmJPYnJKRlBudVVpMDhmUi1hejVpU25HMVpGeGJMZnNFZl9FV0szUEdqX3BCMVRRcXMydUhGSmxYWDFtZ1VqeU80RHZWRGc?oc=5"
         }
       ]
     },
@@ -835,167 +887,107 @@
       ]
     },
     {
-      "id": "f1a78c135448",
+      "id": "022a15a05bd1",
       "sectionId": "innovations",
-      "title": "Industry-First Breakthrough: China Mobile Unveils Lingtao TAO-0.5 Embodied Foundational Model, Redefining Home Service Robot Capability Boundaries - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3NDlVdFRfNlRVazhRUm0ycE52WkRnanN1WHhRN0xYTU1Hai1vSVVDbFR1dUdEMVprY09tam9YMWx4Z3hhc09WNnJsb3hFVUwtbEFr?oc=5",
+      "title": "BSV to market ImmunoACT’s blood cancer CAR-T in Philippines - ETPharma",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5",
       "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-22T03:43:22+00:00",
-      "summary": "Industry-First Breakthrough: China Mobile Unveils Lingtao TAO-0.5 Embodied Foundational Model, Redefining Home Service Robot Capability Boundaries 36Kr",
+      "publishedAt": "2026-12-22T03:35:59+00:00",
+      "summary": "BSV to market ImmunoACT’s blood cancer CAR-T in Philippines ETPharma",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3NDlVdFRfNlRVazhRUm0ycE52WkRnanN1WHhRN0xYTU1Hai1vSVVDbFR1dUdEMVprY09tam9YMWx4Z3hhc09WNnJsb3hFVUwtbEFr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5"
         }
       ]
     },
     {
-      "id": "12fc5f7130a5",
-      "sectionId": "innovations",
-      "title": "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes - Startup Daily",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXNFWjFzZDk4Rl9vWkM2ejFZeFhhTnppVjRJUkVIRmw4cG9xZDlXYWljWUREdjVMbWs4WThHd21YT3dRRWM3ZlM1R1M0MV9Cdks1eDRaZDBfQjJoM3ZoaWpJM1NHNG1VZnpsMEg2QVkwX0ozOGFSRmRGQTNaOEM3RjJEd2xWRGRBTkJUU0xJcS13Xy1ZcjJDaWpTRGx5b1IyRFpVYzNkVWpFTXFvQWdpRk1NWjQ2T1E?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-22T02:41:54+00:00",
-      "summary": "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes Startup Daily",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXNFWjFzZDk4Rl9vWkM2ejFZeFhhTnppVjRJUkVIRmw4cG9xZDlXYWljWUREdjVMbWs4WThHd21YT3dRRWM3ZlM1R1M0MV9Cdks1eDRaZDBfQjJoM3ZoaWpJM1NHNG1VZnpsMEg2QVkwX0ozOGFSRmRGQTNaOEM3RjJEd2xWRGRBTkJUU0xJcS13Xy1ZcjJDaWpTRGx5b1IyRFpVYzNkVWpFTXFvQWdpRk1NWjQ2T1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3bd474a73ced",
-      "sectionId": "innovations",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-21T22:11:56+00:00",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools. With the extension activated, AI search summaries and answers are automatically filtered out of your search results. The extension can’t filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
-        }
-      ]
-    },
-    {
-      "id": "b752f99de3fb",
-      "sectionId": "innovations",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-21T21:44:38+00:00",
-      "summary": "Developers are turning free data export into shareable cards. Om Lahore from Mumbai, India, created “ Yearbib ,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahore said that he’s not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
-        }
-      ]
-    },
-    {
-      "id": "f831ad08d232",
-      "sectionId": "innovations",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-21T21:31:05+00:00",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole. The negative reviews aren’t entirely wrong. There are certainly many legitimate criticisms of this latest MCU offering: It’s messy and overstuffed, and lots of once-major characters are shortchanged to fit into the 180-minute run time. You could tell by the trailers alone —vague on plot, mostly just cameos of our favorite superheroes doing superhero things—that this was going to be an issue.",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
-        }
-      ]
-    },
-    {
-      "id": "dd5506ebc173",
+      "id": "f9f6d725c7a0",
       "sectionId": "ideas",
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T06:05:14+00:00",
-      "summary": "SA Safety & Policy 4 members Created Sep 2026 Join Not cool Claude, I'm just trying to audit the security of my own website @ian ✦ 30m edited Insightful Taught you something or changed your mind 0 Well-sourced Backed by good evidence 0 Useful Something you can act on 0 Overhyped More noise than substance 0 Unsettling Will keep you up at night 0 Debatable A fair case can be made on both sides 0 Funny Made you laugh 0 Share Notify me about new comments Report Top Hot New Top Best Controversial...",
+      "publishedAt": "2026-12-22T10:27:33+00:00",
+      "summary": "A little Christmas gift for y’all. Inboxctl ( repository ) is now open source! ⁠ mostly, check the license ;) ⁠ . I’ve decided to stop selling it. Or, more accurately, to stop trying to sell it . Tested and working on macOS. Should work just fine on Linux too, though I never got around to building a release for it.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+          "url": "https://xlii.space/eng/little-gift-inboxctl/"
         }
       ]
     },
     {
-      "id": "92c7be73ebce",
+      "id": "f833cc993a14",
       "sectionId": "ideas",
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "url": "https://jason.today/radiance-sweeping-post",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T04:53:09+00:00",
-      "summary": "I've been working on a novel approach to 2D global illumination. This work is inspired by and likely wouldn't have happened without my learning about and working with Holographic Radiance Cascades . Looks like WebGPU isn't available. This demo uses compute shaders, so it needs WebGPU. You can check out this explainer written in WebGL.",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://jason.today/radiance-sweeping-post"
-        }
-      ]
-    },
-    {
-      "id": "f7bd58c61d55",
-      "sectionId": "ideas",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T03:39:25+00:00",
-      "summary": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. - day50-dev/unrefuse You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://github.com/day50-dev/unrefuse"
-        }
-      ]
-    },
-    {
-      "id": "2c68ccfa0924",
-      "sectionId": "ideas",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T02:25:42+00:00",
+      "publishedAt": "2026-12-22T09:36:14+00:00",
       "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://news.ycombinator.com/item?id=51000903"
+          "url": "https://news.ycombinator.com/item?id=51004044"
         }
       ]
     },
     {
-      "id": "a9abaaa2b1a4",
+      "id": "d471b5506a84",
       "sectionId": "ideas",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T02:18:16+00:00",
-      "summary": "DeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market I use AI for coding and research. I'm sometimes a bit of a penny-pincher, so I want to get the most value for my dollar. One of my pet projects is tracking AI inference cost , particularly AI subscriptions.",
+      "title": "2026: The Lessons We Learned About the Future of Work - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTV91d3kwYU9zYTFFQWNndldIUjVqNTFSbnhEVDdWTGh6VnhkeEhZZDBBQnFWTEZBOGRQbVJOVEtPZWZrTmpRdlo1SWgxUEFxMG9IX2w4UWdKMVlmbUhETU5uenREbUFDYlBYZUtHY09icFhxNmE5aXFFRjhONTZIZHdQRWFENzBXLVJXb05kZmZMbi1iN05yN2tSaGU5Yl8tNnNBQjBNekdXWFNRdW5EakpTY001SUlQSVJTOXhEVUpfTWp0aTdTYzRacWxCWHduSXBZVG9PLV90WWd4WWJvUTBCVThjTDluM1RwQmRlaVdjaHowUUxwbE5SWll5WUVxWk8zWTN4czUxVzJQVGVfTXdKVnVvOVdaY25Vc1dJWWk2RVlzZHFDbA?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-22T07:46:04+00:00",
+      "summary": "2026: The Lessons We Learned About the Future of Work www.marketscreener.com",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTV91d3kwYU9zYTFFQWNndldIUjVqNTFSbnhEVDdWTGh6VnhkeEhZZDBBQnFWTEZBOGRQbVJOVEtPZWZrTmpRdlo1SWgxUEFxMG9IX2w4UWdKMVlmbUhETU5uenREbUFDYlBYZUtHY09icFhxNmE5aXFFRjhONTZIZHdQRWFENzBXLVJXb05kZmZMbi1iN05yN2tSaGU5Yl8tNnNBQjBNekdXWFNRdW5EakpTY001SUlQSVJTOXhEVUpfTWp0aTdTYzRacWxCWHduSXBZVG9PLV90WWd4WWJvUTBCVThjTDluM1RwQmRlaVdjaHowUUxwbE5SWll5WUVxWk8zWTN4czUxVzJQVGVfTXdKVnVvOVdaY25Vc1dJWWk2RVlzZHFDbA?oc=5"
         }
       ]
     },
     {
-      "id": "f6160eece092",
+      "id": "e69b4ccf607c",
       "sectionId": "ideas",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-22T02:10:43+00:00",
-      "summary": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks. Scroll to explore Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work Since the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use. Today, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency.",
+      "publishedAt": "2026-12-22T07:36:41+00:00",
+      "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
+        }
+      ]
+    },
+    {
+      "id": "ae216f919a2c",
+      "sectionId": "ideas",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-22T07:34:38+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://news.ycombinator.com/item?id=51002983"
+        }
+      ]
+    },
+    {
+      "id": "a8047c3d0ddc",
+      "sectionId": "ideas",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2026-12-22T07:21:28+00:00",
+      "summary": "Comments",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://news.ycombinator.com/item?id=51002896"
         }
       ]
     }
