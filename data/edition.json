@@ -1,42 +1,42 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-29T06:00:58.036101+05:00",
+  "generatedAt": "2026-12-29T18:00:53.476606+05:00",
   "dateLabel": "Tuesday, December 29, 2026",
-  "timeLabel": "06:00 AM PKT",
-  "editionPeriod": "Morning Edition",
+  "timeLabel": "06:00 PM PKT",
+  "editionPeriod": "Evening Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Trump will not sign China AI chip bill but will let it become law",
-      "detail": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, ",
-      "storyId": "b519cc3de06b"
+      "headline": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "detail": "Oil prices rise as Hormuz tanker attacks revive supply concerns Reuters See more headlines and perspectives on Google News",
+      "storyId": "e941c356d333"
     },
     {
       "tag": "World",
-      "headline": "Why did the US attack Cuba?",
-      "detail": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now. The US launched a military attack on Cuba’s capital after tightening the blockade and creating a fuel crisis. Al Jazeera’s Hala Al Shami explains why US P",
-      "storyId": "fd9c1d76c47d"
+      "headline": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "detail": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere. While US forces did indeed strike military sites in Havana, Cuba , earl",
+      "storyId": "a66f1c3a294c"
     },
     {
       "tag": "AI & Tech",
-      "headline": "I’m ready to hand my inbox over to AI",
-      "detail": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor",
-      "storyId": "a9bfa16b292d"
+      "headline": "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open",
+      "detail": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
+      "storyId": "aa0cdce63340"
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Govt to Announce Rs. 7 Per Unit Electricity Tariff Cut for Industries Today",
-      "detail": "Prime Minister Shehbaz Sharif is set to announce a Rs. 7 per unit reduction in electricity tariffs for Pakistan’s industrial sector today, according to Sources said the federal government plans to cut the average industr",
-      "storyId": "60e9d4275a32"
+      "headline": "PDMA Issues Flood Advisory for River Chenab",
+      "detail": "The Punjab Provincial Disaster Management Authority (PDMA) has issued a flood advisory for the River Chenab, directing district administrations to remain The PDMA has directed the Faisalabad commissioner and deputy commi",
+      "storyId": "b4d0c666435b"
     }
   ],
   "spotlight": {
-    "storyId": "60e9d4275a32",
-    "title": "Govt to Announce Rs. 7 Per Unit Electricity Tariff Cut for Industries Today",
-    "whatItIs": "Prime Minister Shehbaz Sharif is set to announce a Rs. 7 per unit reduction in electricity tariffs for Pakistan’s industrial sector today, according to Sources said the federal government plans to cut the average industrial power rate by 2.5 cents per unit, br",
+    "storyId": "b4d0c666435b",
+    "title": "PDMA Issues Flood Advisory for River Chenab",
+    "whatItIs": "The Punjab Provincial Disaster Management Authority (PDMA) has issued a flood advisory for the River Chenab, directing district administrations to remain The PDMA has directed the Faisalabad commissioner and deputy commissioners of Chiniot and Jhang to remain ",
     "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/",
+    "url": "https://propakistani.pk/2026/12/29/pdma-issues-flood-advisory-for-river-chenab/",
     "source": "ProPakistani"
   },
   "sections": [
@@ -66,14 +66,14 @@
       "group": "main",
       "label": "Science, Health & Climate",
       "description": "Major scientific discoveries, health & energy",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
       "group": "beat",
       "label": "AI & Agents",
       "description": "Frontier models, AI tools, research & real-world impact",
-      "count": 2
+      "count": 7
     },
     {
       "id": "startups",
@@ -106,141 +106,141 @@
   ],
   "stories": [
     {
-      "id": "b519cc3de06b",
+      "id": "e941c356d333",
       "sectionId": "pakistan",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-28T16:41:14+00:00",
-      "summary": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology.",
+      "publishedAt": "2026-12-29T11:55:33+00:00",
+      "summary": "Oil prices rise as Hormuz tanker attacks revive supply concerns Reuters See more headlines and perspectives on Google News",
       "coveredBy": [
         {
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
         },
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054339/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law"
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2647960/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
         }
       ]
     },
     {
-      "id": "4a1220c99bf6",
+      "id": "80902741a766",
       "sectionId": "pakistan",
-      "title": "Macron and UN say US strikes on Cuba violated international law",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-28T23:25:26+00:00",
-      "summary": "Macron and UN say US strikes on Cuba violated international law BBC Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times 'It's bombs, not thunder': Cubans at home and abroad react to US attack BBC Why has the US attacked Cuba, and what might happen next? The Guardian Trump Says U.S. ‘Not Looking’ to Strike Cuba Again WSJ",
-      "coveredBy": [
-        {
-          "source": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6ca358eef3e4",
-      "sectionId": "pakistan",
-      "title": "Bangladesh blocks its former authoritarian leader Sheikh Hasina from entry",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLS1EbFNCbU41eFhwaFEzUnNoOFpxSE5NUzdHeC12dUZfdHhFaVUyNTdtWmhoVzczNVRDU3o4b1pIdWU3NExmRnFjemhSUEszUnRfcV83NVhqM1ROanlqeTM2QW9SVTllcE11U1JBc2s1NGxSc3d6NjB1dkVkLUVoTUlEc2JfeGx0LTRXMDc5S0RkeU9taGE4cUR4WXZfRTVMOTZVaUQyeDF3d05KZ3pTSk44VEE0X0hKMGdj?oc=5",
-      "source": "NPR",
-      "publishedAt": "2026-12-28T22:51:48+00:00",
-      "summary": "Bangladesh blocks its former authoritarian leader Sheikh Hasina from entry NPR Ousted Bangladeshi PM Sheikh Hasina says she has been denied entry after two years in exile BBC Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence CNN Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh The Guardian EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says Reuters",
-      "coveredBy": [
-        {
-          "source": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLS1EbFNCbU41eFhwaFEzUnNoOFpxSE5NUzdHeC12dUZfdHhFaVUyNTdtWmhoVzczNVRDU3o4b1pIdWU3NExmRnFjemhSUEszUnRfcV83NVhqM1ROanlqeTM2QW9SVTllcE11U1JBc2s1NGxSc3d6NjB1dkVkLUVoTUlEc2JfeGx0LTRXMDc5S0RkeU9taGE4cUR4WXZfRTVMOTZVaUQyeDF3d05KZ3pTSk44VEE0X0hKMGdj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ee413f207e63",
-      "sectionId": "pakistan",
-      "title": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnZ2bGxpcURKNE54b1dhNGpmQXlFamtjM180NFdPcnRUQ3V1YXZCMUhad3lfcWlNQlZXM3FzVDdHUU81OUVQMGZzTjNkei1DNUlISi1mdHU4bGtHcHhnNGZIbVBtQnljNUxiSFpnRnlKeEFjWXlJci00SU1FeEpPVGhsSi1nYXJfN1ZIVWs5UlNwZlZ6UEVmRFZwcEY?oc=5",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-28T22:08:00+00:00",
-      "summary": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength Nasdaq Brent futures edge lower as hopes of US-Iran talks offset tanker attacks Business Recorder Oil slips as global surplus fears outweigh renewed Middle East tensions Investing.com WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade FXStreet Oil edges lower on US-Iran talks hopes, Brent holds near $91 Mettis Global",
-      "coveredBy": [
-        {
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnZ2bGxpcURKNE54b1dhNGpmQXlFamtjM180NFdPcnRUQ3V1YXZCMUhad3lfcWlNQlZXM3FzVDdHUU81OUVQMGZzTjNkei1DNUlISi1mdHU4bGtHcHhnNGZIbVBtQnljNUxiSFpnRnlKeEFjWXlJci00SU1FeEpPVGhsSi1nYXJfN1ZIVWs5UlNwZlZ6UEVmRFZwcEY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c4e57012cde7",
-      "sectionId": "pakistan",
-      "title": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
-      "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
+      "title": "‘Staged event’: Bangladesh summons Indian envoy over possible role in Sheikh Hasina’s return bid",
+      "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-summons-indian-envoy-over-possible-role-in-sheikh-hasinas-return-bid",
       "source": "Dawn",
-      "publishedAt": "2026-12-28T20:02:51+00:00",
-      "summary": "The Committee to Protect Journalists (CPJ) on Monday called on Pakistani authorities to reverse their decision to close Al Jazeera’s Islamabad bureau and restore access to its television stream and website. Last week, it emerged that the government had withdrawn permission for Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements.",
+      "publishedAt": "2026-12-29T12:59:15+00:00",
+      "summary": "Bangladesh on Tuesday summoned the Indian envoy in Dhaka to seek an explanation for ousted Prime Minister Sheikh Hasina’s “staged” attempt to return through the land border, demanding assurances that such incidents would not recur. Hasina, who fled to India after her government was toppled following a student-led uprising in 2024, has been convicted of crimes against humanity by a Bangladeshi tribunal and faces a death sentence .",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau"
+          "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-summons-indian-envoy-over-possible-role-in-sheikh-hasinas-return-bid"
         }
       ]
     },
     {
-      "id": "f6003963a45d",
+      "id": "68d014bb7543",
       "sectionId": "pakistan",
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Y5cTRINGtYZTd0ZHBYN1BtNEZBM0tBUzBreEduMkZaMi01WlpLbjZ3SHhNWkYwRERXMTJ0dWVtUERBbTU1U21nQzV2ODg0aVVlemM4LUUzSkJ2WGJpdEd5WTlwcU1PR0lRcnpORGtDWmxnU29CR3Fnd1F3NUhGWUZsVFRUZk9PMTEyclg1dGlSY2J0T18xckJhR3lSQWhzNG1HaVVIa2d6RTFYcEZJ?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-28T19:53:00+00:00",
-      "summary": "Poundstretcher nears administration, putting thousands of jobs at risk The Guardian Poundstretcher nears collapse as 3,000 jobs hang in balance The News International Job loss fears as chain with more than 30 Scottish stores set to enter administration ScottishNews.com Poundstretcher administration fears spark worry for future of Moray and Highland shops Northern Scot Threat to Wick Poundstretcher as chain nears collapse – what next for town’s Post Office? John O'Groat Journal",
+      "title": "Govt announces power relief package for industries across Pakistan",
+      "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-across-pakistan",
+      "source": "Dawn",
+      "publishedAt": "2026-12-29T12:44:46+00:00",
+      "summary": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.",
       "coveredBy": [
         {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Y5cTRINGtYZTd0ZHBYN1BtNEZBM0tBUzBreEduMkZaMi01WlpLbjZ3SHhNWkYwRERXMTJ0dWVtUERBbTU1U21nQzV2ODg0aVVlemM4LUUzSkJ2WGJpdEd5WTlwcU1PR0lRcnpORGtDWmxnU29CR3Fnd1F3NUhGWUZsVFRUZk9PMTEyclg1dGlSY2J0T18xckJhR3lSQWhzNG1HaVVIa2d6RTFYcEZJ?oc=5"
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-across-pakistan"
         }
       ]
     },
     {
-      "id": "ae892002723b",
+      "id": "4dbf3bd57d49",
       "sectionId": "pakistan",
-      "title": "New study reveals masses of both stars in HD 70510",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PX3VfbkZTVkhtZ0U0TDZRLUZYY0FEeDVSaXllcUktTjR2Nld5bUpxZkN3cENmNWhja3dPYlJXRTRaOVVCSklERTZxbGpiU09JX2hXbTJLdFhVRzQ5Y2Vsa19fWnZ2SHQ2NVE?oc=5",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:40:01+00:00",
-      "summary": "New study reveals masses of both stars in HD 70510 Phys.org",
+      "title": "Turkiye to sell Bangladesh 6 attack helicopters",
+      "url": "https://www.dawn.com/news/2054568/turkiye-to-sell-bangladesh-6-attack-helicopters",
+      "source": "Dawn",
+      "publishedAt": "2026-12-29T12:35:40+00:00",
+      "summary": "Turkiye has signed a contract with Bangladesh to supply six T129 ATAK helicopters to its air force, Turkish Aerospace Industries (TUSAS) announced on Tuesday. “ATAK’s next destination: Bangladesh!” TUSAS said on X, calling the deal a “new chapter in defence industry cooperation between our two nations”. ATAK’s next destination: Bangladesh!",
       "coveredBy": [
         {
-          "source": "Phys.org",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PX3VfbkZTVkhtZ0U0TDZRLUZYY0FEeDVSaXllcUktTjR2Nld5bUpxZkN3cENmNWhja3dPYlJXRTRaOVVCSklERTZxbGpiU09JX2hXbTJLdFhVRzQ5Y2Vsa19fWnZ2SHQ2NVE?oc=5"
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054568/turkiye-to-sell-bangladesh-6-attack-helicopters"
         }
       ]
     },
     {
-      "id": "2a8d628e6e4c",
+      "id": "e9faa6cecc33",
       "sectionId": "pakistan",
-      "title": "DPM wishes Muazam Ali success in new assignment in India",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPallrT1V5NVEyOGh4UzZUWmhCeEZCcWg5M0JkRDNza0FTekU1cVp2ZmVQd0FuMFZlWUc0TG5NVFJoX1E0TmNvUTlXVEhyNnlmajVuRnhGQWZrSk1lbVJYYm9RbU9Od09zN2U5M3gyZ2hJYThXY0NjRkRkTGlELUJPc09hVWp2Z3k3Vnd5dWZGS3plcUVwaGtZ?oc=5",
-      "source": "RADIO PAKISTAN",
-      "publishedAt": "2026-12-28T19:27:30+00:00",
-      "summary": "DPM wishes Muazam Ali success in new assignment in India RADIO PAKISTAN DPM lauds CDA-designate to India for his services as DHM Riyadh, bids him success The Nation (Pakistan ) Pakistan’s Chargé d'Affaires-designate to India, Mr. Muazam Ali, calling on the Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar, at the Ministry of Foreign Affairs.",
+      "title": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz",
+      "url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
+      "source": "Dawn",
+      "publishedAt": "2026-12-29T11:54:13+00:00",
+      "summary": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif. He made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana.",
       "coveredBy": [
         {
-          "source": "RADIO PAKISTAN",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPallrT1V5NVEyOGh4UzZUWmhCeEZCcWg5M0JkRDNza0FTekU1cVp2ZmVQd0FuMFZlWUc0TG5NVFJoX1E0TmNvUTlXVEhyNnlmajVuRnhGQWZrSk1lbVJYYm9RbU9Od09zN2U5M3gyZ2hJYThXY0NjRkRkTGlELUJPc09hVWp2Z3k3Vnd5dWZGS3plcUVwaGtZ?oc=5"
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz"
         }
       ]
     },
     {
-      "id": "fd9c1d76c47d",
+      "id": "acf665251043",
+      "sectionId": "pakistan",
+      "title": "Top US diplomat Rubio a central figure in Cuba strikes",
+      "url": "https://www.dawn.com/news/2054561/top-us-diplomat-rubio-a-central-figure-in-cuba-strikes",
+      "source": "Dawn",
+      "publishedAt": "2026-12-29T11:37:21+00:00",
+      "summary": "As US President Donald Trump addressed reporters on Monday after overnight strikes in Cuba , all eyes were also on a key architect of his policy towards the communist-ruled island: his top diplomat, Marco Rubio. For Rubio, born in Miami to Cuban parents who left their homeland, the country is a deeply personal matter and longstanding professional issue, analysts told AFP .",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054561/top-us-diplomat-rubio-a-central-figure-in-cuba-strikes"
+        }
+      ]
+    },
+    {
+      "id": "95ab64309575",
+      "sectionId": "pakistan",
+      "title": "Shaukat Khanum hospital inaugurated in Karachi",
+      "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+      "source": "Dawn",
+      "publishedAt": "2026-12-29T11:17:53+00:00",
+      "summary": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. The hospital was inaugurated by a young cancer survivor at a ceremony held in Karachi’s DHA City, where the facility is located. An empty chair, presumably for Imran, who is currently in jail, was present on the stage.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi"
+        }
+      ]
+    },
+    {
+      "id": "8df00e1f881d",
+      "sectionId": "pakistan",
+      "title": "Abbottabad administration inspects Lora Bazaar for price control, cleanliness",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUpEYmJkUU1uSEE2UHJCLUpBUGdXaFVpV21mbmNlR21JOGZud0Y4ZTM0S2lOeUJEdmRKMFBTb0FXZjBLN3l6M0ljYThNQ09aYUs1YTJ1M2lwM2lKWnQ5VWZMMDZCVUIwVklTUDlaQUlZTUo5dzlBQ2NEeFdBWk80a1RmVDJGNmNlMXN2TW5XT0VKN1FnU085ME41X1VBYmc3TFNja2VKT1RWV3BZWEtZ?oc=5",
+      "source": "The Nation (Pakistan )",
+      "publishedAt": "2026-12-29T11:13:55+00:00",
+      "summary": "Abbottabad administration inspects Lora Bazaar for price control, cleanliness The Nation (Pakistan )",
+      "coveredBy": [
+        {
+          "source": "The Nation (Pakistan )",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUpEYmJkUU1uSEE2UHJCLUpBUGdXaFVpV21mbmNlR21JOGZud0Y4ZTM0S2lOeUJEdmRKMFBTb0FXZjBLN3l6M0ljYThNQ09aYUs1YTJ1M2lwM2lKWnQ5VWZMMDZCVUIwVklTUDlaQUlZTUo5dzlBQ2NEeFdBWk80a1RmVDJGNmNlMXN2TW5XT0VKN1FnU085ME41X1VBYmc3TFNja2VKT1RWV3BZWEtZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a66f1c3a294c",
       "sectionId": "world",
-      "title": "Why did the US attack Cuba?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T00:09:28+00:00",
-      "summary": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now. The US launched a military attack on Cuba’s capital after tightening the blockade and creating a fuel crisis. Al Jazeera’s Hala Al Shami explains why US President Donald Trump attacked now.",
+      "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-29T11:51:00+00:00",
+      "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere. While US forces did indeed strike military sites in Havana, Cuba , early on Monday, social media is full of old videos misleadingly presented as footage of the attack. It's a familiar pattern in times of crises, wars and conflicts. DW Fact check breaks down some of the trending fake videos and traces them to their original contexts.",
       "coveredBy": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+          "source": "DW World",
+          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
         },
         {
           "source": "BBC World",
@@ -249,197 +249,197 @@
       ]
     },
     {
-      "id": "0b04e05a2123",
+      "id": "fe6f4aac646d",
       "sectionId": "world",
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "title": "What ties does Cuba have to Russia and China, and could they act?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T00:18:06+00:00",
-      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. Trump blames Cuba for funding Black Lives Matter protests",
+      "publishedAt": "2026-12-29T12:46:45+00:00",
+      "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally. x whatsapp-stroke copylink google Add Al Jazeera on Google info People wave Cuban flags and hold portraits of Cuban President Miguel Diaz-Canel and late Cuban leader Fidel Castro after a rally at Anti-Imperialist Square, in front of the US Embassy in Havana, on December 28, 2026 [Yamil Lage/AFP] By Ahmad Elmouniery Published On 29 Dec 2026 29 Dec 2026 The United Nations...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "e028ddf6a700",
+      "id": "ea5dd4e2e520",
       "sectionId": "world",
-      "title": "Morocco’s Israel ties face public opposition over Gaza war",
-      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "title": "Hasina's failed return poses a dilemma for India",
+      "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-29T12:24:00+00:00",
+      "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties. Hasina had fled to India after her government was toppled following a deadly student-led uprising in 2024. A Bangladeshi tribunal sentenced her to death in absentia in November 2025 for crimes against humanity, charges she denies.",
+      "coveredBy": [
+        {
+          "source": "DW World",
+          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "efc63d4344d3",
+      "sectionId": "world",
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T00:11:14+00:00",
-      "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war. x whatsapp-stroke copylink google Add Al Jazeera on Google info Moroccan protesters hold signs in support of Palestinians during a demonstration against normalisation of diplomatic relations with Israel.",
+      "publishedAt": "2026-12-29T12:07:57+00:00",
+      "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift. x whatsapp-stroke copylink google Add Al Jazeera on Google info Ousted Bangladeshi Prime Minister Sheikh Hasina gestures as she arrives at the Petrapole border crossing with Bangladesh in Petrapole, India, December 28, 2026 [Adnan Abidi/Reuters] By Moudud Ahmmed Sujan Published On 29 Dec 2026 29 Dec 2026 Dhaka, Bangladesh – Ousted and exiled former Bangladesh Prime Minister...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "f5ec41bd7513",
+      "id": "2960d76af674",
       "sectionId": "world",
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T00:08:40+00:00",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty. Image source, Getty Images Image caption, Sophy Romvari says Canada's system of public arts grants gave her the creative and financial freedom to make her debut feature-length film Blue Heron. Sophy Romvari's debut feature film Blue Heron won critics' awards in New York and Chicago and made Barack Obama's list of favourite movies , external of the year.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "fc4ab057a221",
-      "sectionId": "world",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T00:02:30+00:00",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. Image source, AFP via Getty Images Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday India correspondent Published 58 minutes ago India has a Bangladesh problem again. Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "e35d583ce1dc",
-      "sectionId": "world",
-      "title": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T00:00:00+00:00",
-      "summary": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+      "publishedAt": "2026-12-29T11:55:12+00:00",
+      "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia. x whatsapp-stroke copylink google Add Al Jazeera on Google info Members of the Sudan Shield Forces, which fights alongside the Sudanese army, arrive in gun-mounted pick-ups as part of reinforcements sent to Gadarif on December 19, 2026, three days after paramilitary drones targeted the Sudanese city near the Ethiopian border [AFP] By Shola Lawal Published On 29 Dec 2026 29 Dec 2026 Three...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "78a77f15f127",
+      "id": "355ce4a888a4",
       "sectionId": "world",
-      "title": "British couple imprisoned in Iran plead for international help",
-      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "title": "5 global economic risks in 2027",
+      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-world-4025-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-29T11:42:00+00:00",
+      "summary": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give? The US-Israel war with Iran rocked the world's energy supply, while Russia's war in Ukraine continued to spill over into other European countries through hybrid attacks and sabotage. At the same time, US President Donald Trump's tariffs pushed countries, including China , into a flurry of bilateral dealmaking.",
+      "coveredBy": [
+        {
+          "source": "DW World",
+          "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "89435f43bd8b",
+      "sectionId": "world",
+      "title": "In Miami, US strikes on Cuba draw mixed emotions",
+      "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T23:34:13+00:00",
-      "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them. x whatsapp-stroke copylink google Add Al Jazeera on Google info Craig and Lindsay Foreman were given a 10-year prison sentence for 'espionage' in February [Foreign, Commonwealth & Development Office/AFP] By Al Jazeera Staff and AFP Published On 28 Dec 2026 28 Dec 2026 A British couple who have been held in Iran since January 2025 have called on European governments, international...",
+      "publishedAt": "2026-12-29T11:36:38+00:00",
+      "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community. x whatsapp-stroke copylink google Add Al Jazeera on Google info Toggle Play Cubans in Miami celebrate US strikes on Cuba Miami, United States – Under the towering cream-white and green sign of Little Havana’s historic Versailles restaurant, a crowd of Cuban Americans rejoiced shortly after President Donald Trump said the US had launched a military strike on Cuba.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "2566b34509c1",
+      "id": "9c9805e631d8",
       "sectionId": "business",
-      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T00:48:42+00:00",
-      "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory. Futures tied to the S&P 500 were little changed late Monday after the three major averages slipped to start the final week of 2026. S&P 500 futures were marginally lower, and Nasdaq-100 futures added less than 0.1%. Futures tied to the Dow Jones Industrial Average were down 24 points. The action comes after the stock market slid in regular trading.",
+      "publishedAt": "2026-12-29T13:00:11+00:00",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands. President Donald Trump said Monday that the U.S. had gained \"total control\" of the Strait of Hormuz, as maritime authorities continued to report attacks on ships in and around the key oil shipping route. Trump told reporters at Mar-a-Lago that Iran was in its \"final period\" and that the U.S. was waiting to see what Tehran would do next.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
         }
       ]
     },
     {
-      "id": "0a6cd2914114",
+      "id": "bae154b19294",
       "sectionId": "business",
-      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T00:43:42+00:00",
-      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline. The Federal Aviation Administration closed Cuban airspace to commercial flights Monday after the U.S. said it launched a \" precision strike \" there, targeting its drone and missile program, prompting American Airlines to pause flights to the island through New Year's Day. The FAA said the restriction applies to U.S. airlines and operators.",
+      "publishedAt": "2026-12-29T12:53:48+00:00",
+      "summary": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment. The purchases of up to 11 cargoes helped allay concerns that new U.S. export curbs on advanced artificial intelligence chips could deter Beijing from buying ⁠American ‌agricultural products in retaliation.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+          "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html"
         }
       ]
     },
     {
-      "id": "5fc2937157bd",
+      "id": "6d017977f3b3",
       "sectionId": "business",
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T00:21:14+00:00",
-      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027. When Iran retaliated against U.S. and Israeli strikes in late February, it reached some of Dubai's best-known landmarks. Dubai International Airport sustained damage, and falling debris started fires at the Burj Al Arab hotel and a berth at Jebel Ali Port. Dubai had spent decades building a reputation as a safe haven in a volatile region.",
+      "publishedAt": "2026-12-29T12:46:43+00:00",
+      "summary": "Treasury yields rose Tuesday as investors awaited a $44 billion auction of seven-year notes and the release of the Federal Reserve's December meeting minutes on Wednesday. The benchmark 10-year Treasury note yield gained more than 4 basis points to 5.085%. The 30-year Treasury bond yield also advanced more than 4 basis points to 5.484%, while the 2-year Treasury note yield was more than 2 points higher at 4.889%. One basis point is equal to 0.01%. Yields and prices move in opposite directions.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
         }
       ]
     },
     {
-      "id": "520138c80e82",
+      "id": "fbf190ff2d26",
       "sectionId": "business",
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T22:49:48+00:00",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table. President Donald Trump and his top officials said Monday that the Cuban regime posed a threat to the U.S. that necessitated launching a preemptive strike on the island's missile and drone program overnight. \"This was not some remote or theoretical danger thousands of miles away.",
+      "publishedAt": "2026-12-29T12:03:33+00:00",
+      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026. War, artificial intelligence, and the threat of a cyber war enabled by AI were the biggest global stories of 2026, taking stocks, bonds, and commodities on a roller coaster. U.S.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+          "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
         }
       ]
     },
     {
-      "id": "a0456251784b",
+      "id": "84de32b5bedb",
       "sectionId": "business",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-29T11:59:19+00:00",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner. Image source, Daniel Harvey Gonzalez/In Pictures via Getty Images By Jonathan Josephs Business reporter Published 29 December 2026, 11:34 GMT Updated 1 hour ago The discount British retailer Poundstretcher has filed a notice of intention to appoint administrators.",
+      "coveredBy": [
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "f11a5d5fb8db",
+      "sectionId": "business",
+      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+      "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T22:02:35+00:00",
-      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead. It seemed like a promising idea when investors piled into Indian online gaming companies and a budding prediction market platform. But those investments ultimately backfired in India after a new law blew up the sector in 2025. Since then, at least three prominent U.S.",
+      "publishedAt": "2026-12-29T11:42:01+00:00",
+      "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
+          "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html"
         }
       ]
     },
     {
-      "id": "67b443e131a2",
-      "sectionId": "business",
-      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T21:22:53+00:00",
-      "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba. Brent futures settled down 65 cents, or 0.7%, at $90.15 a barrel, while U.S. West Texas Intermediate futures dropped $1.04, or 1.3%, at $79.89 per barrel. Oil briefly spiked earlier ​in the session after U.S. warplanes bombed military facilities and injured one person in Cuba's capital ⁠Havana, marking a sharp escalation in the Trump administration's pressure campaign against Cuba.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
-        }
-      ]
-    },
-    {
-      "id": "5c0605fff998",
+      "id": "f7dcaea82fc6",
       "sectionId": "science",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T16:53:48+00:00",
-      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "title": "Wildlife shelter to honour farmer",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-29T08:11:52+00:00",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin. Image source, Family photo Image caption, John Hawtin \"knew from a very early age that he wanted to be a farmer\", his daughter said A wildlife tower providing shelter for birds, bats and insects is set to be built at a nature-friendly farm in memory of a long-standing charity supporter.",
       "coveredBy": [
         {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -447,431 +447,517 @@
       "id": "de3ec93b3289",
       "sectionId": "science",
       "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-28T14:16:14+00:00",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January. Image source, VCG/Getty By Sabitha Prasher , BBC Weather and Elizabeth Rizzini , Lead Weather Presenter Published 28 December 2026 Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January. This is one of the strongest annual meteor showers, with peak rates near 120 meteors per hour.",
+      "publishedAt": "2026-12-29T07:06:39+00:00",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January. To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics Meteorites Follow Meteorites",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "a9bfa16b292d",
+      "id": "40f18a1cffab",
+      "sectionId": "science",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-29T06:58:34+00:00",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun. To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics Climate Follow Climate",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "aa0cdce63340",
       "sectionId": "ai",
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "The Great AI Paradox: China Won the Open-Weight Race, Now Nobody Wants It Open",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3VyNjlvQ0VIYU1NMzNnbThTZlFpYzd3WGVUQ1NXazQxY1VETVh5T1I3VFNkVDN1ajRQMGhLaUxjVlR5MGY3YWhWWTJITk1lR295enRQY0lWNmQya19TVTVRa2dINGdEMVo3R3J6dFhtaVJiRmdEVXl3RUF0ZlZEdUMtU1Q?oc=5",
+      "source": "The Dark Side Of The Boom",
+      "publishedAt": "2026-12-29T11:30:50+00:00",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "coveredBy": [
+        {
+          "source": "The Dark Side Of The Boom",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3VyNjlvQ0VIYU1NMzNnbThTZlFpYzd3WGVUQ1NXazQxY1VETVh5T1I3VFNkVDN1ajRQMGhLaUxjVlR5MGY3YWhWWTJITk1lR295enRQY0lWNmQya19TVTVRa2dINGdEMVo3R3J6dFhtaVJiRmdEVXl3RUF0ZlZEdUMtU1Q?oc=5"
+        },
+        {
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+        }
+      ]
+    },
+    {
+      "id": "9c706195ebd2",
+      "sectionId": "ai",
+      "title": "Innovating 2027: The Best- and Worst-Case Scenarios for AI Models Next Year",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXBuUVJaTTdVWUpzczhnNVZlakRuWEkzZWlmbWpFOXNwZG5xUGZIX01mcS1nYng2b0hLeFN3M0w0UkZtV0lXTTN2VXlsR3ZYSzc2R3ktellCdHRkU3RKeEtzZldKemtiY0hmNmlLMENQMEhSZVpBV3Y5dElUTktCZGtyZ2ZZak5KUHFtM01oTlE4Rm05VU82dmdrRFpPbTQwTlcySFEzQUhHbzhibWk3SjZDSEhud0N3cmowd3ZselY3NjIwekZzenhwLVFuUzJUNG1yU1Eydw?oc=5",
+      "source": "The Daily Upside",
+      "publishedAt": "2026-12-29T05:01:00+00:00",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "coveredBy": [
+        {
+          "source": "The Daily Upside",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXBuUVJaTTdVWUpzczhnNVZlakRuWEkzZWlmbWpFOXNwZG5xUGZIX01mcS1nYng2b0hLeFN3M0w0UkZtV0lXTTN2VXlsR3ZYSzc2R3ktellCdHRkU3RKeEtzZldKemtiY0hmNmlLMENQMEhSZVpBV3Y5dElUTktCZGtyZ2ZZak5KUHFtM01oTlE4Rm05VU82dmdrRFpPbTQwTlcySFEzQUhHbzhibWk3SjZDSEhud0N3cmowd3ZselY3NjIwekZzenhwLVFuUzJUNG1yU1Eydw?oc=5"
+        },
+        {
+          "source": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+        }
+      ]
+    },
+    {
+      "id": "1ff129e46d85",
+      "sectionId": "ai",
+      "title": "Can the US chip bill curb the global rise of China’s open-weight AI?",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMlpTQnQyY2ZuVVVLMXI2cDNIeWJxRW1iRWJkeEtVXzEyWFExZUEyLVFJMThETVZZeThqcWhDTzZORFprMFpGa0p4V0tNS3J3Vl9FYmcyT2l6X1NscGI0cWdXMmIzWWxyNHpWU0dscUZ5V1lNNlNxVkZhQ2d1NURRbW9TZ1pySWotYjlFTXhsbnZoYTFEVjNmWUQ5cURnajBIQW5TOGZvNGRMaldWbnVFcmVEb2h6cl9HMDd1eXU5Zm52XzJJMFBBVWlrZw?oc=5",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-29T12:30:11+00:00",
+      "summary": "Can the US chip bill curb the global rise of China’s open-weight AI? South China Morning Post",
+      "coveredBy": [
+        {
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMlpTQnQyY2ZuVVVLMXI2cDNIeWJxRW1iRWJkeEtVXzEyWFExZUEyLVFJMThETVZZeThqcWhDTzZORFprMFpGa0p4V0tNS3J3Vl9FYmcyT2l6X1NscGI0cWdXMmIzWWxyNHpWU0dscUZ5V1lNNlNxVkZhQ2d1NURRbW9TZ1pySWotYjlFTXhsbnZoYTFEVjNmWUQ5cURnajBIQW5TOGZvNGRMaldWbnVFcmVEb2h6cl9HMDd1eXU5Zm52XzJJMFBBVWlrZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "849045bcb341",
+      "sectionId": "ai",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "The Verge AI",
-      "publishedAt": "2026-12-28T16:33:04+00:00",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
       "coveredBy": [
         {
           "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
         }
       ]
     },
     {
-      "id": "23ad6819da48",
+      "id": "8f2f0b2e1d19",
       "sectionId": "ai",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-28T15:13:10+00:00",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-29T10:34:12+00:00",
+      "summary": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety Bloomberg",
       "coveredBy": [
         {
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5"
         }
       ]
     },
     {
-      "id": "60e9d4275a32",
+      "id": "0d93d080eec3",
+      "sectionId": "ai",
+      "title": "Europe Seeks Its Own AI Amid Deep-Seated Dependencies",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQdkl5Zl9ScG83UE5RVjBmeGJXbWkwQUxQYkZsTXkzWE1jMUc5QzloTzVzOHNVRjBOTVNPLWxPa0M5VTcydVRNR0cwYk5WVFQzNEhwdUNCcEI?oc=5",
+      "source": "Israel Defense",
+      "publishedAt": "2026-12-29T10:25:05+00:00",
+      "summary": "Europe Seeks Its Own AI Amid Deep-Seated Dependencies Israel Defense",
+      "coveredBy": [
+        {
+          "source": "Israel Defense",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQdkl5Zl9ScG83UE5RVjBmeGJXbWkwQUxQYkZsTXkzWE1jMUc5QzloTzVzOHNVRjBOTVNPLWxPa0M5VTcydVRNR0cwYk5WVFQzNEhwdUNCcEI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1e83614bec3",
+      "sectionId": "ai",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-29T10:00:00+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+      "coveredBy": [
+        {
+          "source": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+        }
+      ]
+    },
+    {
+      "id": "b4d0c666435b",
       "sectionId": "startups",
-      "title": "Govt to Announce Rs. 7 Per Unit Electricity Tariff Cut for Industries Today",
-      "url": "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/",
+      "title": "PDMA Issues Flood Advisory for River Chenab",
+      "url": "https://propakistani.pk/2026/12/29/pdma-issues-flood-advisory-for-river-chenab/",
       "source": "ProPakistani",
-      "publishedAt": "2026-12-29T00:33:31+00:00",
-      "summary": "Prime Minister Shehbaz Sharif is set to announce a Rs. 7 per unit reduction in electricity tariffs for Pakistan’s industrial sector today, according to Sources said the federal government plans to cut the average industrial power rate by 2.5 cents per unit, bringing it down from 11.5 cents to 9 cents per unit. In rupee terms, average electricity costs for industries will drop from Rs. 32 per unit to Rs. 25 per unit.",
+      "publishedAt": "2026-12-29T12:50:49+00:00",
+      "summary": "The Punjab Provincial Disaster Management Authority (PDMA) has issued a flood advisory for the River Chenab, directing district administrations to remain The PDMA has directed the Faisalabad commissioner and deputy commissioners of Chiniot and Jhang to remain alert and closely monitor the river situation. According to the latest figures shared by the PDMA, the water flow at Head Marala stands at 47,476 cusecs, where the situation remains normal.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/"
+          "url": "https://propakistani.pk/2026/12/29/pdma-issues-flood-advisory-for-river-chenab/"
         }
       ]
     },
     {
-      "id": "3a316f6335eb",
+      "id": "bd67aa08522e",
       "sectionId": "startups",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T00:18:46+00:00",
-      "summary": "A member-governed cooperative for AI inference. Direct the models, the values, and the direction — together. We don't have to accept the choices Big Tech gives us. We can make our own. By pooling our purchasing power, we support privacy-preserving and renewable-energy AI services. Members choose among powerful, open-weights models. Everyone joins the same way, and everyone gets the same things — the difference is what you can afford to give, not what you get back.",
+      "title": "FGEHA Sets Final Two-Month Deadline for Sky Gardens",
+      "url": "https://propakistani.pk/2026/12/29/fgeha-sets-final-two-month-deadline-for-sky-gardens/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T12:39:37+00:00",
+      "summary": "Director General of the Federal Government Employees Housing Authority (FGEHA), Syed Kazim Abbas, on Monday gave officials a final two-month deadline to The DG issued the directions during a surprise visit to the project to inspect the progress and quality of ongoing development work, said a press release issued here. During the briefing, officials informed him that earthwork in Blocks A, B and D was almost complete.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://inference.coop/"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/fgeha-sets-final-two-month-deadline-for-sky-gardens/"
         }
       ]
     },
     {
-      "id": "18c40077d697",
+      "id": "16b437301e7f",
       "sectionId": "startups",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T22:35:04+00:00",
-      "summary": "A check of Polymarket, Kalshi, Polygon wallet funding and US options around the December 28, 2026 US strike on Cuba. No large insider swept the book, but brand-new accounts jumped from 11.0% to 32.5% of Polymarket YES buyers in the final 24 hours (p = 0.003). No whale moved the odds before President Trump announced the Havana strike at 2:08 a.m. Eastern. Instead, 13 brand-new Polymarket accounts bet $6,469 on YES on a quiet Sunday night while regular traders stepped back. At 2:08 a.m.",
+      "title": "Planning to Buy a Car in 2027? MG Offers Options Across Petrol, Hybrid and Electric",
+      "url": "https://propakistani.pk/2026/12/29/planning-to-buy-a-car-in-2027-mg-offers-options-across-petrol-hybrid-and-electric/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T12:31:48+00:00",
+      "summary": "As consumers look ahead to 2027, choosing a new car is becoming about more than just price, design or performance. Fuel economy, everyday practicality, For those planning their next vehicle purchase in the coming year, MG offers a diverse lineup in Pakistan, covering conventional petrol-powered SUVs, hybrid vehicles, plug-in hybrid technology and fully electric options.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://www.petervijeh.com/projects/cuba-strike"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/planning-to-buy-a-car-in-2027-mg-offers-options-across-petrol-hybrid-and-electric/"
         }
       ]
     },
     {
-      "id": "bec550296aa9",
+      "id": "fca6653d629a",
       "sectionId": "startups",
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T22:25:55+00:00",
-      "summary": "Washington D.C., November 17, 2026 - In a Top Secret proposal to the CIA director, a high-ranking Directorate of Operations official recommended a “pincers strategy” to bring down the Cuban government, according to declassified operational records published today by the National Security Archive.",
+      "title": "Sindh Announces New Attendance System for Govt College Students",
+      "url": "https://propakistani.pk/2026/12/29/sindh-announces-new-attendance-system-for-govt-college-students/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T12:08:35+00:00",
+      "summary": "The Sindh government has decided to introduce a facial recognition system to record students' attendance at public colleges across the province. Director Director General (DG) Colleges Sindh has issued instructions to the administrations of all government colleges to upload photographs of students enrolled in first-year and second-year classes to the Student Information and College Administration Portal (SICAP).",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/sindh-announces-new-attendance-system-for-govt-college-students/"
         }
       ]
     },
     {
-      "id": "e4b3342a3676",
+      "id": "04817d5178b8",
       "sectionId": "startups",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T22:13:22+00:00",
-      "summary": "One of the most important moments of our cybersecurity history was the execution of the Morris worm in 1988. But all reports are incomplete or wrong because, to this day, no researcher has ever seen its original source code. Until now, 38 years later. This blog post was authored by Sebastian Garcia (eldraco), on December 28th, 2026 It was over two years ago that I started reading again about the Worm that took down the Internet in 1988. The more I read about it, the more it fascinated me.",
+      "title": "Shaukat Khanum Inaugurates Its Largest Cancer Hospital in Karachi",
+      "url": "https://propakistani.pk/2026/12/29/shaukat-khanum-inaugurates-its-largest-cancer-hospital-in-karachi/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T12:07:53+00:00",
+      "summary": "Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) has inaugurated its third and largest cancer hospital in Karachi, with Built at a cost of Rs. 31 billion in DHA City Karachi, the hospital was inaugurated by Wajiha Masood Khan, a cancer survivor from Hyderabad who received treatment at Shaukat Khanum’s Lahore facility. The inauguration comes a decade after the institution’s founder and former prime minister Imran Khan laid the foundation for the project in 2016.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/shaukat-khanum-inaugurates-its-largest-cancer-hospital-in-karachi/"
         }
       ]
     },
     {
-      "id": "509734378373",
+      "id": "25ed1b24b439",
       "sectionId": "startups",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T21:28:47+00:00",
-      "summary": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. - facebookresearch/stem-fission You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "title": "Pound and Australian Dollar Jump Over 70 Paisas Against Rupee",
+      "url": "https://propakistani.pk/2026/12/29/pound-and-australian-dollar-jump-over-70-paisas-against-rupee/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T12:04:22+00:00",
+      "summary": "The Pakistani rupee (PKR) closed in the green against the US Dollar (USD) for the 313th consecutive working day on Tuesday, though it lost ground against The Australian Dollar (AUD) posted the sharpest gain against the local unit, jumping 74 paisas to cross Rs. 180 and close at Rs. 180.06. The British Pound (GBP) also climbed 71 paisas to close at Rs. 353.14. The Euro (EUR) moved in the opposite direction, falling 17 paisas against the rupee to close at Rs. 294.79. PKR closed at Rs.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://github.com/facebookresearch/stem-fission"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/pound-and-australian-dollar-jump-over-70-paisas-against-rupee/"
         }
       ]
     },
     {
-      "id": "7ced101648a6",
+      "id": "4eb71ee26f42",
       "sectionId": "startups",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T20:39:57+00:00",
-      "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+      "title": "UPaisa App Also Down Across Pakistan",
+      "url": "https://propakistani.pk/2026/12/29/upaisa-app-also-down-across-pakistan/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T11:40:57+00:00",
+      "summary": "UPaisa users across Pakistan are facing a service disruption, with customers unable to access the mobile wallet app or complete routine payments and fund In an official response on X on Tuesday, UPaisa confirmed that its mobile application is experiencing a temporary service interruption caused by a technical issue and said its team is actively working on a fix. “We apologize for the inconvenience.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://edison-land.github.io/fraude/?lang=en"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/29/upaisa-app-also-down-across-pakistan/"
         }
       ]
     },
     {
-      "id": "5571e4cdb3fb",
+      "id": "143168c61dfa",
       "sectionId": "finance",
-      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-28T23:37:49+00:00",
-      "summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US ABC News - Breaking News, Latest News and Videos",
+      "title": "Govt announces power relief package for industries across Pakistan",
+      "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-across-pakistan",
+      "source": "Dawn Business",
+      "publishedAt": "2026-12-29T12:44:46+00:00",
+      "summary": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.",
       "coveredBy": [
         {
-          "source": "Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5"
+          "source": "Dawn Business",
+          "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-across-pakistan"
         }
       ]
     },
     {
-      "id": "121ef50b43f2",
+      "id": "53cb41a5624a",
       "sectionId": "finance",
-      "title": "Philippine central bank mulls ending bond-loss relief measure for banks | Business World Philippines - newspaper",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDdFOEREOXBsRWNvbzZscnZhUXJWbktzcVBWR0NTa1RYYm5BaDhqN1hpMXg4R2Z1N0F4czZvN1N5OXJFWVN0d2l5eGIybE1IUENoLTZNQ0ZHaDBvVFhFQ29JMlZpX2tMNmlOX1J0OWlSTkc1Y1FiNGFfQ3hqY1diWXJVbXZZdGhlYWFoS19HYklGTHZYWXpuX3oxWGhrc3EwR1lLY3drYm4xZFc0V2Y0ZTFuUnNrV0J5WVkxNjU5QXVOa2N5YV9xNld1V01RZ1hSSW5UWUVB?oc=5",
-      "source": "Magzter",
-      "publishedAt": "2026-12-28T20:19:31+00:00",
-      "summary": "Philippine central bank mulls ending bond-loss relief measure for banks | Business World Philippines - newspaper Magzter",
+      "title": "Digital money has proven itself. Now it must solve settlement’s real problems",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlZtLVlwN0RVaUZ0Y0ZVQlB6SU9sS3dtY2Z5bUljamROQzhMaHpJRXR5V0Q0a2dUVUNETnlyVGFDcXZTcXZ2bzVTOUVUdWVZVXJDSlVraUdFeU9FNndObFV3UzdxVks1Z1pUZGIzVTlVNUtobHMwR1BHeTVtOERoQVpPdFhGYzQwMnRmU0FHQzdJN0VvMnNiQjNpbzNRZ3ZuTFpDZUFlQ3hyc3c?oc=5",
+      "source": "Ledger Insights",
+      "publishedAt": "2026-12-29T12:30:21+00:00",
+      "summary": "Digital money has proven itself. Now it must solve settlement’s real problems Ledger Insights",
       "coveredBy": [
         {
-          "source": "Magzter",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDdFOEREOXBsRWNvbzZscnZhUXJWbktzcVBWR0NTa1RYYm5BaDhqN1hpMXg4R2Z1N0F4czZvN1N5OXJFWVN0d2l5eGIybE1IUENoLTZNQ0ZHaDBvVFhFQ29JMlZpX2tMNmlOX1J0OWlSTkc1Y1FiNGFfQ3hqY1diWXJVbXZZdGhlYWFoS19HYklGTHZYWXpuX3oxWGhrc3EwR1lLY3drYm4xZFc0V2Y0ZTFuUnNrV0J5WVkxNjU5QXVOa2N5YV9xNld1V01RZ1hSSW5UWUVB?oc=5"
-        },
+          "source": "Ledger Insights",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlZtLVlwN0RVaUZ0Y0ZVQlB6SU9sS3dtY2Z5bUljamROQzhMaHpJRXR5V0Q0a2dUVUNETnlyVGFDcXZTcXZ2bzVTOUVUdWVZVXJDSlVraUdFeU9FNndObFV3UzdxVks1Z1pUZGIzVTlVNUtobHMwR1BHeTVtOERoQVpPdFhGYzQwMnRmU0FHQzdJN0VvMnNiQjNpbzNRZ3ZuTFpDZUFlQ3hyc3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "561d5d6b2b82",
+      "sectionId": "finance",
+      "title": "Three Dutch banks limit service due to cybersecurity threats",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDZBTk1xZkt2RnJ6cnlObHdwRkY1QzVMZkF2b2ZPQ3BxYjhMbTBjLVNiLTk3U2lwdm1haFBwR0pqd1czWjg4bUNBWk5fckx2bWItbENpamtrQjRYdnpFTzEtNFJQM3lnV016Mm9yREExM1BZUXZ0dk9MRDRzb3V0MGVXcGZ1Vjh2ai1mV1llaUNFSWs?oc=5",
+      "source": "The Mighty 790 KFGO",
+      "publishedAt": "2026-12-29T12:16:13+00:00",
+      "summary": "Three Dutch banks limit service due to cybersecurity threats The Mighty 790 KFGO",
+      "coveredBy": [
+        {
+          "source": "The Mighty 790 KFGO",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDZBTk1xZkt2RnJ6cnlObHdwRkY1QzVMZkF2b2ZPQ3BxYjhMbTBjLVNiLTk3U2lwdm1haFBwR0pqd1czWjg4bUNBWk5fckx2bWItbENpamtrQjRYdnpFTzEtNFJQM3lnV016Mm9yREExM1BZUXZ0dk9MRDRzb3V0MGVXcGZ1Vjh2ai1mV1llaUNFSWs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "acd492a4db45",
+      "sectionId": "finance",
+      "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0FEWnh2UFBWTS1HQjVMdDdXcFZGcXNGUmt0M2Fvc24tNDMybDVYTFkzYWZfZ2NzSWUtWlNPSXZ3QWRvWWx4aFlPVUp6TndzZjFkZVdSQ0pNYVNUZHFhVng2WTJiMlBsWTk5ZW1yZldkeFZWd29Ua09LRXpBSHZINEVWY0VjUXpIMGs1M3M4ZWs4Y1Z3MkIzeDBGLUZsOElYYS14WlR0YkFrZlF4NW9zaw?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-29T12:10:29+00:00",
+      "summary": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount Bloomberg",
+      "coveredBy": [
         {
           "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXJoX24wUTN4ZXE2WW1fbUE1bEJtMDBETnZVeS1sYmtURTViWVJLOHctM3hndnloVldLdTZLZW9WOE9FLUlUYmd6RnZOMWd4Rl9FWWFwQjIyaDByWElrdkVkdlRyNF9kNlJIaFZ2TGZzdXFMSEttbUM5WE92Zk5tRzhDRk9VdVBWMVpTc2JZbEFSR1U4OXl6WGhFMkNSZE5EeTlRemJjVVN2SFpyRTltTGxRcXMybmVXMlVXOGV0OA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0FEWnh2UFBWTS1HQjVMdDdXcFZGcXNGUmt0M2Fvc24tNDMybDVYTFkzYWZfZ2NzSWUtWlNPSXZ3QWRvWWx4aFlPVUp6TndzZjFkZVdSQ0pNYVNUZHFhVng2WTJiMlBsWTk5ZW1yZldkeFZWd29Ua09LRXpBSHZINEVWY0VjUXpIMGs1M3M4ZWs4Y1Z3MkIzeDBGLUZsOElYYS14WlR0YkFrZlF4NW9zaw?oc=5"
         }
       ]
     },
     {
-      "id": "01d6b18d9641",
+      "id": "bceea1a71267",
       "sectionId": "finance",
-      "title": "Strong Dollar Surges on U.S. Rate Hikes and Geopolitical Conflicts",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlVzcVBFQWxxQ21qTGdJMUNxZDRhVHpRNENFZlA2WUw2cjlGRjhSRWMzV2N3WGx3c3p6SHFLMFdPN0tIRHFUa01KQ1U0eW9aaGNCSFN1R3J0SlRRZ1VnRVZEWDE2cWZFaDJ4M0dTMTdVMkx3RmxZMWRqTmY4UXBnWUVTSEZDZjlJRnNXYlNn?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-29T00:11:15+00:00",
-      "summary": "Strong Dollar Surges on U.S. Rate Hikes and Geopolitical Conflicts 조선일보",
+      "title": "Carsten Brzeski on global economic growth, inflation and central bank policy",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGFzaDMzdmNTNjdnQW50Q1BMak5NcXdfc1BFQXZQTEQxLUlVQ0F3R1VqUUdwVzlFZTBiZXZKbDdOZFBWeXR3dzg2UGFvRDBhSWhBTTl0YjlTWlRtWGc0aEZ4STBVZXlOOXRSRWdkeEljdkF4YnF2NjFzZ25mYU03R1FITzIwTUd3blVjZXZSdmNLQjVvdnBnSmQ4ZnVIa0RkMmZwVEJqdTNfUndBZF9kV0loTGZhdmQ4VGc?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-29T12:08:09+00:00",
+      "summary": "Carsten Brzeski on global economic growth, inflation and central bank policy CNBC",
       "coveredBy": [
         {
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlVzcVBFQWxxQ21qTGdJMUNxZDRhVHpRNENFZlA2WUw2cjlGRjhSRWMzV2N3WGx3c3p6SHFLMFdPN0tIRHFUa01KQ1U0eW9aaGNCSFN1R3J0SlRRZ1VnRVZEWDE2cWZFaDJ4M0dTMTdVMkx3RmxZMWRqTmY4UXBnWUVTSEZDZjlJRnNXYlNn?oc=5"
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGFzaDMzdmNTNjdnQW50Q1BMak5NcXdfc1BFQXZQTEQxLUlVQ0F3R1VqUUdwVzlFZTBiZXZKbDdOZFBWeXR3dzg2UGFvRDBhSWhBTTl0YjlTWlRtWGc0aEZ4STBVZXlOOXRSRWdkeEljdkF4YnF2NjFzZ25mYU03R1FITzIwTUd3blVjZXZSdmNLQjVvdnBnSmQ4ZnVIa0RkMmZwVEJqdTNfUndBZF9kV0loTGZhdmQ4VGc?oc=5"
         }
       ]
     },
     {
-      "id": "7ee0545a6cc7",
+      "id": "c8766ab9baff",
       "sectionId": "finance",
-      "title": "Bank of Korea Says It Opposed Relocation to Sejong Twice",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ01SZVM5eUlfbS1NRklOWUZRYzNPU2ljWUhwTjZlVWQ0VmFKR2ROY1BwTHAxTnRhOHI1R2tocGJFLXFjb0xpV3dLZEkyRUpqQmsyaEo5SlAyYzZBRnlJaUdCMzBNS19lb18zSVlmY3VJT2N5YkltQV9sRk1Nb0duUTc4cU91SVEtaXZ2MmhR?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-28T23:25:37+00:00",
-      "summary": "Bank of Korea Sejong Relocation Cost May Exceed 1 Trillion Won 조선일보",
+      "title": "Swiss National Bank Explores Digital Currency Due To Post-quantum Threats",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HcjB4N2kyczZCa0hKRy00N2t1OWZ3WVN3dnF0OHUwVE5CUHZiSTAzU0FDdE1jUU1leDJSU1g1YnQwRHlsRWdMeC12OXNyTHpFN01mQjQ2Q2JLMjJLQ3JzR1lFMlBvMW5WRm9OTnlBd0lXVzRCZkg3SDZR?oc=5",
+      "source": "Quantum Zeitgeist",
+      "publishedAt": "2026-12-29T11:34:22+00:00",
+      "summary": "Swiss National Bank Explores Digital Currency Due To Post-quantum Threats Quantum Zeitgeist",
       "coveredBy": [
         {
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ01SZVM5eUlfbS1NRklOWUZRYzNPU2ljWUhwTjZlVWQ0VmFKR2ROY1BwTHAxTnRhOHI1R2tocGJFLXFjb0xpV3dLZEkyRUpqQmsyaEo5SlAyYzZBRnlJaUdCMzBNS19lb18zSVlmY3VJT2N5YkltQV9sRk1Nb0duUTc4cU91SVEtaXZ2MmhR?oc=5"
+          "source": "Quantum Zeitgeist",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HcjB4N2kyczZCa0hKRy00N2t1OWZ3WVN3dnF0OHUwVE5CUHZiSTAzU0FDdE1jUU1leDJSU1g1YnQwRHlsRWdMeC12OXNyTHpFN01mQjQ2Q2JLMjJLQ3JzR1lFMlBvMW5WRm9OTnlBd0lXVzRCZkg3SDZR?oc=5"
         }
       ]
     },
     {
-      "id": "ca3f0d06c822",
-      "sectionId": "finance",
-      "title": "Editorial | Israel's next central bank chief must be loyal to the economy, not to Eisenkot",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ2FaMEh6TUxPVGxHWE9BcWxncFZab3dkMGVQWjlGZE13X2dLNkpucjA5NjY0Mk9lZ0tqRW11V0F3Y2s5dnN3SDAzY0hlTEdidmNqbkZpaTg1ZnUyVUpuWTNwTnZjc29WZGpXcEc1V2tleGxCUUFNbnVaNlowSHBjSTRtOFNJQ2IxMWZQZ2dDVjNmcmZ6TWdadXNiVUdacFkxd1I5c293bUJWM3pnNE5aUEFHUkxrZGM0bUdSU3RZQ19mNkhiSlRKbUhDbUswVmFEQU9HSV83QzZqSlF2TDVQbTQ4MFhvLW50Wk1iVjI1blU3bmpSV3ZRZ3BYWDJnZjR6eFppRjNCVGNUZWxLT3JLT29Ldw?oc=5",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-28T22:56:00+00:00",
-      "summary": "Editorial | Israel's next central bank chief must be loyal to the economy, not to Eisenkot Haaretz",
-      "coveredBy": [
-        {
-          "source": "Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ2FaMEh6TUxPVGxHWE9BcWxncFZab3dkMGVQWjlGZE13X2dLNkpucjA5NjY0Mk9lZ0tqRW11V0F3Y2s5dnN3SDAzY0hlTEdidmNqbkZpaTg1ZnUyVUpuWTNwTnZjc29WZGpXcEc1V2tleGxCUUFNbnVaNlowSHBjSTRtOFNJQ2IxMWZQZ2dDVjNmcmZ6TWdadXNiVUdacFkxd1I5c293bUJWM3pnNE5aUEFHUkxrZGM0bUdSU3RZQ19mNkhiSlRKbUhDbUswVmFEQU9HSV83QzZqSlF2TDVQbTQ4MFhvLW50Wk1iVjI1blU3bmpSV3ZRZ3BYWDJnZjR6eFppRjNCVGNUZWxLT3JLT29Ldw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fd89366724bb",
-      "sectionId": "finance",
-      "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUctX2xWT05Qd1F1YU9sejkxNnc5d3hSUVBsSkp6SHlfd1lJOU53UWZRQjVsZjBuTTFpWmhRSGVWU3JSbU5rZjhjbkJpWmY1TWtSclNhNVg4X0Z2SWFBQ3oxTE93RlptR1g3a3ZMT19mdjdqdExMMHFBV0VaNEpCYXZiVUtIMnc5aVlDcEo2RVp1TkdpYVJoZGlxbjJ2R3BuY3JDRHc0bEtPLTVjZ3VLT1lha3p0cEp4ZENNeWJILXB6b0E2WlV0YVNSQU80cUxYYmNKWEx3QQ?oc=5",
-      "source": "Durango Herald",
-      "publishedAt": "2026-12-28T19:47:45+00:00",
-      "summary": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target Durango Herald",
-      "coveredBy": [
-        {
-          "source": "Durango Herald",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUctX2xWT05Qd1F1YU9sejkxNnc5d3hSUVBsSkp6SHlfd1lJOU53UWZRQjVsZjBuTTFpWmhRSGVWU3JSbU5rZjhjbkJpWmY1TWtSclNhNVg4X0Z2SWFBQ3oxTE93RlptR1g3a3ZMT19mdjdqdExMMHFBV0VaNEpCYXZiVUtIMnc5aVlDcEo2RVp1TkdpYVJoZGlxbjJ2R3BuY3JDRHc0bEtPLTVjZ3VLT1lha3p0cEp4ZENNeWJILXB6b0E2WlV0YVNSQU80cUxYYmNKWEx3QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e5c01f4ec18d",
+      "id": "9ff4a28bd4ae",
       "sectionId": "innovations",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-28T21:06:04+00:00",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding. (You can always find the most recent month’s data, along with links to past months, at the EIA website .) If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before.",
+      "publishedAt": "2026-12-29T12:00:15+00:00",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything. Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror. The entities that produced the films are equally diverse.",
       "coveredBy": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
         }
       ]
     },
     {
-      "id": "49b4ac5b8575",
+      "id": "3c1544b60f56",
       "sectionId": "innovations",
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T19:35:02+00:00",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers. As previously reported , the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a diffraction grating that produces the entire spectrum of light, much like a prism.",
+      "title": "IDEXX commits to £1 billion innovation plans - Vet Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmxXVWpHRXNSenJ0Q0kxT3hfejQ3TmlBWEpjaDNGZEQ4V3R6dGg4bUFlVTlIeXYwNTNVRHhtRGtBWTc5TmxKRmNqaTM3MVJkQkJOcDRUOVdPRC1uUVA4d0I4dTlJS3otY0NfOG9fdFg4ODdrU3VTRVNvMVQ1cGl3aVdDNEVVSGR0VFM3TTNaRmU4WVp0?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-29T10:58:55+00:00",
+      "summary": "IDEXX commits to £1 billion innovation plans Vet Times",
       "coveredBy": [
         {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmxXVWpHRXNSenJ0Q0kxT3hfejQ3TmlBWEpjaDNGZEQ4V3R6dGg4bUFlVTlIeXYwNTNVRHhtRGtBWTc5TmxKRmNqaTM3MVJkQkJOcDRUOVdPRC1uUVA4d0I4dTlJS3otY0NfOG9fdFg4ODdrU3VTRVNvMVQ1cGl3aVdDNEVVSGR0VFM3TTNaRmU4WVp0?oc=5"
         }
       ]
     },
     {
-      "id": "cec2a40c9e02",
+      "id": "b0f4876e9d4d",
       "sectionId": "innovations",
-      "title": "Why zombie-ant corpses linger longer",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T17:05:07+00:00",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains. As previously reported , there are more than 400 different species of Cordyceps fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia.",
+      "title": "China’s major testing device for ‘artificial sun’ achieves new breakthrough - Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxX1NCbVdFaDdfU2NsYWFxTlZCNmlwUXk3TWhCcU1ENjI5OTJheGZWejJmRFZmZ1E3R1p0ZWNCTlNpblZIbzR0LVZZWDR3R0ZhblZUMlVwX0FLdEQ2X2VpZ1Vn?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-29T09:00:00+00:00",
+      "summary": "China’s major testing device for ‘artificial sun’ achieves new breakthrough Global Times",
       "coveredBy": [
         {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxX1NCbVdFaDdfU2NsYWFxTlZCNmlwUXk3TWhCcU1ENjI5OTJheGZWejJmRFZmZ1E3R1p0ZWNCTlNpblZIbzR0LVZZWDR3R0ZhblZUMlVwX0FLdEQ2X2VpZ1Vn?oc=5"
         }
       ]
     },
     {
-      "id": "0bd35075cf64",
+      "id": "141a0ab15d07",
       "sectionId": "innovations",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T15:13:05+00:00",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access. Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more.",
+      "title": "Elon Musk's Future Visions Validated in North Haidian: Revolutionary Tech Breakthroughs & Industry Transformation - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81dlNFVjhQdzBzeEx1R054di14RXRTOUQwcFhUZ3ZxZjZJbW1hc3VJNGFfaW9jUUp6Ulg3bF9xVll2WGNPbWNKRFYzVFVqUzNOVV93?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-29T08:23:13+00:00",
+      "summary": "Elon Musk's Future Visions Validated in North Haidian: Revolutionary Tech Breakthroughs & Industry Transformation 36Kr",
       "coveredBy": [
         {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81dlNFVjhQdzBzeEx1R054di14RXRTOUQwcFhUZ3ZxZjZJbW1hc3VJNGFfaW9jUUp6Ulg3bF9xVll2WGNPbWNKRFYzVFVqUzNOVV93?oc=5"
         }
       ]
     },
     {
-      "id": "d26a958c3311",
+      "id": "4de42d7a7e4e",
       "sectionId": "innovations",
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "source": "IEEE Spectrum",
-      "publishedAt": "2026-12-28T15:00:03+00:00",
-      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.",
+      "title": "Bo De Ward is determined to create a breakthrough and strive for an economic growth rate of 11.7% in 2027. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1QwNzhxSmNzcEV5VnNwOEJaTzlTZi1CNm5Bc2hmRkxjVVhHZTBLWmVjS2tpTXd5YU5CTTI4bk1QT2JqV21mUy1YWEQ0LXB2eUlaMzZkQTZEQkJJTWJiRVdKbzl6bm1Tb0VXMDlQQXk4eDM0QWRQY2paLWZ5LVA0Q094Zl9taklKQ3lMb0NOM0dYVWxsYzc3c21ORHplSzdBRmIzRHp3?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-29T06:42:52+00:00",
+      "summary": "Bo De Ward is determined to create a breakthrough and strive for an economic growth rate of 11.7% in 2027. Vietnam.vn",
       "coveredBy": [
         {
-          "source": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1QwNzhxSmNzcEV5VnNwOEJaTzlTZi1CNm5Bc2hmRkxjVVhHZTBLWmVjS2tpTXd5YU5CTTI4bk1QT2JqV21mUy1YWEQ0LXB2eUlaMzZkQTZEQkJJTWJiRVdKbzl6bm1Tb0VXMDlQQXk4eDM0QWRQY2paLWZ5LVA0Q094Zl9taklKQ3lMb0NOM0dYVWxsYzc3c21ORHplSzdBRmIzRHp3?oc=5"
         }
       ]
     },
     {
-      "id": "75a7b9726d9d",
+      "id": "8633678379d5",
       "sectionId": "innovations",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T14:00:34+00:00",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks. The birds aren’t movie actors, though—they’re subjects in an experiment. Pigeons, like many other species, can pay attention to what others of their kind are watching, a form of collective intelligence that can help them get out of dangerous situations. A new study in PLOS Biology provides what may be the first quantitative, high-resolution evidence that pigeons use this behavior to figure out where a predator is.",
+      "title": "By 2027, seven groups of tasks will be implemented to create breakthroughs in science and technology. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDduclYzNDNaZ2VfcHZmc2dnZ3dtd2ZzeDFESVJKYzJDcnhrMjJMSUFYYURLaW9odDRpdWVpNEQyOWpzanNkazlTaHZEOHRLSGNFVzdTYzV2bDhsZFVNaVJkSnEyb1k5LWlaY1Q5ZHRZNHd0elBfaERTVmRfRHphbjhDVzFqUUNDREpINmxFSkpMSWdrN1I1SzhqOA?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-29T03:48:53+00:00",
+      "summary": "By 2027, seven groups of tasks will be implemented to create breakthroughs in science and technology. Vietnam.vn",
       "coveredBy": [
         {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDduclYzNDNaZ2VfcHZmc2dnZ3dtd2ZzeDFESVJKYzJDcnhrMjJMSUFYYURLaW9odDRpdWVpNEQyOWpzanNkazlTaHZEOHRLSGNFVzdTYzV2bDhsZFVNaVJkSnEyb1k5LWlaY1Q5ZHRZNHd0elBfaERTVmRfRHphbjhDVzFqUUNDREpINmxFSkpMSWdrN1I1SzhqOA?oc=5"
         }
       ]
     },
     {
-      "id": "e5cfa075e4ec",
+      "id": "7e4316c1f8ce",
       "sectionId": "ideas",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-29T00:18:46+00:00",
-      "summary": "A member-governed cooperative for AI inference. Direct the models, the values, and the direction — together. We don't have to accept the choices Big Tech gives us. We can make our own. By pooling our purchasing power, we support privacy-preserving and renewable-energy AI services. Members choose among powerful, open-weights models. Everyone joins the same way, and everyone gets the same things — the difference is what you can afford to give, not what you get back.",
+      "publishedAt": "2026-12-29T11:37:46+00:00",
+      "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out. Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://inference.coop/"
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
         }
       ]
     },
     {
-      "id": "52046c24a24b",
+      "id": "60cbe0c712c4",
       "sectionId": "ideas",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-28T22:35:04+00:00",
-      "summary": "A check of Polymarket, Kalshi, Polygon wallet funding and US options around the December 28, 2026 US strike on Cuba. No large insider swept the book, but brand-new accounts jumped from 11.0% to 32.5% of Polymarket YES buyers in the final 24 hours (p = 0.003). No whale moved the odds before President Trump announced the Havana strike at 2:08 a.m. Eastern. Instead, 13 brand-new Polymarket accounts bet $6,469 on YES on a quiet Sunday night while regular traders stepped back. At 2:08 a.m.",
+      "publishedAt": "2026-12-29T11:12:53+00:00",
+      "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿ Jess Weatherbed Dec 29, 2026, 11:11 AM UTC Link Share Gift Image: The Verge Jess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.petervijeh.com/projects/cuba-strike"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
         }
       ]
     },
     {
-      "id": "22c05baa4e98",
+      "id": "b1ded13a8c14",
       "sectionId": "ideas",
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-28T22:25:55+00:00",
-      "summary": "Washington D.C., November 17, 2026 - In a Top Secret proposal to the CIA director, a high-ranking Directorate of Operations official recommended a “pincers strategy” to bring down the Cuban government, according to declassified operational records published today by the National Security Archive.",
+      "publishedAt": "2026-12-29T10:54:19+00:00",
+      "summary": "Venus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky & Telescope (May 2026). In July 1945, the U.S. Army Air Forces scrambled fighter planes to intercept and shoot down a mysterious object hovering over Los Alamos, New Mexico, where the Manhattan Project was racing to perfect the atomic bomb in the closing days of World War II. Los Alamos wasn’t an isolated incident. Earlier that year, the battleship U.S.S.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent"
+          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
         }
       ]
     },
     {
-      "id": "e885d22644c1",
+      "id": "07af39087ccd",
       "sectionId": "ideas",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-28T22:13:22+00:00",
-      "summary": "One of the most important moments of our cybersecurity history was the execution of the Morris worm in 1988. But all reports are incomplete or wrong because, to this day, no researcher has ever seen its original source code. Until now, 38 years later. This blog post was authored by Sebastian Garcia (eldraco), on December 28th, 2026 It was over two years ago that I started reading again about the Worm that took down the Internet in 1988. The more I read about it, the more it fascinated me.",
+      "title": "Consulting firms are racing to hire technologists in the AI era. IBM wants a more old-school type of consultant. - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0I4T25FNm9IRjlrZksycE5XTzhIRmtvNVFSOXFqRUJhQU5FRUxRYkpFQ19YTlF1SnlET2FhMVRUOV9pRmU2WWRYR2JpSkR6ZW45QldVWUxId1RjVlUtZ1ZVbUg1RFdBQTQ5ejl5N0gySVhickRyaDlGT291SHZfNVdKVmtzWlVSSzBlZEVsaXBuSDRBVnVZWHU4ZTk?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-29T10:50:00+00:00",
+      "summary": "Consulting firms are racing to hire technologists in the AI era. IBM wants a more old-school type of consultant. Business Insider",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0I4T25FNm9IRjlrZksycE5XTzhIRmtvNVFSOXFqRUJhQU5FRUxRYkpFQ19YTlF1SnlET2FhMVRUOV9pRmU2WWRYR2JpSkR6ZW45QldVWUxId1RjVlUtZ1ZVbUg1RFdBQTQ5ejl5N0gySVhickRyaDlGT291SHZfNVdKVmtzWlVSSzBlZEVsaXBuSDRBVnVZWHU4ZTk?oc=5"
         }
       ]
     },
     {
-      "id": "4df48469f0f4",
+      "id": "7659dfcc0290",
       "sectionId": "ideas",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-28T21:28:47+00:00",
-      "summary": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. - facebookresearch/stem-fission You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "title": "Ranjit de Sousa Appointed President of LHH at the Adecco Group - https://hrtoday.in/",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHUzMmxWVGQ3b3B0OXhBMHlKRjN5ejdud3pQajI2Um1jSEhwN2xjMUtjMmUzdjEwb1g3VjNrZUhrc3FtSUY3eU1BRlMxS2lveERuZjRlcnAwTmJxNGptZl9lUGwxWmtsNGRJYnF5VG5KWUJxNXVDeUE0Mkc3clh0SmpYd1J0eEU3TGc?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-29T09:34:33+00:00",
+      "summary": "Ranjit de Sousa Appointed President of LHH at the Adecco Group https://hrtoday.in/",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://github.com/facebookresearch/stem-fission"
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHUzMmxWVGQ3b3B0OXhBMHlKRjN5ejdud3pQajI2Um1jSEhwN2xjMUtjMmUzdjEwb1g3VjNrZUhrc3FtSUY3eU1BRlMxS2lveERuZjRlcnAwTmJxNGptZl9lUGwxWmtsNGRJYnF5VG5KWUJxNXVDeUE0Mkc3clh0SmpYd1J0eEU3TGc?oc=5"
         }
       ]
     },
     {
-      "id": "e5ac0662e1f0",
+      "id": "12df05276261",
       "sectionId": "ideas",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-28T20:39:57+00:00",
-      "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+      "title": "Designing The Workforce Of 2027: People, AI And The Future Of Work - BW People",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHBtSUk3NkVmRlFOb2RRRTBtQzNvc29iSHNINERWX19zdmxDYXMwMm1SWnp6X0NfZzI5V0RYVzgwcWhwUy1PV2lJLWthbHp6XzdVZXhYV1E4MHpJMU42WlFWdUVhZzZMbkFYdEN2TFJnNjk1dHJxMmxtY0o5NENUVVlwYTF3SGtNTVB6SWdxWTNSWjlFTmRKOFZFTHlheWVvbTZvTEln?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2026-12-29T08:49:10+00:00",
+      "summary": "The CHRO in 2027: Designing the future of work and business People Matters - HR News",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://edison-land.github.io/fraude/?lang=en"
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHBtSUk3NkVmRlFOb2RRRTBtQzNvc29iSHNINERWX19zdmxDYXMwMm1SWnp6X0NfZzI5V0RYVzgwcWhwUy1PV2lJLWthbHp6XzdVZXhYV1E4MHpJMU42WlFWdUVhZzZMbkFYdEN2TFJnNjk1dHJxMmxtY0o5NENUVVlwYTF3SGtNTVB6SWdxWTNSWjlFTmRKOFZFTHlheWVvbTZvTEln?oc=5"
         }
       ]
     }
