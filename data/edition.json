@@ -1,42 +1,42 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2026-12-30T06:00:55.110122+05:00",
+  "generatedAt": "2026-12-30T18:00:53.229734+05:00",
   "dateLabel": "Wednesday, December 30, 2026",
-  "timeLabel": "06:00 AM PKT",
-  "editionPeriod": "Morning Edition",
+  "timeLabel": "06:00 PM PKT",
+  "editionPeriod": "Evening Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
-      "detail": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba,",
-      "storyId": "86c066b1b6d0"
+      "headline": "Security forces kill 6 terrorists in separate operations in KP, Balochistan: state media",
+      "detail": "Security forces have killed six terrorists in two separate operations in Khyber Pakhtunkhwa and Balochistan, state-run Radio Pakistan reported on Wednesday, citing security sources. According to the outlet, three terrori",
+      "storyId": "4e73677ee583"
     },
     {
       "tag": "World",
-      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "detail": "UN Secretary General António Guterres accused the US of breaching international law with the strike. To play this video you need to enable JavaScript in your browser. This video can not be played US strike on Cuba violat",
-      "storyId": "d179b0d37e64"
+      "headline": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+      "detail": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader. Mongolia names 11-year-old boy as its highest Buddhist leader",
+      "storyId": "14c511bb72a2"
     },
     {
       "tag": "AI & Tech",
-      "headline": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-      "detail": "Google says attacker stole code from 2 Gemini AI models in cyberattack Anadolu Ajansı",
-      "storyId": "9be50d05d8ab"
+      "headline": "Google confirms theft of Gemini AI model code in Christmas cyberattack",
+      "detail": "Google Confirms Theft of Two Gemini AI Models’ Code in Christmas Cyber-Attack Distilled Post",
+      "storyId": "47e9937b9f19"
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Gemini Hacked: Attackers Steal Code From Two Google AI Models",
-      "detail": "Google has confirmed a cyber intrusion into a standalone cloud testing environment that hosted its Gemini AI models, revealing that an attacker stole In an official security update authored by VP of Security Engineering ",
-      "storyId": "0e5e4473f8c2"
+      "headline": "KP Deploys Female Police for Traffic Duty for the First Time",
+      "detail": "Khyber Pakhtunkhwa (KP) has taken a new step in policing by deploying female police officers for traffic management duties for the first time in the In Mardan, female police personnel have been assigned responsibilities ",
+      "storyId": "acefe5a06aba"
     }
   ],
   "spotlight": {
-    "storyId": "0e5e4473f8c2",
-    "title": "Gemini Hacked: Attackers Steal Code From Two Google AI Models",
-    "whatItIs": "Google has confirmed a cyber intrusion into a standalone cloud testing environment that hosted its Gemini AI models, revealing that an attacker stole In an official security update authored by VP of Security Engineering Heather Adkins and Google Cloud CISO Chr",
+    "storyId": "acefe5a06aba",
+    "title": "KP Deploys Female Police for Traffic Duty for the First Time",
+    "whatItIs": "Khyber Pakhtunkhwa (KP) has taken a new step in policing by deploying female police officers for traffic management duties for the first time in the In Mardan, female police personnel have been assigned responsibilities to regulate traffic and manage vehicles ",
     "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2026/12/30/gemini-hacked-attackers-steal-code-from-two-google-ai-models/",
+    "url": "https://propakistani.pk/2026/12/30/kp-deploys-female-police-for-traffic-duty-for-the-first-time/",
     "source": "ProPakistani"
   },
   "sections": [
@@ -94,7 +94,7 @@
       "group": "beat",
       "label": "Big Innovations & Future",
       "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
-      "count": 6
+      "count": 4
     },
     {
       "id": "ideas",
@@ -106,220 +106,232 @@
   ],
   "stories": [
     {
-      "id": "86c066b1b6d0",
+      "id": "4e73677ee583",
       "sectionId": "pakistan",
-      "title": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
-      "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+      "title": "Security forces kill 6 terrorists in separate operations in KP, Balochistan: state media",
+      "url": "https://www.dawn.com/news/2054760/security-forces-kill-6-terrorists-in-separate-operations-in-kp-balochistan-state-media",
       "source": "Dawn",
-      "publishedAt": "2026-12-29T21:32:25+00:00",
-      "summary": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will.",
+      "publishedAt": "2026-12-30T08:54:28+00:00",
+      "summary": "Security forces have killed six terrorists in two separate operations in Khyber Pakhtunkhwa and Balochistan, state-run Radio Pakistan reported on Wednesday, citing security sources. According to the outlet, three terrorists of Fitna al Khwarij — the state’s term for the banned Tehreek-i-Taliban Pakistan (TTP) — were killed in the Patti Khel area of KP’s Dera Ismail Khan district, while three more were killed in an intelligence-based operation (IBO) in the Chandia area of Balochistan’s Sibbi.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba"
+          "url": "https://www.dawn.com/news/2054760/security-forces-kill-6-terrorists-in-separate-operations-in-kp-balochistan-state-media"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXd1WjBJbWlDdWpVN1FPUFkzMnhGQlBTd001SHJ6dG5rVi1iVzE5OFBvaUhkT2h6Qm5jZlQ5ZzdBUEFVNXNBOEhLWE1SRDVYQXpwQ2JzNjNpTTNNUi1vRW4xNl9SYVMwbzlZSjRCMEFBLVIyMmxIMzBoLUlPSUE2dWp0MksxSzRfeERsRGN6Y1M5TGRUNktCTUZyM0VpelFiYUotdDJpNk42akRFQkVpMHRaZzRCQk5RUUE?oc=5"
         },
         {
           "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2647993/fo-says-pakistan-closely-monitoring-situation-after-us-strikes-on-cuba"
+          "url": "https://tribune.com.pk/story/2648102/security-forces-kill-six-terrorists-in-separate-operations-in-balochistan-k-p-security-sources"
         }
       ]
     },
     {
-      "id": "3bcac82b63ad",
+      "id": "17a50b140de0",
       "sectionId": "pakistan",
-      "title": "Bangladesh signs deal with Turkiye for six attack helicopters days after China fighter jet agreement",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMERDV3pCZmRFX0RUdVNyLXBsZVB2TWw4SzN5X2JJTGN1RmpuQkhkd2ZITXVGWkZwRHpwNll2bFBZNi1yc09vX0Rqa1RRcmZzczViWm9uemRlallUeERvRFNoeENuZkI5WnBPSEh6QVg3bHBmYjhhaGJGSE91Y1E2RmF0dnpjd2xVV1BwekpMc3pJclYyM0FZTnJRaGRDZGV0ajE2N3lCcWZCSDE5ZVEzUGd3OERjekpxT2ZEaU5UczZwZEJOdE5LR1dvSjRSaXJ6cmlYZGx4T3XSAd4BQVVfeXFMTzVjNjNETTZzMXZvQUZPWVNqRldEV1VkRTV6RmtkUTVCaUZZTHgyTHRSNVVJS2xyRTUzQU5VOTF6SlBiR0JJN1dXdEtZTHNaeHhtYy1DbktLNkpIdXNYVGlhUHhJc2VvaV9MeEF2RHFyR3FWdTNCd3d1R0hMcVB2Tno0bklESC02SWw5QWUxMk1fZmlBY2l5RnBFbGJsUFB5Ny1rWXZRaGlIRmNBYk5YOUUzWHlpWUtOSEFjNnhvam1GZ3liUkVjdWVPRGpPWENvd3Y3VjRWaElrTGNoLTZB?oc=5",
-      "source": "Telegraph India",
-      "publishedAt": "2026-12-29T15:18:52+00:00",
-      "summary": "Bangladesh signs deal with Turkiye for six attack helicopters days after China fighter jet agreement Telegraph India Turkiye to sell Bangladesh 6 attack helicopters Dawn How powerful is Turkey's T-129 ATAK helicopter for BD? Daily Observer Politico-military syndicate previously dictated defence procurement: PM’s defence adviser New Age BD Bangladesh, Türkiye sign deal to procure T129 ATAK attack helicopters Somoy News",
+      "title": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
+      "url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+      "source": "Dawn",
+      "publishedAt": "2026-12-30T09:31:24+00:00",
+      "summary": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC). Saudi Press Agency reported on Tuesday that the cabinet had authorised the industry ministry and the General Authority of Foreign Trade to sign a draft FTA between GCC members and Pakistan.",
       "coveredBy": [
         {
-          "source": "Telegraph India",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMERDV3pCZmRFX0RUdVNyLXBsZVB2TWw4SzN5X2JJTGN1RmpuQkhkd2ZITXVGWkZwRHpwNll2bFBZNi1yc09vX0Rqa1RRcmZzczViWm9uemRlallUeERvRFNoeENuZkI5WnBPSEh6QVg3bHBmYjhhaGJGSE91Y1E2RmF0dnpjd2xVV1BwekpMc3pJclYyM0FZTnJRaGRDZGV0ajE2N3lCcWZCSDE5ZVEzUGd3OERjekpxT2ZEaU5UczZwZEJOdE5LR1dvSjRSaXJ6cmlYZGx4T3XSAd4BQVVfeXFMTzVjNjNETTZzMXZvQUZPWVNqRldEV1VkRTV6RmtkUTVCaUZZTHgyTHRSNVVJS2xyRTUzQU5VOTF6SlBiR0JJN1dXdEtZTHNaeHhtYy1DbktLNkpIdXNYVGlhUHhJc2VvaV9MeEF2RHFyR3FWdTNCd3d1R0hMcVB2Tno0bklESC02SWw5QWUxMk1fZmlBY2l5RnBFbGJsUFB5Ny1rWXZRaGlIRmNBYk5YOUUzWHlpWUtOSEFjNnhvam1GZ3liUkVjdWVPRGpPWENvd3Y3VjRWaElrTGNoLTZB?oc=5"
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement"
         },
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054568/turkiye-to-sell-bangladesh-6-attack-helicopters"
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2648126/pm-shehbaz-thanks-saudi-crown-prince-after-signing-off-pakistan-gcc-free-trade-agreement"
         }
       ]
     },
     {
-      "id": "636176a3c63d",
+      "id": "c6c6dfb48e30",
       "sectionId": "pakistan",
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3ozd0xTTjlOQS1VWmdKQVY0bnlLX1gxeDZzd0lKaGhWNmpWWDVKWERDc3hBTUJ4U0p1OEV2aEhZNmVndEdYbW5MTWdKcWRoMXhndmlVc0xRblJBQkxOUkk0c0FlcXl4Y1RKU0dLZ1h4WC12cFpqdWNzekUzb2ZUR1pqWENQZ2w2TE9PTnFaREhUY0VaUDB5c1VNQ3NPQzFjR3FXQlFMaS1sLXI0cEt5NXNYRU5KQVVBcldqeDAtaXFocmk0MWY0MXoxbzhzV3h6bUgzV3FmRTA0bjIwRlJiekRKZkZiUGlGNTIwN21B?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-30T00:19:00+00:00",
-      "summary": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened The Guardian Security Alert, U.S. Embassy Havana (December 28, 2026) U.S. Embassy in Cuba (.gov) US isolated as UN security council members condemn attack on Cuba The Guardian The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba WSJ Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times",
-      "coveredBy": [
-        {
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3ozd0xTTjlOQS1VWmdKQVY0bnlLX1gxeDZzd0lKaGhWNmpWWDVKWERDc3hBTUJ4U0p1OEV2aEhZNmVndEdYbW5MTWdKcWRoMXhndmlVc0xRblJBQkxOUkk0c0FlcXl4Y1RKU0dLZ1h4WC12cFpqdWNzekUzb2ZUR1pqWENQZ2w2TE9PTnFaREhUY0VaUDB5c1VNQ3NPQzFjR3FXQlFMaS1sLXI0cEt5NXNYRU5KQVVBcldqeDAtaXFocmk0MWY0MXoxbzhzV3h6bUgzV3FmRTA0bjIwRlJiekRKZkZiUGlGNTIwN21B?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3decbf3cf46f",
-      "sectionId": "pakistan",
-      "title": "Powers of attorney sought in £190m case",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91U0FfMnpMSDB4SFBMdTl1YWo3ZTZ0LUtCemJvOUE1Mi1MTmpsTXl2M2hYOXd6bzV3eGpjUEVpVW0yYnR3MU1WaA?oc=5",
+      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
       "source": "Dawn",
-      "publishedAt": "2026-12-29T23:30:03+00:00",
-      "summary": "Powers of attorney sought in £190m case Dawn Barrister Salman Safdar to represent Imran, Bushra in Toshakhana appeals Dawn IHC orders signatures on 13 power of attorney documents from Imran Khan, Bushra Bibi The Nation (Pakistan ) IHC tells jail to vet Imran's papers The Express Tribune Imran Khan, Bushra Bibi appoint Salman Safdar as lawyer in Toshakhana cases Dunya News",
+      "publishedAt": "2026-12-30T07:25:07+00:00",
+      "summary": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91U0FfMnpMSDB4SFBMdTl1YWo3ZTZ0LUtCemJvOUE1Mi1MTmpsTXl2M2hYOXd6bzV3eGpjUEVpVW0yYnR3MU1WaA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cd64445adf75",
-      "sectionId": "pakistan",
-      "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-29T23:13:09+00:00",
-      "summary": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus Bloomberg Oil prices rise as Hormuz tanker attacks revive supply concerns Dawn Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz The Express Tribune Iran war updates: Iraqi armed group claims Kuwait drone attack Al Jazeera Middle East MUFG Research",
-      "coveredBy": [
+          "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
+        },
         {
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5"
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2648116/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
         }
       ]
     },
     {
-      "id": "95ab64309575",
+      "id": "5a60c6f66118",
       "sectionId": "pakistan",
-      "title": "Shaukat Khanum hospital inaugurated in Karachi",
-      "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+      "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+      "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
       "source": "Dawn",
-      "publishedAt": "2026-12-29T21:28:11+00:00",
-      "summary": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. #ShaukatKhanumKarachi , was formally inaugurated with a ribbon-cutting ceremony performed by 9-year-old Wajiha Masood Khan, a cancer survivor from Hyderabad, Sindh.",
+      "publishedAt": "2026-12-30T05:45:08+00:00",
+      "summary": "President Donald Trump on Tuesday hailed “extremely good talks” with Cuba following US airstrikes on the communist-ruled island, as world powers warned Washington against further military action. In Havana, residents went about their business but voiced anxiety following Monday’s bombardment of a naval shipyard in the capital. Washington insisted its attack had been justified, and that Cuba posed a military threat to the United States — a claim rejected by Havana and questioned by analysts.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi"
-        }
-      ]
-    },
-    {
-      "id": "8d32c918b6e7",
-      "sectionId": "pakistan",
-      "title": "Fatemi pays tribute to Jinnah’s integrity, political foresight",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INkJwckYtLW9DZ0t1SlU4X3A1TVY4UGRtd3hCX3JSZDlXOXB4VnhPTVB5bjc2c1lSNU9LSE8zVnZRdzJENVhuZWd6Sm5nYTNo0gFWQVVfeXFMT0VtalR6bkRYOFpRR3A2SG5nMU1EaFMyS2VmNWlqRE9Kc1l4R3FSeU9BY1NqVUlKSElJZUYyTE9SQnBLaG9zYmppbzNKY21CYXFhdjRlaXc?oc=5",
-      "source": "Business Recorder",
-      "publishedAt": "2026-12-29T21:16:42+00:00",
-      "summary": "Fatemi pays tribute to Jinnah’s integrity, political foresight Business Recorder Our founder, our image Dawn Pakistan’s Washington embassy inaugurates Quaid Corner to mark Jinnah’s 150th birth anniversary The Nation (Pakistan ) Jinnah’s vision for the economy Business Recorder Pakistani-Americans urged to work for country’s economic strength Pakistan Observer",
-      "coveredBy": [
+          "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+        },
         {
-          "source": "Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INkJwckYtLW9DZ0t1SlU4X3A1TVY4UGRtd3hCX3JSZDlXOXB4VnhPTVB5bjc2c1lSNU9LSE8zVnZRdzJENVhuZWd6Sm5nYTNo0gFWQVVfeXFMT0VtalR6bkRYOFpRR3A2SG5nMU1EaFMyS2VmNWlqRE9Kc1l4R3FSeU9BY1NqVUlKSElJZUYyTE9SQnBLaG9zYmppbzNKY21CYXFhdjRlaXc?oc=5"
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2648096/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
         }
       ]
     },
     {
-      "id": "dd523a576db9",
+      "id": "3024ed612a9e",
       "sectionId": "pakistan",
-      "title": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
-      "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+      "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+      "url": "https://www.dawn.com/news/2054783/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
       "source": "Dawn",
-      "publishedAt": "2026-12-29T20:58:15+00:00",
-      "summary": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.",
+      "publishedAt": "2026-12-30T12:45:12+00:00",
+      "summary": "The United Arab Emirates has ordered the trial of an Omani flydubai co-pilot accused of an attempted suicide attack against Israel’s main airport in September, the attorney general’s office said on Wednesday. The aborted plan to crash a flight from Dubai to Tel Aviv into a terminal at the Ben Gurion Airport was inspired by the September 11, 2001, attacks on the US, UAE prosecutors believe. The man is to face charges including hijacking an aircraft, attempted murder and promoting terrorism.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions"
+          "url": "https://www.dawn.com/news/2054783/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel"
         }
       ]
     },
     {
-      "id": "d179b0d37e64",
+      "id": "82dbc33b2f87",
+      "sectionId": "pakistan",
+      "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
+      "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
+      "source": "Dawn",
+      "publishedAt": "2026-12-30T12:42:08+00:00",
+      "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on Wednesday that there was a “global surge in cyber-attacks targeting organisations across all sectors, including financial institutions”.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks"
+        }
+      ]
+    },
+    {
+      "id": "094eefc2966c",
+      "sectionId": "pakistan",
+      "title": "Death toll from Sheikhupura roof collapse rises to 6",
+      "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
+      "source": "Dawn",
+      "publishedAt": "2026-12-30T12:14:30+00:00",
+      "summary": "NAORWAL/LAHORE: Six people were killed and 14 injured after the roof of a building housing factory workers collapsed in Sheikhupura on Wednesday. Punjab Rescue Spokesperson Farooq Ahmed confirmed that the death toll had risen to six after one more body was recovered from the rubble. Earlier, Sheikhupura Rescue 1122 spokesperson Rana Tajamal Hussain said that five people were killed and 14 injured after the roof of the building collapsed suddenly.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+        }
+      ]
+    },
+    {
+      "id": "31eabecf1dc6",
+      "sectionId": "pakistan",
+      "title": "At least 4 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+      "url": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
+      "source": "Dawn",
+      "publishedAt": "2026-12-30T12:14:20+00:00",
+      "summary": "Four cops were martyred after Fitna al Hindustan terrorists attacked a police vehicle in Khyber Pakhtunkhwa’s Dera Ismail Khan area, the interior ministry said on Wednesday. The state has designated Balochistan-based terrorist groups as Fitna al Hindustan to highlight India’s alleged role in terrorism and destabilisation across Pakistan.",
+      "coveredBy": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan"
+        }
+      ]
+    },
+    {
+      "id": "14c511bb72a2",
       "sectionId": "world",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T20:40:58+00:00",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike. To play this video you need to enable JavaScript in your browser. This video can not be played US strike on Cuba violated international law, UN secretary general says The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation.",
+      "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T09:00:49+00:00",
+      "summary": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader. Mongolia names 11-year-old boy as its highest Buddhist leader",
       "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss"
+        },
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "1f182d1811c7",
+      "id": "8824102284dc",
       "sectionId": "world",
-      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "title": "How Pakistani music transcends political borders",
+      "url": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-30T12:51:00+00:00",
+      "summary": "India and Pakistan have not played a bilateral cricket series in over a decade. Diplomats barely speak, but Pakistani music continues to find audiences across borders, thanks to streaming platforms. She often starts her day with \"Mora Saiyaan Mose Bole Na,\" a song by Pakistani singer Shafqat Amanat Ali. She and her sister regularly listen to Pakistani music, including drama soundtracks, on streaming platforms and social media .",
+      "coveredBy": [
+        {
+          "source": "DW World",
+          "url": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "d047af7cc429",
+      "sectionId": "world",
+      "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T00:01:08+00:00",
-      "summary": "Border residents weigh security concerns against family ties and livelihoods. x whatsapp-stroke copylink google Add Al Jazeera on Google info A border crossing sits between Nigeria and Niger in Yobe State in northeastern Nigeria amid reported restrictions on cross-border movement [Adamu Aliyu Ngulde/Al Jazeera] By Adamu Aliyu Ngulde Published On 30 Dec 2026 30 Dec 2026 Geidam, Nigeria – The arrival of Mahamid Arab families from Niger has divided residents of communities along northeastern...",
+      "publishedAt": "2026-12-30T12:42:22+00:00",
+      "summary": "Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday. x whatsapp-stroke copylink google Add Al Jazeera on Google info Diogenes of Santos in action during the Brazil's top-flight league, Brasileirao 2026 [Ricardo Moreira/Getty Images] By AFP and Reuters Published On 30 Dec 2026 30 Dec 2026 Santos goalkeeper Diogenes is missing feared dead after a speedboat accident at an upmarket Brazilian beach resort, the club and local authorities...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "b01335976fd3",
+      "id": "b34df98cab21",
       "sectionId": "world",
-      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T00:00:00+00:00",
-      "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+      "publishedAt": "2026-12-30T12:23:20+00:00",
+      "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza. x whatsapp-stroke copylink google Add Al Jazeera on Google info Palestinians mourning seven people, including children, killed in another Israeli attack [File: Khames Alrefi/Anadolu Agency] By Mariem Bah Published On 30 Dec 2026 30 Dec 2026 Despite the Israeli military being placed on a United Nations blacklist for suspected violations against children, Israel will become a...",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "8e4061b392df",
+      "id": "62183c25a59b",
       "sectionId": "world",
-      "title": "Astronauts complete spacewalk to repair ISS cooling system",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T23:58:34+00:00",
-      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump. Astronauts complete spacewalk to repair ISS cooling system",
+      "publishedAt": "2026-12-30T12:18:53+00:00",
+      "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters. Tensions flare in Beirut as Hezbollah supporters block major roads",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "ed7b052ff404",
+      "id": "f4619e955ddc",
       "sectionId": "world",
-      "title": "Manchester City draw at Everton to stumble in Premier League title race",
-      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T23:52:07+00:00",
-      "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear. x whatsapp-stroke copylink google Add Al Jazeera on Google info Erling Haaland of Manchester City looks on during the Premier League match against Everton in Liverpool, UK, on Tuesday [Carl Recine/Getty Images] By AFP Published On 29 Dec 2026 29 Dec 2026 Manchester City blew the chance to pressure Arsenal in the Premier League title race after a 0-0 draw at struggling...",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "f126b92383d1",
-      "sectionId": "world",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-29T23:46:29+00:00",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather. To play this video you need to enable JavaScript in your browser. This video can not be played At least four people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+      "publishedAt": "2026-12-30T12:01:59+00:00",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather. To play this video you need to enable JavaScript in your browser. This video can not be played At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow. The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York.",
       "coveredBy": [
         {
           "source": "BBC World",
@@ -328,28 +340,28 @@
       ]
     },
     {
-      "id": "fb76011c180a",
+      "id": "f4481c51e39f",
       "sectionId": "world",
-      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "title": "Giant hailstones pelt Argentina during severe storm",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T23:44:52+00:00",
-      "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack. x whatsapp-stroke copylink google Add Al Jazeera on Google info US President Donald Trump speaks alongside Secretary of State Marco Rubio, left, and Defense Secretary Pete Hegseth, right, in Palm Beach, Florida, on Monday [Alex Brandon/AP Photo] By Evan Semones Published On 29 Dec 2026 29 Dec 2026 Shortly after the United States launched strikes on Cuba , Secretary of State...",
+      "publishedAt": "2026-12-30T11:59:18+00:00",
+      "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
       "coveredBy": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "a5fbf094e9f3",
+      "id": "d2b942d899ab",
       "sectionId": "business",
-      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T00:24:26+00:00",
-      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period. U.S. equity futures were little changed late Tuesday after stocks fell for a second session in a shortened trading week, and investors looked toward the release of the Federal Reserve's December meeting minutes on Wednesday. Futures tied to the Dow Jones Industrial Average were higher by 8 points.",
+      "publishedAt": "2026-12-30T12:30:58+00:00",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period. U.S. equity futures edged into the green on Wednesday after stocks fell for a second session in a shortened trading week and as investors looked to the release of the Federal Reserve's December meeting minutes. Nasdaq-100 futures led the way, rising 0.5% ahead of the opening bell.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
@@ -358,88 +370,88 @@
       ]
     },
     {
-      "id": "55050daad993",
+      "id": "9ec5d0829c9f",
       "sectionId": "business",
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
+      "url": "https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T23:59:49+00:00",
-      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes. China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S. in the field of artificial intelligence.",
+      "publishedAt": "2026-12-30T12:05:08+00:00",
+      "summary": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+          "url": "https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html"
         }
       ]
     },
     {
-      "id": "59d9d71e209d",
+      "id": "bc4adc52d6b6",
       "sectionId": "business",
-      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
-      "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T22:58:16+00:00",
-      "summary": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S. President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter.",
+      "publishedAt": "2026-12-30T12:00:01+00:00",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement. When President Donald Trump defended U.S. military strikes on Cuba at Mar-a-Lago on Monday, Secretary of State Marco Rubio stood at his side. Vice President JD Vance was absent. For Rubio, the Miami-born son of Cuban immigrants, the intervention offers a chance to realize a longstanding political ambition: ending communist rule in Cuba .",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html"
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
         }
       ]
     },
     {
-      "id": "9cab7924df20",
+      "id": "56a9158f6554",
       "sectionId": "business",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T21:53:43+00:00",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February. The leaders of the top artificial intelligence companies have agreed to testify before Congress in February, in one of Democrats' first major moves as they prepare to take the gavels and attempt to rein in AI. Rep.",
+      "publishedAt": "2026-12-30T11:00:02+00:00",
+      "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions. Lacey Woods had to read the news twice. She couldn't believe it was true. The Food and Drug Administration had approved the first drug to treat the muscle-wasting condition that has affected her life for nearly 40 years.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+          "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html"
         }
       ]
     },
     {
-      "id": "1631559177d1",
+      "id": "eea9d16ce80c",
       "sectionId": "business",
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T21:31:47+00:00",
-      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed. President Donald Trump 's strike on Cuba could embolden China 's long-term plans to take over Taiwan by bolstering Beijing's case that it has the right to take action against Taipei and helping it gauge the international response to such a move, experts said. The U.S.",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T10:47:35+00:00",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems. Image source, Getty Images By Osmond Chia Business reporter Published 30 December 2026, 01:21 GMT Updated 2 hours ago Google said on Tuesday , external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
       "coveredBy": [
         {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "fa7c180c21c3",
+      "id": "9176eb9fdfd5",
       "sectionId": "business",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T21:08:46+00:00",
-      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week. Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment. The hacker \"exploited a vulnerability involving an employee credential\" on Dec.",
+      "publishedAt": "2026-12-30T10:31:09+00:00",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access. Kyle Mack was halfway through writing a LinkedIn post defending Anthropic 's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. Mack, the founder and chief scientist of CultureAgent, said he had used Claude daily for more than a year.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
         }
       ]
     },
     {
-      "id": "1329c20d3a21",
+      "id": "619d86d53c02",
       "sectionId": "science",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-29T23:46:29+00:00",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather. To play this video you need to enable JavaScript in your browser. This video can not be played At least four people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+      "publishedAt": "2026-12-30T12:01:59+00:00",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather. To play this video you need to enable JavaScript in your browser. This video can not be played At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow. The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -448,582 +460,552 @@
       ]
     },
     {
-      "id": "38109add6436",
+      "id": "28a734d16c14",
       "sectionId": "science",
-      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T23:18:10+00:00",
-      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are. Deep in the tropical forests of Malaysian Borneo, scientists have discovered that ants killed by a notorious fungus can remain clinging to plants for at least 10 months after death.",
-      "coveredBy": [
-        {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
-        }
-      ]
-    },
-    {
-      "id": "07d7220c2736",
-      "sectionId": "science",
-      "title": "Flooding and power outages as storms hit US coasts",
-      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "title": "New woodland on course for half a million trees",
+      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2026-12-29T18:15:14+00:00",
-      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel. To play this video you need to enable JavaScript in your browser. This video can not be played Close A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "publishedAt": "2026-12-30T10:19:59+00:00",
+      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK. Image source, LCC Image caption, Wally Grice, head of woodland creation at Lincolnshire county council, leads volunteers in planting trees at Biscathorpe A project aiming to plant 750,000 trees in Lincolnshire is expected to reach a milestone of 500,000 in the ground during the next planting season.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "124cd9da01cc",
+      "id": "8a02d94fdf50",
       "sectionId": "science",
-      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T16:28:00+00:00",
-      "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+      "title": "How raising cows taught city school kids about their food",
+      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-30T07:25:07+00:00",
+      "summary": "How four city school teenagers raised calves and took them to the abattoir To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics Agriculture Follow Agriculture",
       "coveredBy": [
         {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "efca2a9e8a85",
+      "id": "f0aaaf132198",
       "sectionId": "science",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T15:02:37+00:00",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+      "title": "What is the state of wildlife and nature in the West?",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-30T06:20:43+00:00",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers. Image source, Mike Symes Image caption, Beavers have been spotted in multiple English counties including Somerset, Wiltshire, Devon, Cornwall, Kent and Herefordshire The West of England State of Nature Report 2026 found that over the past 25 years, 15% of species had been in decline, with only 4% on the increase.",
       "coveredBy": [
         {
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "9be50d05d8ab",
+      "id": "0ed2adcebc77",
+      "sectionId": "science",
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2026-12-30T06:05:25+00:00",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027. Image source, NASA Image caption, Luca Parmitano will be the pilot during the Artemis III mission Astronaut Luca Parmitano has spent a total of 366 days in space during his career, but the prospect of his next mission was enough to keep him awake for two nights.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "47e9937b9f19",
       "sectionId": "ai",
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-29T22:53:09+00:00",
-      "summary": "Google says attacker stole code from 2 Gemini AI models in cyberattack Anadolu Ajansı",
+      "title": "Google confirms theft of Gemini AI model code in Christmas cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm14WVg1WWJmVFBfVml6SXBTRkNMVUxpcmxQeDJMSGx3S1l2dTlLNUJxVjVDdF84QllKYXN0cjlUSW1uUFdXZ1Ywb3VHUDBBTDU0elpTMllXWDZPN3B1SmZzMnJSWnJ2Z2pzemdlOGtGOFpnQlY2aXRBS2Vfc2NaWkRrQnhkTV9FXzg5Rm8wb0NjeUxvYS1JMi14elUtNUlYWUV2V3hQZDUxdGJqNHhYektR0gG3AUFVX3lxTFAyOGIxeWJFbDA0elBpd3dBdW44RFVibXBZdTM1Z3hMNXIwUFBFWHUwYnd3WjBtaE9SU1NMcUIyR1AtRHNjQk5jRXJVekVvWUNhWU9EazMzQUZ4TDR0M2R4VFczTTFsWDRzalBrb2t5OEJBZlZLZmIyZjVHbXV2UnlYSXpybjF2czhKd1J2bjFGOU83MlYtemh1dGZVM1NERjNFdTRWaXVjN0ludk1JSmtYTGx0ajlfRQ?oc=5",
+      "source": "Free Press Kashmir",
+      "publishedAt": "2026-12-30T10:50:22+00:00",
+      "summary": "Google Confirms Theft of Two Gemini AI Models’ Code in Christmas Cyber-Attack Distilled Post",
       "coveredBy": [
         {
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
+          "source": "Free Press Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm14WVg1WWJmVFBfVml6SXBTRkNMVUxpcmxQeDJMSGx3S1l2dTlLNUJxVjVDdF84QllKYXN0cjlUSW1uUFdXZ1Ywb3VHUDBBTDU0elpTMllXWDZPN3B1SmZzMnJSWnJ2Z2pzemdlOGtGOFpnQlY2aXRBS2Vfc2NaWkRrQnhkTV9FXzg5Rm8wb0NjeUxvYS1JMi14elUtNUlYWUV2V3hQZDUxdGJqNHhYektR0gG3AUFVX3lxTFAyOGIxeWJFbDA0elBpd3dBdW44RFVibXBZdTM1Z3hMNXIwUFBFWHUwYnd3WjBtaE9SU1NMcUIyR1AtRHNjQk5jRXJVekVvWUNhWU9EazMzQUZ4TDR0M2R4VFczTTFsWDRzalBrb2t5OEJBZlZLZmIyZjVHbXV2UnlYSXpybjF2czhKd1J2bjFGOU83MlYtemh1dGZVM1NERjNFdTRWaXVjN0ludk1JSmtYTGx0ajlfRQ?oc=5"
+        },
+        {
+          "source": "Distilled Post",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVVkODZBd01nYWh4SFp1VjNwTUc5X2hSd2NhcE5NRkV4eTBpMHExcFF6a0lqbmU0enZ1Um5wcGRnV0d4VVdLTVhWbDZlZWF5elcwWjFVTG81NnQ2a013TTRMUjl4SmttNGdsTVdTMXpSSlhSaFpMbHh0T0Q1UEJ2bHo4UXhBakNwRFZlb2RPRFVhSDlzTVpUeGxpX3RpTENtZW91U0dXejRZc3JveUJkZg?oc=5"
+        },
+        {
+          "source": "Arise News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOemROMTBYX1lpaEJxTEIwMnRucGNWSjF6YS1RN2NkV21YaDlEZlRYbG1oenZsa2ljUWR2Vmt6dmdQMFJiODlvbmRvQ3RGTjFLMXdMUXFzb3o1VGRfbEc2VzVGQ2cwU2pDRkhIaVhTcF9YN1N2aml3RmZqbDZQcW5reUVqa2I0R2JjVUR3WGxkS2E5RmhibG5sS0ZqNnFOa3Fl?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "da14b481e657",
+      "sectionId": "ai",
+      "title": "Google says hacker accessed code from two AI models",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3hPRXlwbnZiMzRJUGU0dEMzQnJYNkFTRlBwdTgzUkhLRGphWDJnRnFJbGMzcnp5dFJGY1JPcExvbXRQSkJLMkU1OWtIVTdqWHdGTG5LYlkwNXZSNFdPTm50VWxsamZPVVdtWjRhVzBhc2ZBcWRkWlNyXzhDbWpsTjdiVEV4TVlwT2Y1NWNpRFAxUkppSnc?oc=5",
+      "source": "Digital Journal",
+      "publishedAt": "2026-12-30T10:21:56+00:00",
+      "summary": "EXPLAINED | Google Gemini Hack: Code Stolen From Two AI Models. What Did the Hacker Actually Get? Open Magazine",
+      "coveredBy": [
+        {
+          "source": "Digital Journal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3hPRXlwbnZiMzRJUGU0dEMzQnJYNkFTRlBwdTgzUkhLRGphWDJnRnFJbGMzcnp5dFJGY1JPcExvbXRQSkJLMkU1OWtIVTdqWHdGTG5LYlkwNXZSNFdPTm50VWxsamZPVVdtWjRhVzBhc2ZBcWRkWlNyXzhDbWpsTjdiVEV4TVlwT2Y1NWNpRFAxUkppSnc?oc=5"
+        },
+        {
+          "source": "Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUG4wX0JWWUtNcHdEdTFZV2xZOXlzVW1IcU9OZ3htekFlUHBCc0FUV2NpTFJlTW9hQm1FdmRlMEJyQ1VsVFljLVQ0OVR6N09vQnFua2d3LWFrU180WnB5RDNMcnF2dUZZUkF1TFNXZURRV0ZEQjFzNXpHZnFLTldoZkV6LXliUEpLT0dPdU5SVnBCMEZZNktnNTJ1aUpnWE9IWkJNVmV5UzhKZEk2QzZjbXJidy1ucE9DNEd4N2xpelhaT2M5UFJoQ2Zyaw?oc=5"
         },
         {
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
-        },
-        {
-          "source": "Boston Herald",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcmJHenU1dTR3YlJPRmFCYVFvWEkyLVhoME5OWHFxY1psLVV0RkdkRHhVQjNNNEFUcGM3RHNkVDlDLWN0VUUtb245Mm03bGtvMjNQS0pHWExOb1BLbmFwdk9WZ0JMOENVSTBCUnFFaFpDd0N3Qm11QktQbw?oc=5"
-        },
-        {
-          "source": "Finimize",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNVRGTXNhaEh1LUlyRG01cDRBdy0wcTNuRWlRNldzdDJFeDRvOExEZ1U2a0xFMkZOY2tqYjlvd05XeVZpZU9KdkpmMVhWMTlaNFNnenlSam9YYVVycXRWYXN1d2VSMnJnNWpFUVZBQ0xyY0hO?oc=5"
-        },
-        {
-          "source": "TheDesk.net",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuTE94RmFRZXBjMW5KZnRib2VvUk9FY0ZqWS1FQ1llcWl1ZllGbWViaW1jR01nZGVFTzF0ekNEeGl2dDZTcGlwVTZPcEttMXBQdUtsOGFydkttZTdnUFNjY2lORi1wVzdoOVlWTm5vaHhiaVR2NVdv?oc=5"
-        },
-        {
-          "source": "The Journal Record",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5"
-        },
-        {
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFJvbzFjZXVjSDVLUU9FSHVyd2RyOHZiN2x0ZXRfR2xMZ2pFYk5ueWthck9XMDI4Zi1tbmhnbE1uMVFsYXNCUFl2UDhRNmVhbFFpVXYzV2JKRWViMlhnUHBWWkNwbHRST1ItUzR6WkVwQ0dHdzIzUS1vbXRma044Z2VmOWZDallDVVhVM0FyeURDOHhKUUdnOUdCTE9hZGdhOUg5bWV6ZjJjT2RWSmc?oc=5"
-        },
-        {
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5udXpNVEpGN3k1aWtLd29TNkt3OWJKM016SmZNdDV1LTlpZml0TXlyWE9PZmRubHg0eHZvTmE5TG5GWlRKMXpnUW01T3hNUUtMQnRfdl9VTnp2a0JsakZnS3dDSXlGdmJSd3dtVVMzZUtWOG5FWGJYMTBn?oc=5"
         }
       ]
     },
     {
-      "id": "059706211efc",
+      "id": "64edaf04fac6",
       "sectionId": "ai",
-      "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZ1ZrQWpfcWFRMnNldmpoLVpETjhqbENrTzVhNnRhbnVLR3dhNVpUWGpfS1hNcTdOU0ZnMEVOVC1wazRBR2RtcEV5Ujl2dXRkOFo4bTNGa2JkYjA4bFZtdDJQSktfbFluR0h2MWg1UWl5eUhFOEY3Ulh6RlVpWHM?oc=5",
-      "source": "Futurism",
-      "publishedAt": "2026-12-29T19:28:39+00:00",
-      "summary": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab Futurism",
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-30T08:14:09+00:00",
+      "summary": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says ABC News - Breaking News, Latest News and Videos",
       "coveredBy": [
         {
-          "source": "Futurism",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZ1ZrQWpfcWFRMnNldmpoLVpETjhqbENrTzVhNnRhbnVLR3dhNVpUWGpfS1hNcTdOU0ZnMEVOVC1wazRBR2RtcEV5Ujl2dXRkOFo4bTNGa2JkYjA4bFZtdDJQSktfbFluR0h2MWg1UWl5eUhFOEY3Ulh6RlVpWHM?oc=5"
+          "source": "Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5"
         },
         {
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3?oc=5"
+          "source": "Claims Journal",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JM3ZvZnpRQUp4U3pZcVFlVWdDRXZLelVyWUFNMTBJQWRhR2xmckRPTmFkVDF2SVh3OTB6U08zb0IzRHU5RDBsRDk5a1M0T2RQWjI2eHJJMGdRMTdMTFZDeUxuRTZtTWgyUy1kVFNGTWRzQ2s?oc=5"
         },
         {
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5"
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
         }
       ]
     },
     {
-      "id": "fc1877a91aeb",
+      "id": "5e005a21fb89",
       "sectionId": "ai",
-      "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5",
-      "source": "Security Affairs",
-      "publishedAt": "2026-12-29T21:24:44+00:00",
-      "summary": "Hacker steals code from two of Google's Gemini 4 AI models in cloud testing breach Türkiye Today",
+      "title": "Reimagining artificial intelligence as we enter 2027",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWF6Q1Fjd2JCTWoxWmE0cHdMcU52ekZVbnlNY0ktTktEbGhMY3lXM1lERy10Y0IyZUtRMDhzTXNwaER2M2l2ME9XdWxySWVGS2Q3TThPdlY2VHN0WVpJV0dkZ0Q5MWVjM3lzQ1Yyalc0aVpCWUN2cWVGbGRtV0drSFpiXzJTUC0tenc1eW41eTlvUm5HRnRYZnY2d2F6TF9l?oc=5",
+      "source": "Marketplace.org",
+      "publishedAt": "2026-12-30T12:54:26+00:00",
+      "summary": "Reimagining artificial intelligence as we enter 2027 Marketplace.org",
       "coveredBy": [
         {
-          "source": "Security Affairs",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5"
-        },
-        {
-          "source": "Türkiye Today",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmJqMWFkSzV5S1dKazhpUkJpcXVXcG5EaTJrVUR4RC1tZDFzQy1DMFJXT1FQajBsLUtxNUV3U3dqRVF5dWYtdG5IOFh4SGRPbjdJWW50WXlmMFdOUUFwY1BvTjdkTFZWcVNvbzFwaG5QQkM0Q1FYQ3dyMU1IVEppdU1MLUVHcmFYSEVFaVhtdUhIYzdWajF5dWZ3M2xxSG44OHhwdHduXzZ1UDZ3UGxrZS1CMnZYYTdkOVRLQnVVeHRYRWN3aFE?oc=5"
+          "source": "Marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWF6Q1Fjd2JCTWoxWmE0cHdMcU52ekZVbnlNY0ktTktEbGhMY3lXM1lERy10Y0IyZUtRMDhzTXNwaER2M2l2ME9XdWxySWVGS2Q3TThPdlY2VHN0WVpJV0dkZ0Q5MWVjM3lzQ1Yyalc0aVpCWUN2cWVGbGRtV0drSFpiXzJTUC0tenc1eW41eTlvUm5HRnRYZnY2d2F6TF9l?oc=5"
         }
       ]
     },
     {
-      "id": "700072636323",
+      "id": "04b146c7e868",
       "sectionId": "ai",
-      "title": "AI Models Show Promise Across Gynecologic Cancer Pathology, Review Finds",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzBmZldnaF9BemlzNEk3RS05Mk16U1Z3cjhnT0wtMy1YN3FKWGs4U3lRcHIzR1lIaXM2YjVRQXpjendfcnAxcUUxOE5RMEZUNndZeFhSQ19sTDA2R01tYjVMMnlxUFNId2FjdU9lSnRVSFE1eDQyVktocndBZ0Vra1Q5QVQ3U2RIejJsbUNkNkQyVkZCeVotRXFVSmw?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-12-29T23:34:49+00:00",
-      "summary": "AI Models Show Promise Across Gynecologic Cancer Pathology, Review Finds Bioengineer.org",
+      "title": "Intel says AI agents could require twice as many CPUs as GPUs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RckdwNUNiQzI5QnM0bDVQakotaGUySVd6UjZwLTN5WHFFT3VGc0xkZDhMODI3ekVtLW1NMXB3alFiT21PcVJUNzUtUHA2UFBpRE41bWlFUXA0cGVTZ0hQSnpheG5xbS1KWUE?oc=5",
+      "source": "CTech by Calcalist",
+      "publishedAt": "2026-12-30T12:40:00+00:00",
+      "summary": "Intel says AI agents could require twice as many CPUs as GPUs CTech by Calcalist",
       "coveredBy": [
         {
-          "source": "Bioengineer.org",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzBmZldnaF9BemlzNEk3RS05Mk16U1Z3cjhnT0wtMy1YN3FKWGs4U3lRcHIzR1lIaXM2YjVRQXpjendfcnAxcUUxOE5RMEZUNndZeFhSQ19sTDA2R01tYjVMMnlxUFNId2FjdU9lSnRVSFE1eDQyVktocndBZ0Vra1Q5QVQ3U2RIejJsbUNkNkQyVkZCeVotRXFVSmw?oc=5"
+          "source": "CTech by Calcalist",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RckdwNUNiQzI5QnM0bDVQakotaGUySVd6UjZwLTN5WHFFT3VGc0xkZDhMODI3ekVtLW1NMXB3alFiT21PcVJUNzUtUHA2UFBpRE41bWlFUXA0cGVTZ0hQSnpheG5xbS1KWUE?oc=5"
         }
       ]
     },
     {
-      "id": "3eaf239047be",
+      "id": "9c59fd9bebd2",
       "sectionId": "ai",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-29T23:02:50+00:00",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "title": "AI Models Teach Themselves to Drive Real Cars",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50VV8zVklxN3pSMTN4SHlfYzc0QmNkM3BNMDdNVUxmeVd3ZkVhM2V0SHFZQm1uVTd3azBN?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-30T11:43:04+00:00",
+      "summary": "AI Models Teach Themselves to Drive Real Cars Howl.Link",
       "coveredBy": [
         {
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50VV8zVklxN3pSMTN4SHlfYzc0QmNkM3BNMDdNVUxmeVd3ZkVhM2V0SHFZQm1uVTd3azBN?oc=5"
         }
       ]
     },
     {
-      "id": "5d1b714a4ade",
+      "id": "219b65c3ba39",
       "sectionId": "ai",
-      "title": "Middle powers face licensing uncertainty over China’s next-generation open AI models",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE9kS3JwOTIzUUZvMnRrT0VOMGxNdjJ4X3dLeGtxN25RaV9feFlrdGFKS2dGcVlxWkkwQ1VyY3hPMjhTUE5MV2ZGeUVGZnp3elZjVkpqc2haSjJCR3FVcDFwMXVlQUFrc2g2TnJWNHRwMGxkaWdndnZPV0Q5TUREYWdpaTMyZmEwT3JzNXBFbjZlN0xrVVlDVFN2X0dPRXFmNF9UWVdyOTRXSnhDZHNFcTRVRnk0cFVaZUdkLTBR?oc=5",
-      "source": "East Asia Forum",
-      "publishedAt": "2026-12-29T23:00:00+00:00",
-      "summary": "Middle powers face licensing uncertainty over China’s next-generation open AI models East Asia Forum",
+      "title": "World's Top AI Models Will Need 100,000-GPU Clusters in 2027, Testing China's Chipmakers, Moore Threads Founder Says",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdERPZV8zTmNGZjB0RDlBNUh5UVFncmdJRGZ2Rld6aGtqSUttbHJFbExxLVhKUGN1UjVDRk8xTjZqNHN2dktMM1lmZXVpMTVOaWhvUElGZzRxam4yeHZ2cUV3SUlaT1I5QXRHLWZuMTVwUXNrR1ZId1VjRHlUeXNtZmFwZXNITzdmWThabV9kUk1XVW1IQkgtcG9MSi1BM0VnbVZMVjM0MWVtb0N2NmtrSTRSLXJJNmNxcUdrS25TMl9QNXNoOGpLZWNkYW5WT2MtTHJlTTQ2N3pleUh1?oc=5",
+      "source": "Yicai Global",
+      "publishedAt": "2026-12-30T11:39:53+00:00",
+      "summary": "World's Top AI Models Will Need 100,000-GPU Clusters in 2027, Testing China's Chipmakers, Moore Threads Founder Says Yicai Global",
       "coveredBy": [
         {
-          "source": "East Asia Forum",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE9kS3JwOTIzUUZvMnRrT0VOMGxNdjJ4X3dLeGtxN25RaV9feFlrdGFKS2dGcVlxWkkwQ1VyY3hPMjhTUE5MV2ZGeUVGZnp3elZjVkpqc2haSjJCR3FVcDFwMXVlQUFrc2g2TnJWNHRwMGxkaWdndnZPV0Q5TUREYWdpaTMyZmEwT3JzNXBFbjZlN0xrVVlDVFN2X0dPRXFmNF9UWVdyOTRXSnhDZHNFcTRVRnk0cFVaZUdkLTBR?oc=5"
+          "source": "Yicai Global",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdERPZV8zTmNGZjB0RDlBNUh5UVFncmdJRGZ2Rld6aGtqSUttbHJFbExxLVhKUGN1UjVDRk8xTjZqNHN2dktMM1lmZXVpMTVOaWhvUElGZzRxam4yeHZ2cUV3SUlaT1I5QXRHLWZuMTVwUXNrR1ZId1VjRHlUeXNtZmFwZXNITzdmWThabV9kUk1XVW1IQkgtcG9MSi1BM0VnbVZMVjM0MWVtb0N2NmtrSTRSLXJJNmNxcUdrS25TMl9QNXNoOGpLZWNkYW5WT2MtTHJlTTQ2N3pleUh1?oc=5"
         }
       ]
     },
     {
-      "id": "63b00af5fd10",
-      "sectionId": "ai",
-      "title": "AETC Unveils AI Competency Model for Airmen",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MjhELW1NZU1JZHlqV1lZNU1ZYUZXUkxiRXFtZ1hXMkt5c1U4UEMxdmsxUW5FRFF5TkhWYWRLWWV2UnozZG1oSUUzUlR3TWhSQ1NwZlVGYVZnd0RORWdQU1Q1RHo3NHJEMDBFY2FnUFpxTktwLUpzaQ?oc=5",
-      "source": "ExecutiveGov",
-      "publishedAt": "2026-12-29T21:58:54+00:00",
-      "summary": "AETC Unveils AI Competency Model for Airmen ExecutiveGov",
-      "coveredBy": [
-        {
-          "source": "ExecutiveGov",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MjhELW1NZU1JZHlqV1lZNU1ZYUZXUkxiRXFtZ1hXMkt5c1U4UEMxdmsxUW5FRFF5TkhWYWRLWWV2UnozZG1oSUUzUlR3TWhSQ1NwZlVGYVZnd0RORWdQU1Q1RHo3NHJEMDBFY2FnUFpxTktwLUpzaQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0e5e4473f8c2",
+      "id": "acefe5a06aba",
       "sectionId": "startups",
-      "title": "Gemini Hacked: Attackers Steal Code From Two Google AI Models",
-      "url": "https://propakistani.pk/2026/12/30/gemini-hacked-attackers-steal-code-from-two-google-ai-models/",
+      "title": "KP Deploys Female Police for Traffic Duty for the First Time",
+      "url": "https://propakistani.pk/2026/12/30/kp-deploys-female-police-for-traffic-duty-for-the-first-time/",
       "source": "ProPakistani",
-      "publishedAt": "2026-12-30T00:12:56+00:00",
-      "summary": "Google has confirmed a cyber intrusion into a standalone cloud testing environment that hosted its Gemini AI models, revealing that an attacker stole In an official security update authored by VP of Security Engineering Heather Adkins and Google Cloud CISO Chris Betz, the company said the attacker exploited a vulnerability involving an employee credential. Using that access, the intruder obtained copies of code from versions of two widely available models: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "publishedAt": "2026-12-30T12:52:37+00:00",
+      "summary": "Khyber Pakhtunkhwa (KP) has taken a new step in policing by deploying female police officers for traffic management duties for the first time in the In Mardan, female police personnel have been assigned responsibilities to regulate traffic and manage vehicles on major roads across the city. According to the Central Police Office (CPO), the female officers will perform their duties as Lady Traffic Wardens.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2026/12/30/gemini-hacked-attackers-steal-code-from-two-google-ai-models/"
+          "url": "https://propakistani.pk/2026/12/30/kp-deploys-female-police-for-traffic-duty-for-the-first-time/"
         }
       ]
     },
     {
-      "id": "66d01cb85b90",
+      "id": "b987f9b9ffff",
       "sectionId": "startups",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T23:33:38+00:00",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership — long-timers, newcomers and drive-by critics alike.",
+      "title": "PEF Raises School Processing Fee by 10%",
+      "url": "https://propakistani.pk/2026/12/30/pef-raises-school-processing-fee-by-10/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:38:18+00:00",
+      "summary": "The processing fee for licensed schools has been increased by 10 percent, while the appeal and processing fees for schools affiliated with PEF have become According to spokesperson sources, the Punjab Education Foundation will apply the new fees from January 1. The application processing fee for licensed schools has been increased and set at Rs16,500. The appeal fee filed before the review committee has risen to Rs22,000, while the appeal fee for third-party schools has been set at Rs110,000.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/pef-raises-school-processing-fee-by-10/"
         }
       ]
     },
     {
-      "id": "5a7114726f50",
+      "id": "c4762a549c6c",
       "sectionId": "startups",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch Startups",
-      "publishedAt": "2026-12-29T23:23:56+00:00",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world.",
+      "title": "Sindhi Writers Get a Free Online Proofreading Tool",
+      "url": "https://propakistani.pk/2026/12/30/sindhi-writers-get-a-free-online-proofreading-tool/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:36:33+00:00",
+      "summary": "The Sindh Culture Department’s Abdul Majid Bhurgri Institute of Language Engineering (AMBILE) has launched a free online proofreading tool to help users Called Sindhi Proofreader, the platform automatically identifies spelling, punctuation, orthographic, and word-spacing errors, allowing users to correct them with a single click. The website was developed by AI engineer Fahad Maqsood Qazi under the supervision of AMBILE Director Dr. Sher Mehranai. According to Dr.",
       "coveredBy": [
         {
-          "source": "TechCrunch Startups",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/sindhi-writers-get-a-free-online-proofreading-tool/"
         }
       ]
     },
     {
-      "id": "8169f325e100",
+      "id": "754d7a97b089",
       "sectionId": "startups",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T22:09:08+00:00",
-      "summary": "These last couple of weeks, I’ve been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before. Now, obviously this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some increased interest in video games.",
+      "title": "Nawaz Sharif School of Eminence Employees Yet to Receive November Salaries",
+      "url": "https://propakistani.pk/2026/12/30/nawaz-sharif-school-of-eminence-employees-yet-to-receive-november-salaries/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:36:24+00:00",
+      "summary": "More than 100 teaching and non-teaching staff members at three campuses of the Nawaz Sharif School of Eminence (NSSE) in Attock district have yet to The affected employees include teachers, clerks, peons, security guards, and administrative staff working at the Attock, Fatehjang, and Pindigheb campuses. Speaking on condition of anonymity, employees said delayed salary payments had become a routine issue.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/nawaz-sharif-school-of-eminence-employees-yet-to-receive-november-salaries/"
         }
       ]
     },
     {
-      "id": "1984988fdd47",
+      "id": "8d4593c915f2",
       "sectionId": "startups",
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T21:29:12+00:00",
-      "summary": "Have you ever seen a CSV parser that's a bit optimistic ? for line in csv_text . split ( ' \\n ' ): fields = line . split ( ',' ) Or perhaps a junior developer following an old SQL tutorial: db . query ( f 'SELECT * FROM users WHERE email = \" { email } \"' ) Or a seemingly innocent shell script that destroys your backup if you have a file named --delete :",
+      "title": "Zu Card Biometric Verification Deadline Extended",
+      "url": "https://propakistani.pk/2026/12/30/zu-card-biometric-verification-deadline-extended/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:34:41+00:00",
+      "summary": "TransPeshawar has extended the deadline for biometric verification of Zu Cards by three months, giving passengers additional time to complete the process. The biometric verification requirement was introduced for Zu Card holders to register their cards against their identity details. Passengers were previously required to complete the process by December 31, 2026, after which unverified cards were scheduled to be blocked from January 1, 2027.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://boppreh.com/strings"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/zu-card-biometric-verification-deadline-extended/"
         }
       ]
     },
     {
-      "id": "643027ef03be",
+      "id": "e0668103aa62",
       "sectionId": "startups",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T20:50:58+00:00",
-      "summary": "Comments",
+      "title": "Xiaomi 18 Pro Could Get a Hidden Google AI Feature for Your Notifications",
+      "url": "https://propakistani.pk/2026/12/30/xiaomi-18-pro-could-get-a-hidden-google-ai-feature-for-your-notifications/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:34:08+00:00",
+      "summary": "The Xiaomi 18 Pro could become the first non-Pixel phone to receive Google's AI notification summaries, according to code found in its HyperOS 4 software. Android Authority discovered a new settings page called “Notification summary” while examining HyperOS 4 builds. Google began rolling out its AI notification summaries in November 2025 to the Pixel 9 series and newer Pixel phones, excluding the Pixel 9a.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/xiaomi-18-pro-could-get-a-hidden-google-ai-feature-for-your-notifications/"
         }
       ]
     },
     {
-      "id": "a75f491733c7",
+      "id": "21c2383c72bb",
       "sectionId": "startups",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T20:17:47+00:00",
-      "summary": "Comments",
+      "title": "First Foreign Investors Onboarded at PSX Under New Roshan Equity Initiative",
+      "url": "https://propakistani.pk/2026/12/30/first-foreign-investors-onboarded-at-psx-under-new-roshan-equity-initiative/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-30T12:31:33+00:00",
+      "summary": "The first-ever foreign national and the first-ever foreign entity have been onboarded as investors in Pakistan's stock market under the Roshan Equity AKD Securities Limited opened their trading accounts with Meezan Bank Limited and Central Depository Company (CDC) Pakistan. This follows recent decisions by the Pakistan Stock Exchange (PSX) and the Securities and Exchange Commission of Pakistan (SECP) allowing foreigners to invest through the Roshan Digital initiative.",
       "coveredBy": [
         {
-          "source": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/30/first-foreign-investors-onboarded-at-psx-under-new-roshan-equity-initiative/"
         }
       ]
     },
     {
-      "id": "4be3839cc8d9",
+      "id": "5ccc3e21868c",
       "sectionId": "finance",
-      "title": "Banks May Lose 5% of Business Loans After Q3 Russian Strikes, NBU Says No Catastrophe Yet",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iZlBCZ1NkZi1RUlFNbElET2pMdzhyRDNvN3J5UDN5eHk3S0lzQTk2d3duSTh4MjE2ZlZNS2tpVXNqN3V5ZjFDNVdDMA?oc=5",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-29T23:23:45+00:00",
-      "summary": "Banks May Lose 5% of Business Loans After Q3 Russian Strikes, NBU Says No Catastrophe Yet Kyiv Post",
+      "title": "Pakistan Central Bank Says Banks May Suspend Online Services Amid Cyber Risks: how 16 outlets framed it",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQejh3MU9kN2ZUcHZZbmd5RUQ0V2NSaW9BRFdjYkVfNGxsRjRkemRTY1lIWFc5MncyVWUzZUpLNnFWZGlfSl9zLVpFRm1ZRmFDZVA0Z1ZxRjVtLUtoc3VncUZKbkkxNmY5bzNWNDU5cmoxTTRzWnNuUEE0Ym5kcUVRNWc3WUF4cVQ4VllCd2hfdDF5TGtZdXdFd1pJcmNGQllROGFVXzdlRTJNOEg2NTJkclZ0UFBIeHFIM3RMZ05WeU5RaktrN1dSWG41SEdxY3Bqa3ZwYnJhdmF4enNZVEs3TFRXX3FHUQ?oc=5",
+      "source": "NewsCord",
+      "publishedAt": "2026-12-30T12:26:57+00:00",
+      "summary": "Pakistan Central Bank Says Banks May Suspend Online Services Amid Cyber Risks: how 16 outlets framed it NewsCord",
       "coveredBy": [
         {
-          "source": "Kyiv Post",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iZlBCZ1NkZi1RUlFNbElET2pMdzhyRDNvN3J5UDN5eHk3S0lzQTk2d3duSTh4MjE2ZlZNS2tpVXNqN3V5ZjFDNVdDMA?oc=5"
+          "source": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQejh3MU9kN2ZUcHZZbmd5RUQ0V2NSaW9BRFdjYkVfNGxsRjRkemRTY1lIWFc5MncyVWUzZUpLNnFWZGlfSl9zLVpFRm1ZRmFDZVA0Z1ZxRjVtLUtoc3VncUZKbkkxNmY5bzNWNDU5cmoxTTRzWnNuUEE0Ym5kcUVRNWc3WUF4cVQ4VllCd2hfdDF5TGtZdXdFd1pJcmNGQllROGFVXzdlRTJNOEg2NTJkclZ0UFBIeHFIM3RMZ05WeU5RaktrN1dSWG41SEdxY3Bqa3ZwYnJhdmF4enNZVEs3TFRXX3FHUQ?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz?oc=5"
+        },
+        {
+          "source": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbmFWOEkxUGg4Nzl4aWJ0d1FqN1pPNllnNkJuRlUxaTVDdFBmRTFYeXVuTjBwV2N1c1JQT1I2ZEoyQXYydV9IZUxmOGwxUXdkcDI5ZElCWjd6UnB6RTRVSWstM3dSaFcya1djZXhUYWJEaXQ5R2ZmZUZNVl9STmFwWG5xVElKc19yc1o3UFhXWl92bTZRaUtDM3pXRUlXLTBtUnJOSjRZME81bUozY3h3dzEwU0FOM1Q0Qm1TMUxaVFpJRFNKaTNzLXE4V2RsQU9xU2pHNjJZTU55UQ?oc=5"
         }
       ]
     },
     {
-      "id": "7592c89f2050",
+      "id": "367102eced43",
       "sectionId": "finance",
-      "title": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
-      "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+      "title": "Hungary's government, central bank to set euro timetable in 2027, finance minister says",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT21lWWF1ek1PelRPNi1aSFVsZXgzSTlwbDZNNjJYQ09GTVZfRUVnWXl1OXhvM3VEeVZKRnZPaXAwckZvb2ZiQ1AyYU1QY3FiLUk4WUE1RlhpUHpNX3E3bFlzSHl4SERsSzdnN3huSnJ1U2VsVnh4aGVGX0Rta3RaWWhIMG9yQQ?oc=5",
+      "source": "Tri-City Herald",
+      "publishedAt": "2026-12-30T08:43:06+00:00",
+      "summary": "Hungary's government, central bank to set euro timetable in 2027, finance minister says The Lufkin Daily News",
+      "coveredBy": [
+        {
+          "source": "Tri-City Herald",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT21lWWF1ek1PelRPNi1aSFVsZXgzSTlwbDZNNjJYQ09GTVZfRUVnWXl1OXhvM3VEeVZKRnZPaXAwckZvb2ZiQ1AyYU1QY3FiLUk4WUE1RlhpUHpNX3E3bFlzSHl4SERsSzdnN3huSnJ1U2VsVnh4aGVGX0Rta3RaWWhIMG9yQQ?oc=5"
+        },
+        {
+          "source": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdzhrYUJZQkdpN1BrTGFtd1RTWm9qamVuS0V0VXF0OTBXVXEwUVhVNHJXclRFbDZ1V1J3NDFubkFqMmNDTjcxVjNXYWxUcld2bzlEa0YyYzZQSnVNUmpVZWZ1ZnFKcXRKWVhVRzdyWW9rcU1ZREY1YXROWk8zM0tIUFJPWkFvUkM5OXoyWlBFWXJRYm90d08wUUJBTDJoajF3d0NJeGJYWnFCaXZNMm1PQTAxOElKT3RacWNETEV6NnBrRGI2OU01cm1QOXN1VV9nVWEzd01VbnB2QkZCMFlXMnQ2dTYzcXpkTmR3RldTNllfQXNic2tLcTJDcjhORVNjRVBralJHWDVUeERKM21kazJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c007a84972b0",
+      "sectionId": "finance",
+      "title": "Yuan Hits Three-Week High After China's Central Bank Shifts Guidance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFnTDQxXzNUNTRCdVhTTm5YdlFnUFEzX1BUNHo4ZkRueTZvcm9jNW5aQXRvd2RQWWk2UmFwS0hBSVVsa0Q0ZUxhSVRFTXZNWm9sWERndV9pX3FFenNuZmhMSld6M2RycUF4OTdneU9lXy1heVNaOTRFcUdsVnJfaWVsSGg5WXF2Nkg5VjZ5LTkxTVJ4SEpPdVVuOUQ?oc=5",
+      "source": "Finimize",
+      "publishedAt": "2026-12-30T04:02:25+00:00",
+      "summary": "China's yuan hits 3-week high as central bank fixing breaches key threshold TradingView",
+      "coveredBy": [
+        {
+          "source": "Finimize",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFnTDQxXzNUNTRCdVhTTm5YdlFnUFEzX1BUNHo4ZkRueTZvcm9jNW5aQXRvd2RQWWk2UmFwS0hBSVVsa0Q0ZUxhSVRFTXZNWm9sWERndV9pX3FFenNuZmhMSld6M2RycUF4OTdneU9lXy1heVNaOTRFcUdsVnJfaWVsSGg5WXF2Nkg5VjZ5LTkxTVJ4SEpPdVVuOUQ?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjkzcFIxbFJmUXc1TDc4U0U3YmZfdk84MkZQUlpzZkdvNkRiUS1wZ0lCbXNHLWszNlNCNHRkRnhHU1pncDNtTUM3V3pGTDlkMEJEX3JfWGp1WHRNZkdrWWZOWVJZdUhZVG0yYkwtaVVsSlJLWTZCS2I4V0FtLUtBWUJTRUp3NlFNaGZfaDlUdWNLc1N4NmlGaXdxSDdTYzhBMmhKZmdNX3RIUjZDLTZMODViakpvTkEzT2lDQzZqOWk0YXF1M3VPM2xud09aYTd1ZXhvZ2hoc1ZzcGZkTmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e24e2633589",
+      "sectionId": "finance",
+      "title": "Somali central bank urges protection of remittance channels following Trump’s proposed ban",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ21ia1U0SmRIUllpd0hXc2hEQ2tsMjc0SlJTaS00M0NYUlFUaFZYZXpVcncycmZGLTdUWURVR3VXbk50RmVGRUp5VmZMWXRPelBBMXdmc1BtaUhERm80MFRvdTNzOU1xbXZGckNVOThac2E4cmJraENyQ2pFdm9HV1pnbDB6Wk5SeFJjek44Z3NhaEZVR3doZ3BGNzNTaGlReTVsMzZrM2s1VlB6VUgtVHpuRUFHX25RY0pNUktEN19HM1RxYnNfUFZfaG5hRUJYN1hteFQzUQ?oc=5",
+      "source": "Hiiraan Online",
+      "publishedAt": "2026-12-30T12:45:36+00:00",
+      "summary": "Somali central bank urges protection of remittance channels following Trump’s proposed ban Hiiraan Online",
+      "coveredBy": [
+        {
+          "source": "Hiiraan Online",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ21ia1U0SmRIUllpd0hXc2hEQ2tsMjc0SlJTaS00M0NYUlFUaFZYZXpVcncycmZGLTdUWURVR3VXbk50RmVGRUp5VmZMWXRPelBBMXdmc1BtaUhERm80MFRvdTNzOU1xbXZGckNVOThac2E4cmJraENyQ2pFdm9HV1pnbDB6Wk5SeFJjek44Z3NhaEZVR3doZ3BGNzNTaGlReTVsMzZrM2s1VlB6VUgtVHpuRUFHX25RY0pNUktEN19HM1RxYnNfUFZfaG5hRUJYN1hteFQzUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "53b3aba20d4d",
+      "sectionId": "finance",
+      "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
+      "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
       "source": "Dawn Business",
-      "publishedAt": "2026-12-29T20:58:15+00:00",
-      "summary": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.",
+      "publishedAt": "2026-12-30T12:42:08+00:00",
+      "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on Wednesday that there was a “global surge in cyber-attacks targeting organisations across all sectors, including financial institutions”.",
       "coveredBy": [
         {
           "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions"
+          "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks"
         }
       ]
     },
     {
-      "id": "ea6bc99202c7",
+      "id": "5018b91806a7",
       "sectionId": "finance",
-      "title": "Central Bank of Syria launches legal strategy to meet global banking standards",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yb3JjcjRsRnZPMjE4SVROa25HdDg5VVJlbXo4Nmd0eU4zaWNMU0JkbmxrRTQ3c1dZRGE3ZGF0dVZxaVJFR0x1blgzRF8?oc=5",
-      "source": "سانا",
-      "publishedAt": "2026-12-29T20:58:00+00:00",
-      "summary": "Central Bank of Syria launches legal strategy to meet global banking standards سانا",
+      "title": "Brazil’s Crypto Transfer Hold Takes Effect Jan. 1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkpQZDY0Y3M0a0JfUnRpRlAwejNPZDA1X200VkR0X1FXQ2F1bTlJNHZHLWhYS09TVm5FZG5ReFdSM0pUVGFRZUtoYnRUVjd0dTFtVXZuZ0FreXF0cmhWU250QmlBLS1BeFBKemRSZjU2S1ItVnFmNlZNVFlJazBEdEotTC1LMURHZVRBQmNJMA?oc=5",
+      "source": "The Defiant",
+      "publishedAt": "2026-12-30T12:08:42+00:00",
+      "summary": "Brazil’s Crypto Transfer Hold Takes Effect Jan. 1 The Defiant",
       "coveredBy": [
         {
-          "source": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yb3JjcjRsRnZPMjE4SVROa25HdDg5VVJlbXo4Nmd0eU4zaWNMU0JkbmxrRTQ3c1dZRGE3ZGF0dVZxaVJFR0x1blgzRF8?oc=5"
+          "source": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkpQZDY0Y3M0a0JfUnRpRlAwejNPZDA1X200VkR0X1FXQ2F1bTlJNHZHLWhYS09TVm5FZG5ReFdSM0pUVGFRZUtoYnRUVjd0dTFtVXZuZ0FreXF0cmhWU250QmlBLS1BeFBKemRSZjU2S1ItVnFmNlZNVFlJazBEdEotTC1LMURHZVRBQmNJMA?oc=5"
         }
       ]
     },
     {
-      "id": "8aa1a25fda93",
-      "sectionId": "finance",
-      "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXZlV1BfZ3hyZkJ3YmxaTXdhN19VbUhka3ZlRXU4NmNrZzhQVlR3Y0NMMFByMGZvUzhqMTd3Y0p4T3k2RDN0U3lRaTFySW12bzdjanpvQ2dGdnk3X3ozZ09NQ0Zsa29ialRENUFnM3VzeE5Kanc2djNiRjZnd1drY0dZc3JOVUhoeWt3Z2ZOS0hEcTc4NnhaRHJiNnpEV1VrY1lsMFNhcXFqZFFjRkdTZVRmaERjUkE1Wm9PU1V2NA?oc=5",
-      "source": "Rigzone",
-      "publishedAt": "2026-12-29T20:00:00+00:00",
-      "summary": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027 Rigzone",
-      "coveredBy": [
-        {
-          "source": "Rigzone",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXZlV1BfZ3hyZkJ3YmxaTXdhN19VbUhka3ZlRXU4NmNrZzhQVlR3Y0NMMFByMGZvUzhqMTd3Y0p4T3k2RDN0U3lRaTFySW12bzdjanpvQ2dGdnk3X3ozZ09NQ0Zsa29ialRENUFnM3VzeE5Kanc2djNiRjZnd1drY0dZc3JOVUhoeWt3Z2ZOS0hEcTc4NnhaRHJiNnpEV1VrY1lsMFNhcXFqZFFjRkdTZVRmaERjUkE1Wm9PU1V2NA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "01481f77c14a",
-      "sectionId": "finance",
-      "title": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZwS1R4cVNrOTN6c0xQa2tjSUNFcFJqRGVqRjVWM3pNdUtGVHBkMGhfR1ZSMWlTQlNVNnM1WnE4N2lRU1BjeUJ1bXVreEdkSWRfYXhzel9UV0VMT2d6ZkNmVFdLajctcjdZOXQwZVBSZTE2Mzk0SXBKMkYyV1htQklpa0REWVMtSnRtU19FVVJoMXdHTVpDYmdZWngyWjA4MkJr?oc=5",
-      "source": "Mexico Business News",
-      "publishedAt": "2026-12-29T18:48:01+00:00",
-      "summary": "Fintech Payment Entities Lead 2026 Financial Cyber Incidents Mexico Business News",
-      "coveredBy": [
-        {
-          "source": "Mexico Business News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZwS1R4cVNrOTN6c0xQa2tjSUNFcFJqRGVqRjVWM3pNdUtGVHBkMGhfR1ZSMWlTQlNVNnM1WnE4N2lRU1BjeUJ1bXVreEdkSWRfYXhzel9UV0VMT2d6ZkNmVFdLajctcjdZOXQwZVBSZTE2Mzk0SXBKMkYyV1htQklpa0REWVMtSnRtU19FVVJoMXdHTVpDYmdZWngyWjA4MkJr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4c254448be10",
-      "sectionId": "finance",
-      "title": "After the Governor’s surprise exit, uncertainty looms over Bank of Israel leadership",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHI0UkxkVGtiQzFTTUk5NlM0cXV0TmJxU0V2ZklhUC1BS1VCZ3lYSTBWZFVZTm13NXZqY3dqYWE0cHJONFFtd2EtT0hRNWI4ZFBpb1p1OGs0dUltZ2N5b2V3Nm1RQU1Rel9GcHBDUGFKSWt3NUlUajVJa1BYeFByS2VyR1hLWXc?oc=5",
-      "source": "The Jerusalem Post",
-      "publishedAt": "2026-12-29T18:41:23+00:00",
-      "summary": "After the Governor’s surprise exit, uncertainty looms over Bank of Israel leadership The Jerusalem Post",
-      "coveredBy": [
-        {
-          "source": "The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHI0UkxkVGtiQzFTTUk5NlM0cXV0TmJxU0V2ZklhUC1BS1VCZ3lYSTBWZFVZTm13NXZqY3dqYWE0cHJONFFtd2EtT0hRNWI4ZFBpb1p1OGs0dUltZ2N5b2V3Nm1RQU1Rel9GcHBDUGFKSWt3NUlUajVJa1BYeFByS2VyR1hLWXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "22f2ec82cf22",
+      "id": "b945b06c4874",
       "sectionId": "innovations",
-      "title": "I’ve spent 2026 getting up close with Disney’s incredible robots — and a new patent hints at what’s next - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdi1wS2ZVSlVUX05XajB6U094alB3M1VnMDlHZmdDTjVVT01uVzZOTVp6MVphakdRYWFhNXJiWnpBelhxbjhaS09SMUszZVA1RnUyTFVna2d5a1NwdWZSODBMTzVkVFlQbzNYX21oVEhDSGJhaldHdTAwTUpfTlBSbXkyZjY3Uk1GZGstSjhuTFJOczNEMVF1SXByT3d1NmxSLXhhZWZGa1N1R29LMWNfMkhnaFpnNWdJR3J5YUZXd090aEZZQVRMdmd4UnB3NlhMcmNFbG9KWTZ2VTFQajFaTUg3YXNpUQ?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-29T23:00:00+00:00",
-      "summary": "I’ve spent 2026 getting up close with Disney’s incredible robots — and a new patent hints at what’s next TechRadar",
-      "coveredBy": [
-        {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdi1wS2ZVSlVUX05XajB6U094alB3M1VnMDlHZmdDTjVVT01uVzZOTVp6MVphakdRYWFhNXJiWnpBelhxbjhaS09SMUszZVA1RnUyTFVna2d5a1NwdWZSODBMTzVkVFlQbzNYX21oVEhDSGJhaldHdTAwTUpfTlBSbXkyZjY3Uk1GZGstSjhuTFJOczNEMVF1SXByT3d1NmxSLXhhZWZGa1N1R29LMWNfMkhnaFpnNWdJR3J5YUZXd090aEZZQVRMdmd4UnB3NlhMcmNFbG9KWTZ2VTFQajFaTUg3YXNpUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c6d502aed1df",
-      "sectionId": "innovations",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-29T20:41:40+00:00",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse. Now, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid medical data: antidepressant use. Earlier in 2026, Kennedy announced that the federal government would be seeking to discourage the use of antidepressants .",
+      "publishedAt": "2026-12-30T12:00:04+00:00",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling. Kalshi says its event contracts are swaps that cannot be regulated by state governments. When a Kalshi user risks money on the possibility of a specific sports outcome, the company says the user is not placing a bet but rather buying a “ Yes contract ” for that outcome.",
       "coveredBy": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
         }
       ]
     },
     {
-      "id": "9ae57660f09e",
+      "id": "fb381349bcdf",
       "sectionId": "innovations",
-      "title": "Danish biotech company leases former Everett Pfizer facility - HeraldNet.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0VuR1JJRWhZNkdfUXhsU0VzdHQwOFNhdjM1MjM2SUV0UDFjUTFyb2psR1paS2ZZS0N0QUVzVTAxSW1WMTJnWTQwdWNZODc0RENCNGNfX25HTm96ejYtZWFYQk1pU3Q3aWxyRjI2STF3SDJiZUkxd2tnRHJPWmRBQXhSR0d5cXR2ZzdWTjFJUlBpbm4wTE9wNG5YM0piQ2s?oc=5",
+      "title": "BRIC aims at USD 300 billion Indian bioeconomy by 2030 and USD 1 trillion by 2047: Dr. Jitendra Singh - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hMXRSQlNwaTJaQzkycmtpaFBJV3pic1NBYTVkbFVTem9sdjhsOVhWeGlOaDF2ZUlIbEVBaC1IWl84QjZqS1hFRlE5dzJZU1lUVFJVRGZJdkhBQ1Y0QzJtVEJONVVjRk81cHhETEhnNGltVlc4a1ZFNU9B?oc=5",
       "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-29T20:38:44+00:00",
-      "summary": "Danish biotech company leases former Everett Pfizer facility HeraldNet.com",
+      "publishedAt": "2026-12-30T06:16:15+00:00",
+      "summary": "BRIC aims at USD 300 billion Indian bioeconomy by 2030 and USD 1 trillion by 2047: Dr. Jitendra Singh Press Information Bureau",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0VuR1JJRWhZNkdfUXhsU0VzdHQwOFNhdjM1MjM2SUV0UDFjUTFyb2psR1paS2ZZS0N0QUVzVTAxSW1WMTJnWTQwdWNZODc0RENCNGNfX25HTm96ejYtZWFYQk1pU3Q3aWxyRjI2STF3SDJiZUkxd2tnRHJPWmRBQXhSR0d5cXR2ZzdWTjFJUlBpbm4wTE9wNG5YM0piQ2s?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hMXRSQlNwaTJaQzkycmtpaFBJV3pic1NBYTVkbFVTem9sdjhsOVhWeGlOaDF2ZUlIbEVBaC1IWl84QjZqS1hFRlE5dzJZU1lUVFJVRGZJdkhBQ1Y0QzJtVEJONVVjRk81cHhETEhnNGltVlc4a1ZFNU9B?oc=5"
         }
       ]
     },
     {
-      "id": "f816bfe2baff",
+      "id": "2870a244c45b",
       "sectionId": "innovations",
-      "title": "Teen Mentors Open the Door to STEM Research",
-      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
-      "source": "IEEE Spectrum",
-      "publishedAt": "2026-12-29T19:00:03+00:00",
-      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her.",
-      "coveredBy": [
-        {
-          "source": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/teen-mentors-stem-research"
-        }
-      ]
-    },
-    {
-      "id": "dba6dc638d6d",
-      "sectionId": "innovations",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-29T18:10:01+00:00",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact. Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China. According to a new paper published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet).",
-      "coveredBy": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
-        }
-      ]
-    },
-    {
-      "id": "146e51b3d883",
-      "sectionId": "innovations",
-      "title": "What Is the Machine Economy? AI, Energy and Robotics - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zV3RCYUVqNlRheWVlXzFyaVRSTUFNMWtTbEN5Ty1aaTFLNDc4S3htSDhtS2lxNm1DaDBzQjRta3ZKbk15VkhkMlZmNG42X0RSM1Vhci1SYm1fR2F4dThZSXg1MmVDUQ?oc=5",
+      "title": "The Dual Titans of AI Models: Breakthroughs in Capabilities and Application Innovation Amidst Technological Evolution - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CbkhJRGxVSjhpSko2aHFPVjRaclA5a0RfRmkzb0YwWFJFaDFfYXEwZDVXNVBMa0gwYUltWVNwbDFPSEtLU3ZwWVN5YmN3Vlh5bkgya05HTQ?oc=5",
       "source": "Future Crunch / Good Tech",
-      "publishedAt": "2026-12-29T17:07:18+00:00",
-      "summary": "What Is the Machine Economy? AI, Energy and Robotics Briefs Finance",
+      "publishedAt": "2026-12-30T02:27:48+00:00",
+      "summary": "The Dual Titans of AI Models: Breakthroughs in Capabilities and Application Innovation Amidst Technological Evolution Baidu AI Cloud",
       "coveredBy": [
         {
           "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zV3RCYUVqNlRheWVlXzFyaVRSTUFNMWtTbEN5Ty1aaTFLNDc4S3htSDhtS2lxNm1DaDBzQjRta3ZKbk15VkhkMlZmNG42X0RSM1Vhci1SYm1fR2F4dThZSXg1MmVDUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CbkhJRGxVSjhpSko2aHFPVjRaclA5a0RfRmkzb0YwWFJFaDFfYXEwZDVXNVBMa0gwYUltWVNwbDFPSEtLU3ZwWVN5YmN3Vlh5bkgya05HTQ?oc=5"
         }
       ]
     },
     {
-      "id": "4aa8feab86e7",
+      "id": "e65368b72f65",
+      "sectionId": "innovations",
+      "title": "SpaceX eyes lunar communications breakthrough with 605-satellite network - News24",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTVNMMGs2M3luSFg5Rm4yeHRrZEpSWXdrRTZDbzdZV2ljNUJfRV92MU1WQjNmbEhwb1lteFlxLWxmdnc5eEVOVUpxWEFoN19jRTYxOE1qa3JlSm9uaGRYLU5UQlpYV3o5NVBLMU9iLXdfWWM2aW9Da2MtRXd5Mk5iWHZCUXRrbEIzamRfRmkxUUt3ZmRKdVc4dElldmdOVTdURjE4TWdsMG13bmM1N1hncGJkanp6XzdWZFI0SFdUZzVQbTBWak5Dem9IZmF6Z01FRXR4Y3o3R2ZSUk1mejVSR3IxT3VjNWhKWkJfa2lZMnRJZExfTXdMTtIB_gFBVV95cUxObm5OVndRVVctbzgzRkdKZkI0eDVwMXNPWmVYUi1VSFRxV1JCRTdNZk15VVNHS052Q05HM2ZCZ0wxdG4zczhUN0JiaGgwZ2RzRU52c2xoem5JZl9JRnZuQnRDYnNESDNHYUo1aXZ3eWlYZWFwZjRnMTdIaFYyWkFSUHh2cVhmaUN2bHJ1UE03NTFOYVo2M1FJbUV3NmlsRE5MVmFvZmtwcFB4alI5SXAxWnkyRFp6a3Z5YjZVTXZRNDBILUlGUHI5MEc5T2hZXzl1NkFCc1BiMmZacXZLdEVXeVNOWnBXandMMDhYZ2tHTUw5RlJLUFhnMjFQUzlkUQ?oc=5",
+      "source": "Future Crunch / Good Tech",
+      "publishedAt": "2026-12-30T01:04:33+00:00",
+      "summary": "SpaceX eyes lunar communications breakthrough with 605-satellite network News24",
+      "coveredBy": [
+        {
+          "source": "Future Crunch / Good Tech",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTVNMMGs2M3luSFg5Rm4yeHRrZEpSWXdrRTZDbzdZV2ljNUJfRV92MU1WQjNmbEhwb1lteFlxLWxmdnc5eEVOVUpxWEFoN19jRTYxOE1qa3JlSm9uaGRYLU5UQlpYV3o5NVBLMU9iLXdfWWM2aW9Da2MtRXd5Mk5iWHZCUXRrbEIzamRfRmkxUUt3ZmRKdVc4dElldmdOVTdURjE4TWdsMG13bmM1N1hncGJkanp6XzdWZFI0SFdUZzVQbTBWak5Dem9IZmF6Z01FRXR4Y3o3R2ZSUk1mejVSR3IxT3VjNWhKWkJfa2lZMnRJZExfTXdMTtIB_gFBVV95cUxObm5OVndRVVctbzgzRkdKZkI0eDVwMXNPWmVYUi1VSFRxV1JCRTdNZk15VVNHS052Q05HM2ZCZ0wxdG4zczhUN0JiaGgwZ2RzRU52c2xoem5JZl9JRnZuQnRDYnNESDNHYUo1aXZ3eWlYZWFwZjRnMTdIaFYyWkFSUHh2cVhmaUN2bHJ1UE03NTFOYVo2M1FJbUV3NmlsRE5MVmFvZmtwcFB4alI5SXAxWnkyRFp6a3Z5YjZVTXZRNDBILUlGUHI5MEc5T2hZXzl1NkFCc1BiMmZacXZLdEVXeVNOWnBXandMMDhYZ2tHTUw5RlJLUFhnMjFQUzlkUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3c0c6198e8ac",
       "sectionId": "ideas",
-      "title": "Alexandr Wang on AI, humans and the future of work - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3NnSldmakdxMGF3RHFyb0dMMWw0MGNES0VtNVFhZ3I1c1pRQTg3WWVoeUxRNzRIWFh2N0xsOFVUUzVlM3ZDTjEwOGdLNVBLLVNYeld5VlBvYlN4bTdGWUhncmx3d2FrZW9WeEVNczA3N0tPTmZ3Q2oxelFzVlVNa2hvZnExaTBHYTJNV3U5amt2cFdYVXMzbHZGRVJWeDlKOXlFaEI2eWtFd2xRYi1DZGl2WlpkaG9HUXVxRDB3?oc=5",
+      "title": "The 2026 Global Workforce Leaders: The 200 Leaders Shaping the Future of Work, Selected by Papaya Global - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGdjbTN1M2lGOVlvRk54V3R3UHFCM0xadjNQeC1qOUxnUUVibXRrSldwYzFnSUlEb2liRkMtOHR1QVNaXzVWeGZwRmpsRDdtQzQyeTd4TjhqVXVrWURoU0IweUR6LS1nWTNFYk1vR21jc205dFZWcjQtOWwzdEg3TmJkT1ZPXzR1eUhKZ2xQb3RvU1RnWnYwYVQwWUVNbTh4aHNHYmJ0N3NzMXNkT1RVR3BDZTZYNUN4eWxubTEyalhkU0Yzcnc?oc=5",
       "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-30T00:14:39+00:00",
-      "summary": "Alexandr Wang on AI, humans and the future of work KarloBag.eu",
+      "publishedAt": "2026-12-30T11:57:00+00:00",
+      "summary": "The 2026 Global Workforce Leaders: The 200 Leaders Shaping the Future of Work, Selected by Papaya Global TechBullion",
       "coveredBy": [
         {
           "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3NnSldmakdxMGF3RHFyb0dMMWw0MGNES0VtNVFhZ3I1c1pRQTg3WWVoeUxRNzRIWFh2N0xsOFVUUzVlM3ZDTjEwOGdLNVBLLVNYeld5VlBvYlN4bTdGWUhncmx3d2FrZW9WeEVNczA3N0tPTmZ3Q2oxelFzVlVNa2hvZnExaTBHYTJNV3U5amt2cFdYVXMzbHZGRVJWeDlKOXlFaEI2eWtFd2xRYi1DZGl2WlpkaG9HUXVxRDB3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGdjbTN1M2lGOVlvRk54V3R3UHFCM0xadjNQeC1qOUxnUUVibXRrSldwYzFnSUlEb2liRkMtOHR1QVNaXzVWeGZwRmpsRDdtQzQyeTd4TjhqVXVrWURoU0IweUR6LS1nWTNFYk1vR21jc205dFZWcjQtOWwzdEg3TmJkT1ZPXzR1eUhKZ2xQb3RvU1RnWnYwYVQwWUVNbTh4aHNHYmJ0N3NzMXNkT1RVR3BDZTZYNUN4eWxubTEyalhkU0Yzcnc?oc=5"
         }
       ]
     },
     {
-      "id": "62f1811479b4",
+      "id": "277ea75bac6f",
       "sectionId": "ideas",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-29T23:33:38+00:00",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership — long-timers, newcomers and drive-by critics alike.",
+      "publishedAt": "2026-12-30T10:37:45+00:00",
+      "summary": "Sorry, we’re CLOSED for the holidays Website hours: Mon–Fri, 9–5 107 organisations in 15 countries Online services switched off or restricted as a precaution or because of recovery from an incident, December 2026 to January 2027. You can open a row for additional metadata and a screenshot. Know one that is missing? The list is open to everyone on GitHub .",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
         }
       ]
     },
     {
-      "id": "fcb7c2aabe0d",
+      "id": "577e252416f7",
       "sectionId": "ideas",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-29T22:09:08+00:00",
-      "summary": "These last couple of weeks, I’ve been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before. Now, obviously this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some increased interest in video games.",
+      "publishedAt": "2026-12-30T07:55:12+00:00",
+      "summary": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+          "url": "https://arxiv.org/abs/2612.42643"
         }
       ]
     },
     {
-      "id": "a97772394e76",
+      "id": "d0ba4405b9be",
       "sectionId": "ideas",
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-29T21:29:12+00:00",
-      "summary": "Have you ever seen a CSV parser that's a bit optimistic ? for line in csv_text . split ( ' \\n ' ): fields = line . split ( ',' ) Or perhaps a junior developer following an old SQL tutorial: db . query ( f 'SELECT * FROM users WHERE email = \" { email } \"' ) Or a seemingly innocent shell script that destroys your backup if you have a file named --delete :",
+      "publishedAt": "2026-12-30T06:35:19+00:00",
+      "summary": "No neural nets. Nearly 10 points ahead of AlexNet on ImageNet. Code was the first form of artificial intelligence. I think it’ll be the last, too. Six months ago, in Learning Beyond Gradients (LBG), I wrote this about ImageNet . With what I know today, I cannot imagine an agent writing pure Python code, without a neural network, to solve ImageNet.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://boppreh.com/strings"
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
         }
       ]
     },
     {
-      "id": "958ee65e820e",
+      "id": "a567e89da336",
       "sectionId": "ideas",
-      "title": "Trump will sign the college sports bill into law at the White House on Monday - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkFVeWNKZGNKbUVfcE1Kc3dweXdKUG9PMnBXX29iUUdmdEpIbEhrYUV6VXlZT2hmbWtTQjQtOGJSU19fTWlDN2Z2dkNESHVwenhwcEVYS3I1UXNZWm1nZkMxQVYwLWpfa0tvNkRvcThobTZLcmhNYVV6VVJBLUNia0JlclBpNlItamJFb2d3a01ubWxpZTZxTmxaUjZnYkFoQ2doQUNYQlZqUldGQ0s4bFMxcGpJM090MFh6NmxXa3NvcDBFQlVGdDFhUThHWHdYMXZxQzNPQnE?oc=5",
+      "title": "AI Company MeetYu Unites Personal Growth and the Future of Work With an AI Life Coach App and Intelligent Workplace - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUzF1Mjd6Nm9WbDM1aWF4Z21ORGxpVkh6MmM2SFRkOENZbUtaVDQ1SXlQcTR5YkNXbjlxZ2JiNFVCSDVJTnZUSGNfcWkwTldHTmo1Z3lSTFZkRkNGTl9GdTd0aUVUS2ZGRzNHTFdOY1JYVVE4MHRfUzd1NmEtVGVWYzhod1pRVnNqU1loaXM4b0JpVEVsOXRKQ0dHbnVLYzFBYzZkUnVnVUYwTjVjbnpFUzRJSUd2Z2Y1TFl1OVVOd1JncWltbWhFN2c2OUpXLTkzT1ZlV2tya3pxeEY3OXI1Nm9uTVpkR3picUNCN1VXam0zNG0xZVZzYg?oc=5",
       "source": "Paul Graham / Essays & Ideas",
-      "publishedAt": "2026-12-29T21:04:10+00:00",
-      "summary": "Trump will sign the college sports bill into law at the White House on Monday The Washington Post",
+      "publishedAt": "2026-12-30T05:58:09+00:00",
+      "summary": "AI Company MeetYu Unites Personal Growth and the Future of Work With an AI Life Coach App and Intelligent Workplace Detroit Free Press",
       "coveredBy": [
         {
           "source": "Paul Graham / Essays & Ideas",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkFVeWNKZGNKbUVfcE1Kc3dweXdKUG9PMnBXX29iUUdmdEpIbEhrYUV6VXlZT2hmbWtTQjQtOGJSU19fTWlDN2Z2dkNESHVwenhwcEVYS3I1UXNZWm1nZkMxQVYwLWpfa0tvNkRvcThobTZLcmhNYVV6VVJBLUNia0JlclBpNlItamJFb2d3a01ubWxpZTZxTmxaUjZnYkFoQ2doQUNYQlZqUldGQ0s4bFMxcGpJM090MFh6NmxXa3NvcDBFQlVGdDFhUThHWHdYMXZxQzNPQnE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUzF1Mjd6Nm9WbDM1aWF4Z21ORGxpVkh6MmM2SFRkOENZbUtaVDQ1SXlQcTR5YkNXbjlxZ2JiNFVCSDVJTnZUSGNfcWkwTldHTmo1Z3lSTFZkRkNGTl9GdTd0aUVUS2ZGRzNHTFdOY1JYVVE4MHRfUzd1NmEtVGVWYzhod1pRVnNqU1loaXM4b0JpVEVsOXRKQ0dHbnVLYzFBYzZkUnVnVUYwTjVjbnpFUzRJSUd2Z2Y1TFl1OVVOd1JncWltbWhFN2c2OUpXLTkzT1ZlV2tya3pxeEY3OXI1Nm9uTVpkR3picUNCN1VXam0zNG0xZVZzYg?oc=5"
         }
       ]
     },
     {
-      "id": "5f867af2c235",
+      "id": "3ae10e2cb184",
       "sectionId": "ideas",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2026-12-29T20:50:58+00:00",
-      "summary": "Comments",
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt",
+      "publishedAt": "2026-12-30T05:44:16+00:00",
+      "summary": "Let your AI agent reboot one USB device at a time Discussion | Link",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "source": "Product Hunt",
+          "url": "https://www.producthunt.com/products/ai-usb-hub"
         }
       ]
     }
