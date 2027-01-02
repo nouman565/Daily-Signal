@@ -1,43 +1,43 @@
 {
   "title": "The Daily Signal",
-  "generatedAt": "2027-01-01T18:00:50.697257+05:00",
-  "dateLabel": "Friday, January 01, 2027",
-  "timeLabel": "06:00 PM PKT",
-  "editionPeriod": "Evening Edition",
+  "generatedAt": "2027-01-02T06:00:49.836341+05:00",
+  "dateLabel": "Saturday, January 02, 2027",
+  "timeLabel": "06:00 AM PKT",
+  "editionPeriod": "Morning Edition",
   "summarizerMode": "article-extractor",
   "executiveBrief": [
     {
       "tag": "Pakistan",
-      "headline": "President, PM hope for national unity, economic growth in new year",
-      "detail": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday wished a happy new year to the nation, expressing hope for national unity, cohesion and mutual understanding in 2027. President Zardari, in a message",
-      "storyId": "9d32bd526e0a"
+      "headline": "Bad weather hampers IIOJK avalanche rescue",
+      "detail": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby a",
+      "storyId": "1e68d816f8b7"
     },
     {
       "tag": "World",
-      "headline": "Indian-administered Kashmir mourns avalanche victims",
-      "detail": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-      "storyId": "c61b9e7f012b"
+      "headline": "Explosions reported in Tel Aviv and Jerusalem",
+      "detail": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "storyId": "30fc0920cade"
     },
     {
       "tag": "AI & Tech",
-      "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News",
-      "detail": "China calls for strict controls on AI to curb 'extreme risks' in new draft law ABC News - Breaking News, Latest News and Videos",
-      "storyId": "ef8fa5a6f533"
+      "headline": "New York RAISE Act Takes Effect",
+      "detail": "New York's AI safety law takes effect - what obligations have been placed on developers Українські Національні Новини (УНН)",
+      "storyId": "edb88eb4618c"
     },
     {
       "tag": "Startups & Ideas",
-      "headline": "Sindh Govt Launches Free Robotic Surgery for Knee and Hip Replacement",
-      "detail": "The Sindh government has launched a free robotic surgery facility for knee and hip joint replacement at Chandka Medical College Hospital in Larkana. The The facility was inaugurated by Pakistan Peoples Party (PPP) Politi",
-      "storyId": "b78b535ab889"
+      "headline": "Pakistan Startup Funding Falls 68% to $11.8 Million in 2026",
+      "detail": "Pakistani startups raised just $11.8 million in disclosed equity funding in 2026, down 68% from $36.9 million in 2025, making … Read More",
+      "storyId": "083c8c9208df"
     }
   ],
   "spotlight": {
-    "storyId": "b78b535ab889",
-    "title": "Sindh Govt Launches Free Robotic Surgery for Knee and Hip Replacement",
-    "whatItIs": "The Sindh government has launched a free robotic surgery facility for knee and hip joint replacement at Chandka Medical College Hospital in Larkana. The The facility was inaugurated by Pakistan Peoples Party (PPP) Political Secretary and Larkana MPA Jameel Ahm",
-    "whyItMatters": "Featured from ProPakistani in today's innovation & startup radar.",
-    "url": "https://propakistani.pk/2027/01/01/sindh-govt-launches-free-robotic-surgery-for-knee-and-hip-replacement/",
-    "source": "ProPakistani"
+    "storyId": "083c8c9208df",
+    "title": "Pakistan Startup Funding Falls 68% to $11.8 Million in 2026",
+    "whatItIs": "Pakistani startups raised just $11.8 million in disclosed equity funding in 2026, down 68% from $36.9 million in 2025, making … Read More",
+    "whyItMatters": "Featured from TechJuice in today's innovation & startup radar.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXo3Q2xfNWd3cGVYdmQwVV9rQm1lcFhrT2VQRmQzdmpvaVVIVkNEQUVBcGdZRWF0Ym1fcWlhZktLN0x3cW5YWldPTTl5UmpReFl2cG1wSzhMcDhnVkM3bk5vUm9zdTFWb3Fua1dOTVdFZ1VoUU9FeExxcUxDNGM0VTZEZ0tLaGExcUdV?oc=5",
+    "source": "TechJuice"
   },
   "sections": [
     {
@@ -94,7 +94,7 @@
       "group": "beat",
       "label": "Big Innovations & Future",
       "description": "Deep tech, robotics, space, biotech, clean energy & future trends",
-      "count": 2
+      "count": 4
     },
     {
       "id": "ideas",
@@ -106,71 +106,18 @@
   ],
   "stories": [
     {
-      "id": "9d32bd526e0a",
+      "id": "1e68d816f8b7",
       "sectionId": "pakistan",
-      "title": "President, PM hope for national unity, economic growth in new year",
-      "url": "https://www.dawn.com/news/2055202/president-pm-hope-for-national-unity-economic-growth-in-new-year",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T10:41:31+00:00",
-      "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday wished a happy new year to the nation, expressing hope for national unity, cohesion and mutual understanding in 2027. President Zardari, in a message posted on X, said, “May 2027 strengthen our national unity and cohesion, bring peace, stability and prosperity to our country, and offer renewed hope and opportunities for our people”.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055202/president-pm-hope-for-national-unity-economic-growth-in-new-year"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2648417/president-zardari-pm-shehbaz-call-for-national-unity-peace-and-prosperity-in-new-year-messages"
-        }
-      ]
-    },
-    {
-      "id": "a5fa8c515d50",
-      "sectionId": "pakistan",
-      "title": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
-      "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T09:12:27+00:00",
-      "summary": "Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, continuing the annual practice under agreements signed between the two nations in 1988 and 2008, respectively. Under the Agreement on the Prohibition of Atta­cks against Nuclear Insta­llations and Facilities , signed on December 31, 1988, both countries committed to annually share information about their nuclear installations and facilities.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2648420/pakistan-india-exchange-lists-of-nuclear-installations-facilities-mofa"
-        }
-      ]
-    },
-    {
-      "id": "7c3e7bf32aab",
-      "sectionId": "pakistan",
-      "title": "Iran to host foreign ministers of five nations for regional security talks",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdUSTBMQnNsRldWXzlDcWF1aVMzU3dRWjlUdjVHdTRVYzJmSENtNEROdHFfdHB0VzlreWRHTTBMYm1nQ3FWY2RFa1pVaHhOOGhJR09Xd2tIWVpZTTNkTkROTENEdTBydkNBQzlYb3NBQVF6eU1RTmxiWkJ4WU9YZ0N5QTE1Y1VnVkNmTnp1dWJvQWMzZmxtelZjNWtBbkp6cmJXdW5STHJUMHlfYU9GVWJORjjSAboBQVVfeXFMTzZYUTl0MlhWM3NDeEF5WUxabm5tZVpiZ1N4YlgwbUNWZWRodmVUbGtxdDJJaUQ1ZDhjUWYzRmNPZWdjTVpkYklWc1h0MXZRRldkYjNzSFZTVFZLUzV6RjlnRGRSaWUzOVF1Z3RlTVltazJzTlQzSFFFMVh2NDl2TDhOcEh3V0FKb3pNRlZBYjlLMFBNVTVLc0xXal9ZMTd3YVZsNVU3bFJKTlVMVzNXTG9BYm9OYldDcnBn?oc=5",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T08:13:42+00:00",
-      "summary": "Iran to host foreign ministers of five nations for regional security talks Al Jazeera Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees as Trump threatens to attack The Times of Israel Iran reaffirms commitment to diplomacy as US weighs new strikes TRT World Iran to host regional foreign ministers for talks next week amid diplomatic efforts Khaleej Times Iran to host foreign ministers of Pakistan, Saudi Arabia, 3 other nations for security talks this week Arab News...",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdUSTBMQnNsRldWXzlDcWF1aVMzU3dRWjlUdjVHdTRVYzJmSENtNEROdHFfdHB0VzlreWRHTTBMYm1nQ3FWY2RFa1pVaHhOOGhJR09Xd2tIWVpZTTNkTkROTENEdTBydkNBQzlYb3NBQVF6eU1RTmxiWkJ4WU9YZ0N5QTE1Y1VnVkNmTnp1dWJvQWMzZmxtelZjNWtBbkp6cmJXdW5STHJUMHlfYU9GVWJORjjSAboBQVVfeXFMTzZYUTl0MlhWM3NDeEF5WUxabm5tZVpiZ1N4YlgwbUNWZWRodmVUbGtxdDJJaUQ1ZDhjUWYzRmNPZWdjTVpkYklWc1h0MXZRRldkYjNzSFZTVFZLUzV6RjlnRGRSaWUzOVF1Z3RlTVltazJzTlQzSFFFMVh2NDl2TDhOcEh3V0FKb3pNRlZBYjlLMFBNVTVLc0xXal9ZMTd3YVZsNVU3bFJKTlVMVzNXTG9BYm9OYldDcnBn?oc=5"
-        },
-        {
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei"
-        }
-      ]
-    },
-    {
-      "id": "6dc1bf635f55",
-      "sectionId": "pakistan",
-      "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-      "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T12:52:30+00:00",
+      "title": "Bad weather hampers IIOJK avalanche rescue",
+      "url": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue",
+      "source": "The Express Tribune",
+      "publishedAt": "2027-01-01T16:48:59+00:00",
       "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated.",
       "coveredBy": [
+        {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue"
+        },
         {
           "source": "Dawn",
           "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir"
@@ -178,186 +125,276 @@
       ]
     },
     {
-      "id": "3572c948258e",
+      "id": "63f60dabbe8c",
       "sectionId": "pakistan",
-      "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
-      "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+      "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+      "url": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
       "source": "Dawn",
-      "publishedAt": "2027-01-01T12:40:00+00:00",
-      "summary": "ISLAMABAD: Due to a renewed spike in global oil prices , the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday. Last year on Oct 31, the government changed the petrol pricing mechanism by reducing the PDL on locally produced petrol from Rs80 per unit to Rs65.29 per litre.",
+      "publishedAt": "2027-01-01T14:17:29+00:00",
+      "summary": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by the Prime Minister’s Office (PMO). A briefing also took place on measures put in place by the newly-created Cybersecurity Task Force to strengthen institutional preparedness against these threats.",
       "coveredBy": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095"
-        }
-      ]
-    },
-    {
-      "id": "126dcbc8e103",
-      "sectionId": "pakistan",
-      "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
-      "url": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T11:52:19+00:00",
-      "summary": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil. He made the remarks in an interview with The Correspondent’s Caitlin Doornbos, which was released on Friday. During the interview, the military spokesperson spoke of terrorism emanating from the neighbouring country and Pakistan’s kinetic and diplomatic actions in this regard.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups"
-        }
-      ]
-    },
-    {
-      "id": "5f20c4488658",
-      "sectionId": "pakistan",
-      "title": "HEC makes aptitude test mandatory for admission to postgraduate, doctoral programmes",
-      "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T11:41:00+00:00",
-      "summary": "Higher Education Commission (HEC) Chairman Dr Niaz Ahmad on Friday announced that the Higher Education Aptitude Test (HAT) would be mandatory for candidates seeking to pursue postgraduate programmes. According to a post on the HEC’s Facebook page from last May, the test comprises 100 multiple-choice questions and is applicable for private and public sector institutions nationwide.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes"
-        }
-      ]
-    },
-    {
-      "id": "9de5f372c15a",
-      "sectionId": "pakistan",
-      "title": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
-      "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
-      "source": "Dawn",
-      "publishedAt": "2027-01-01T11:36:18+00:00",
-      "summary": "Underscoring the importance of Pakistan’s Generalised Scheme of Preferences Plus (GSP+) status, Deputy Prime Minister and Foreign Minister Ishaq Dar on Friday directed that the requisite commitments be fulfilled within stipulated timelines to sustain the framework. According to the Foreign Office (FO), Dar chaired an inter-ministerial meeting to review Pakistan’s GSP+ status in Islamabad.",
-      "coveredBy": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework"
-        }
-      ]
-    },
-    {
-      "id": "c61b9e7f012b",
-      "sectionId": "world",
-      "title": "Indian-administered Kashmir mourns avalanche victims",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T12:01:22+00:00",
-      "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "9a5a18228601",
-      "sectionId": "world",
-      "title": "Can Japan break China's grip on rare earths?",
-      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
-      "source": "DW World",
-      "publishedAt": "2027-01-01T12:00:00+00:00",
-      "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry. The Japanese government approved 20.5 billion yen (€119.3 million, $125.8 million) on December 25 for fiscal 2027 to extract rare earth elements from seabed deposits off Minamitorishima, some 1,950 kilometers (1,211 miles) southeast of Tokyo. The minerals would then be refined on the remote Pacific island.",
-      "coveredBy": [
-        {
-          "source": "DW World",
-          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "257cdb86d81b",
-      "sectionId": "world",
-      "title": "Ethiopia’s elusive quest for regional hegemony",
-      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T11:59:41+00:00",
-      "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan. Minister of Foreign Affairs and International Cooperation of Sudan. x whatsapp-stroke copylink google Add Al Jazeera on Google info Mohieldin Salim Ahmed announcing the recall of Sudan's ambassador from Ethiopia and closure of a border crossing because of security concerns.",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "fdae717e43b5",
-      "sectionId": "world",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T11:53:42+00:00",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir. Image source, Indian army Image caption, More than 100 people have been evacuated from the avalanche-hit village in Gurez Rescue operations are continuing after a massive avalanche hit a remote village in Indian-administered Kashmir, leaving more than 40 people dead and dozens missing, local officials said.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "2f0e8f3b9738",
-      "sectionId": "world",
-      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T11:50:58+00:00",
-      "summary": "Search and rescue teams continue looking for 13 missing residents, official says. x whatsapp-stroke copylink google Add Al Jazeera on Google info Rescuers hold a body bag containing the remains of a flash flood victim in Parigi Moutong, Central Sulawesi province, Indonesia, on January 1, 2027 [National Search and Rescue Agency Handout via Reuters] By Al Jazeera staff and The Associated Press Published On 1 Jan 2027 1 Jan 2027 At least four people have died after flash floods, triggered by...",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "d031197dd253",
-      "sectionId": "world",
-      "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T11:49:00+00:00",
-      "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang. x whatsapp-stroke copylink google Add Al Jazeera on Google info Chinese President Xi Jinping is seen on a billboard with the slogan, 'Administer Xinjiang according to law, unite and stabilise the territory, culturally moisturise the territory, enrich the people and rejuvenate the territory, and build the territory for a long term,' in Yarkant county in northwestern China's Xinjiang Uyghur Autonomous...",
-      "coveredBy": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "860c7a7ba801",
-      "sectionId": "world",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T11:47:07+00:00",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures. Image source, Maja Smiejkowska/PA Media Image caption, London lit up the skies with Europe's largest annual fireworks display Millions of people across the world have welcomed the start of 2027 with spectacular displays of fireworks, drones and bell-ringing. Here are some of the best pictures from New Year's Eve celebrations.",
-      "coveredBy": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "baf392f55d67",
-      "sectionId": "business",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2027-01-01T04:10:27+00:00",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China. Image source, AFP via Getty Images Image caption, Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\". President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries. Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%.",
-      "coveredBy": [
-        {
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says"
         },
         {
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure"
+        }
+      ]
+    },
+    {
+      "id": "dd60e1db4cca",
+      "sectionId": "pakistan",
+      "title": "Iran Strikes Came Amid Diplomatic Efforts",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGdxbmVyRkNULVRYUzFGYll1MXVXUGppTEZieEE0T2s4RGNJeWpYMndna19mbG1tYVBrWlAtcjhBQUhTamEzanBsQjktQjhrUUNLQ016NWtYWWhEcTBZQ1N5dzU0eE5uU1FvMGtETklnM2k3MDFoSllQUEJ5REtqc2xqaGlmM3BVTGFLOHZTdm5FWVNTN29QbDVZUTJNZDJPbGM3REpHNF90QldpV0R2MXFuQjRlMld3LWNTZDVSRlNwZw?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2027-01-01T23:19:00+00:00",
+      "summary": "Iran Strikes Came Amid Diplomatic Efforts WSJ Iran to host meeting with five regional countries: Why it matters Al Jazeera Iran to Host Talks With Regional Powers as Trump Weighs Strikes The New York Times FMs of six regional states to come to Tehran for security Mehr News Agency US pressuring Muslim mediating countries not to hold Sunday summit in Iran — diplomat The Times of Israel",
+      "coveredBy": [
+        {
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGdxbmVyRkNULVRYUzFGYll1MXVXUGppTEZieEE0T2s4RGNJeWpYMndna19mbG1tYVBrWlAtcjhBQUhTamEzanBsQjktQjhrUUNLQ016NWtYWWhEcTBZQ1N5dzU0eE5uU1FvMGtETklnM2k3MDFoSllQUEJ5REtqc2xqaGlmM3BVTGFLOHZTdm5FWVNTN29QbDVZUTJNZDJPbGM3REpHNF90QldpV0R2MXFuQjRlMld3LWNTZDVSRlNwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2489fb99c29f",
+      "sectionId": "pakistan",
+      "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2027-01-01T22:58:00+00:00",
+      "summary": "Explosions reported in Iranian cities after Trump meets with security aides The Guardian US and Israel launch renewed airstrikes against Iran: Live updates CNN Iran war updates: Explosions heard in Tehran and Mashhad Al Jazeera US and Israel launch strikes on Iran with explosions heard in Tehran and across country BBC Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say Axios",
+      "coveredBy": [
+        {
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d6c6536c6842",
+      "sectionId": "pakistan",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2027-01-01T22:45:17+00:00",
+      "summary": "US chip curbs on China set to become law, risking renewed trade tensions Reuters Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark Reuters US chip curbs on China set to become law: Could trade tensions flare again? The News International Exclusive: Trump warns chip bill could lead to World War III Axios Trump’s China-Friendly Remarks May Be Less Than Meets the Eye The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "coveredBy": [
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a106ffe45474",
+      "sectionId": "pakistan",
+      "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMkpWM3lqUE90MkZuU1d4bUZRM251UUkyR1YwRllnVVFEMU5vNnhuUVE0eGtfTjVFcDRDR3poZ0NOU1RxSmczTVIwSE9ZdTFacmhVV0ZQTWhyT1ZGQVhucXMwVHNSWXJEc2VuY0xR?oc=5",
+      "source": "Variety",
+      "publishedAt": "2027-01-01T22:10:00+00:00",
+      "summary": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy Variety 2027 Movie Preview: The Take, A Long Winter and Imposters UrduPoint Upcoming Movies For January: New Beginnings, New Movies KHTS Radio Poll: Vote For Your Most Anticipated Movies Of January Rotten Tomatoes",
+      "coveredBy": [
+        {
+          "source": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMkpWM3lqUE90MkZuU1d4bUZRM251UUkyR1YwRllnVVFEMU5vNnhuUVE0eGtfTjVFcDRDR3poZ0NOU1RxSmczTVIwSE9ZdTFacmhVV0ZQTWhyT1ZGQVhucXMwVHNSWXJEc2VuY0xR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "54d4d36ef31d",
+      "sectionId": "pakistan",
+      "title": "A look back at how AI shaped 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uSF8tV08yVjVWSC1HY2FZUE93MkIwUG9IRy1fSlRoTDNQM3FUbHRaZDRqSEdPeHVZNUFycVZxalhJbXVzTUszMEMwRVdGeGk2ZFNUa0Zrdm9CYnFaOEpEN2Y5NG16VV9Qam5VQjFDaWtvR0pIeVczMEtzMnBrdw?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01T22:08:13+00:00",
+      "summary": "A look back at how AI shaped 2026 Yahoo People spent years searching for answers, and AI helped find them in a matter of hours: top 10 stories of 2026 dev.ua",
+      "coveredBy": [
+        {
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uSF8tV08yVjVWSC1HY2FZUE93MkIwUG9IRy1fSlRoTDNQM3FUbHRaZDRqSEdPeHVZNUFycVZxalhJbXVzTUszMEMwRVdGeGk2ZFNUa0Zrdm9CYnFaOEpEN2Y5NG16VV9Qam5VQjFDaWtvR0pIeVczMEtzMnBrdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6a277546450d",
+      "sectionId": "pakistan",
+      "title": "d0wnp0ur iPhone attack reached live websites within 14 hours",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUzZBTWJQYkYtc2VmbXNPbGF2Z3ZPTExkanBaTEJJSTVVLXVfTjROc1M1cEgta0phQzdkaThQd1prWUNjNDBnY2VNbjMzNnNEZG0tZmk4TjRmblhiQmt4aWJXQzZMY2dlWVRMYVBTUDd1b0NQbkdNRnFDMXdMM2s?oc=5",
+      "source": "The Next Web",
+      "publishedAt": "2027-01-01T21:04:48+00:00",
+      "summary": "d0wnp0ur iPhone attack reached live websites within 14 hours The Next Web d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live iVerify Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters Researchers warn of growing hacker threat from recently discovered iOS vulnerabilities The News International iPhone Zero-Day: NCERT Urges Pakistanis to Install iOS 27.3.1 TechJuice",
+      "coveredBy": [
+        {
+          "source": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUzZBTWJQYkYtc2VmbXNPbGF2Z3ZPTExkanBaTEJJSTVVLXVfTjROc1M1cEgta0phQzdkaThQd1prWUNjNDBnY2VNbjMzNnNEZG0tZmk4TjRmblhiQmt4aWJXQzZMY2dlWVRMYVBTUDd1b0NQbkdNRnFDMXdMM2s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "30fc0920cade",
+      "sectionId": "world",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T00:24:43+00:00",
+      "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "c1c9365301e0",
+      "sectionId": "world",
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T00:00:00+00:00",
+      "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "3575a9b64a9e",
+      "sectionId": "world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T23:42:46+00:00",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening. Image source, PA Media By Emer Moreau and Doug Faulkner Published 1 January 2027 Prime Minister Andy Burnham \"pressed for all alternatives to military action\" in the Middle East to be considered in a phone call with Donald Trump on Friday evening, Downing Street says.",
+      "coveredBy": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "8abcac8ab549",
+      "sectionId": "world",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:42:40+00:00",
+      "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "9519d883fa05",
+      "sectionId": "world",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:37:25+00:00",
+      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire. x whatsapp-stroke copylink google Add Al Jazeera on Google info Ukrainian soldiers walk along a road lined with damaged anti-drone netting in Zaporizhia region, Ukraine, on December 31, 2026 [Andriy Andriyenko/Ukraine's 65th Separate Mechanized Brigade via AP] By Al Jazeera Staff , AFP and Reuters Published On 1 Jan 2027 1 Jan 2027 Local authorities have issued missile alerts in the...",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "d504a8117b7b",
+      "sectionId": "world",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:32:57+00:00",
+      "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks. x whatsapp-stroke copylink google Add Al Jazeera on Google info Dani Dilu, 19, in Havana, Cuba [Dariel Pradas/Al Jazeera] By Dariel Pradas Published On 1 Jan 2027 1 Jan 2027 Havana, Cuba – The new year dawns in Cuba with unusual tension. On December 31, anti-aircraft guns were seen at several points in the capital and its surroundings.",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "7aa02c04b79f",
+      "sectionId": "world",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:14:56+00:00",
+      "summary": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv. x whatsapp-stroke copylink google Add Al Jazeera on Google info Smoke rises from the site of a US-Israeli strike on the Iranian capital Tehran on April 7, 2026 [Atta Kenare/AFP] By Al Jazeera Staff Published On 1 Jan 2027 1 Jan 2027 Iranian state television has said the country’s armed forces began launching missiles towards Israel as US President Donald Trump and Israel’s military announced an attack...",
+      "coveredBy": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "562c52ea229b",
+      "sectionId": "business",
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2027-01-02T00:59:24+00:00",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets. The U.S. and Israel launched major combat operations against Iran on Friday with the opening salvo targeting military commanders, missile launch sites, and air defenses across the Islamic Republic. In a statement posted to his Truth Social account, President Donald Trump said the U.S.",
+      "coveredBy": [
+        {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        }
+      ]
+    },
+    {
+      "id": "ad41a9796de5",
+      "sectionId": "business",
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2027-01-02T00:01:54+00:00",
+      "summary": "A JetBlue flight landed at Fort Lauderdale-Hollywood International Airport in Florida with its nose gear up, the U.S. Federal Aviation Administration said on Friday. JetBlue Flight 1784, an Airbus A320 jet from Cartagena to Fort Lauderdale, slid partially off the runway and passengers deplaned via slides. The plane's crew declared an emergency because of a mechanical issue with the nose landing gear, according to a JetBlue statement. The plane landed at 4:50 p.m.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html"
+        }
+      ]
+    },
+    {
+      "id": "3b90806f675d",
+      "sectionId": "business",
+      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2027-01-01T23:13:07+00:00",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets. The U.S. and Israel launched major combat operations against Iran on Friday with the opening salvo targeting military commanders, missile launch sites, and air defenses across the Islamic Republic. In a statement posted to his Truth Social account, President Donald Trump said the U.S.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
+        }
+      ]
+    },
+    {
+      "id": "403eab27c21a",
+      "sectionId": "business",
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2027-01-01T17:29:19+00:00",
+      "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\" Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump's attack on Cuba this week.",
+      "coveredBy": [
+        {
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
         }
       ]
     },
@@ -367,7 +404,7 @@
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "source": "CNBC Top News",
-      "publishedAt": "2027-01-01T11:00:01+00:00",
+      "publishedAt": "2027-01-01T17:22:10+00:00",
       "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements. New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers.",
       "coveredBy": [
         {
@@ -377,73 +414,28 @@
       ]
     },
     {
-      "id": "830f75a8df85",
+      "id": "12094d746107",
       "sectionId": "business",
-      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-      "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
       "source": "CNBC Top News",
-      "publishedAt": "2027-01-01T10:53:21+00:00",
-      "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth. Chinese electric vehicle maker BYD posted its weakest global sales growth in six years in 2026, selling 4.6 million vehicles, little changed from a year earlier, as intensifying competition weighed on its home market and overseas expansion.",
+      "publishedAt": "2027-01-01T14:12:09+00:00",
+      "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
       "coveredBy": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+          "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
         }
       ]
     },
     {
-      "id": "d13784e68454",
-      "sectionId": "business",
-      "title": "Energy bills rise for millions as price cap jumps by 26%",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2027-01-01T10:43:50+00:00",
-      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment. Image source, Getty Images By Kevin Peachey Cost of living correspondent Published 1 January 2027, 00:03 GMT Updated 2 hours ago Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay despite extra government support.",
-      "coveredBy": [
-        {
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "0b5b13126955",
-      "sectionId": "business",
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2027-01-01T08:05:30+00:00",
-      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027 On Feb. 28, 2026, the United States and Israel launched \"major combat operations\" in Iran. \"We estimated it would take approximately four to six weeks to achieve our mission. And we're way ahead of schedule,\" President Donald Trump said less than a month later.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "760278f3064c",
-      "sectionId": "business",
-      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2027-01-01T05:01:01+00:00",
-      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes. The strongest El Niño on record is set to continue until March and might last as long as May , with analysts forecasting wide-ranging effects on sectors including retail, shipping, automotive and food. \"The 2026/2027 El Niño has broken away from the rest of the pack.",
-      "coveredBy": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "140110c40020",
+      "id": "923aae848032",
       "sectionId": "science",
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2027-01-01T12:47:33+00:00",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption. Image source, Getty Images Image caption, The snow hasn't stopped dog walkers from venturing out on the first day of the year Storm Eric is bringing snow, ice and strong winds, with weather warnings in place for parts of the UK on New Year's Day. The Met Office has issued fresh yellow warnings for ice across the UK from Friday afternoon into Saturday morning.",
+      "publishedAt": "2027-01-02T00:36:58+00:00",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption. Image source, Reuters Image caption, Sledges were out on the snow-covered hills of the Pen Y Fan area of the Brecon Beacons Storm Eric is bringing snow, ice and strong winds, with weather warnings in place for parts of the UK into the weekend.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -452,58 +444,28 @@
       ]
     },
     {
-      "id": "61deccb8e2bc",
+      "id": "6cb2e019e00c",
       "sectionId": "science",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2027-01-01T11:53:42+00:00",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir. Image source, Indian army Image caption, More than 100 people have been evacuated from the avalanche-hit village in Gurez Rescue operations are continuing after a massive avalanche hit a remote village in Indian-administered Kashmir, leaving more than 40 people dead and dozens missing, local officials said.",
+      "publishedAt": "2027-01-01T22:23:24+00:00",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals. Image source, Imtiyaz Ahmad Mir Image caption, Imtiyaz Ahmad Mir was among the locals who opened their homes to stranded tourists, offering them food and shelter When snow fell across Indian-administered Kashmir on Christmas Day, it was a promising start to the holiday season for people like Imtiyaz Ahmad Mir, a travel agent in the resort town of Sonamarg.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "22b891b182ee",
+      "id": "5b5b5c2e0cc5",
       "sectionId": "science",
-      "title": "Trust hopes to return wild beavers to county in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2027-01-01T07:14:50+00:00",
-      "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding. Image source, Jim Connolly Photography Image caption, Beavers were released into a large enclosure in Retford in 2021 A major project to reintroduce wild beavers could see them released in Nottinghamshire by the end of 2027. Once a thriving species in Britain, beavers were hunted for their fur, meat and a secretion from males called castoreum, which was used in medieval medicine.",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "1c7334d99aa1",
-      "sectionId": "science",
-      "title": "Meteor shower to light up sky",
-      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "publishedAt": "2027-01-01T06:39:03+00:00",
-      "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Share close panel Share page Copy link About sharing Related topics Meteorology Follow Meteorology",
-      "coveredBy": [
-        {
-          "source": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "58bb3a0e8fc8",
-      "sectionId": "science",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science & Environment",
-      "publishedAt": "2027-01-01T02:52:11+00:00",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding. Image source, Getty Images Image caption, A caravan was destroyed after the tornado hit Altadena A tornado has ripped through the Los Angeles area as a powerful storm continued to ramp up strength on New Year's Eve. The \"significant\" weather system began on Wednesday however the worst impact is expected overnight as people celebrate the new year, the National Weather Service (NWS) told the BBC.",
+      "publishedAt": "2027-01-01T21:48:47+00:00",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history. Image source, Getty Images By Grace Eliza Goodwin and Brandon Drenon and Christal Hayes , Reporting from Los Angeles Published 1 January 2027 The Rose Bowl, an annual American football match watched by millions on New Year's Day, has been postponed for the first time over a powerful storm clobbering the Los Angeles area.",
       "coveredBy": [
         {
           "source": "BBC Science & Environment",
@@ -512,426 +474,510 @@
       ]
     },
     {
-      "id": "ef8fa5a6f533",
-      "sectionId": "ai",
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "publishedAt": "2027-01-01T08:41:10+00:00",
-      "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law ABC News - Breaking News, Latest News and Videos",
+      "id": "0cbb5d38d2b2",
+      "sectionId": "science",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2027-01-01T18:29:39+00:00",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir. Image source, Indian army Image caption, More than 100 people have been evacuated from the avalanche-hit village in Gurez At least 72 people are now known to have died and 10 are still missing following multiple avalanches in a remote valley in Indian-administered Kashmir, police say.",
       "coveredBy": [
         {
-          "source": "Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5"
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "886ccded8698",
+      "sectionId": "science",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "publishedAt": "2027-01-01T17:44:05+00:00",
+      "summary": "Search and rescue operations are taking place after avalanches struck a valley. Image source, Indian Air Force Image caption, Rescue efforts are under way after a small village in Kashmir was hit by a severe avalanche At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
+      "coveredBy": [
+        {
+          "source": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "edb88eb4618c",
+      "sectionId": "ai",
+      "title": "New York RAISE Act Takes Effect",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nUG1ad1ZzTlVtSFdzYTJFSUpEVlI3VjdscDZHdHBJU09yWlNKSXZQZzRlM2tZYTc1VHRWS25Xdkdwd0xpZUNFS0tmOFNGYXBLRTNDYTZ4QTg1bWh2UFFicVFpMGwtdUJEc00wTUxiV2tfakU?oc=5",
+      "source": "App Developer Magazine",
+      "publishedAt": "2027-01-01T22:00:55+00:00",
+      "summary": "New York's AI safety law takes effect - what obligations have been placed on developers Українські Національні Новини (УНН)",
+      "coveredBy": [
+        {
+          "source": "App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nUG1ad1ZzTlVtSFdzYTJFSUpEVlI3VjdscDZHdHBJU09yWlNKSXZQZzRlM2tZYTc1VHRWS25Xdkdwd0xpZUNFS0tmOFNGYXBLRTNDYTZ4QTg1bWh2UFFicVFpMGwtdUJEc00wTUxiV2tfakU?oc=5"
         },
         {
-          "source": "Bozeman Daily Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnZXV3htZ3RPYVlBNWNUWVRPVkFjRFNqWk85NHlCbUJwNVZsaUl3amhXUmI1SnNPbUpfazlTOFRqbVJ1OUVvbWFiRmxnUVBpNUlMSjhUOWlkOTBkcGQ3TU80alhkcGFabGIwek5aalpBSVFDVkJpY01CeWlIZFVZb3hyYzVyQ3hsYzUySnhyTl9wdVZfMVJITHg3OFlpeDI1S2R5WUdlTGpwQW5fMzRLRE9XYWc0ZDRpVGZLN2JpQWZCdjI3dml1dVlITjVtbjdGcTRiOXNhYU9nOVkxYWFyUmRsMWFZRXJYemt0SXplRXdleUZMMkhJaVBVN0xadWZqQjNLRS1SUzhRQQ?oc=5"
+          "source": "Bullying Sin Fronteras",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZlhpUUVldUxma25OOHNISERiTEhycmVSbzdVRzJQR1VpYkctdUduM0VrX1NtMkRpdTRocTM0WXU3dWs5VXh1eW15Rm1nd1l3T3hfeUFqdnlmZ1EtTWxsdzNPT0QyT0laRVVLNVlOVUpOMG9vdlhicnhSSktnc1plbHBEeThYWG4zZ1dvOURESjl2cUl1?oc=5"
+        },
+        {
+          "source": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUl2dU9yTENmWmhtRXExb0ZtWkppRFhWUzRWQjVKVnZtWElrd3NJRC1YVEhhbWdlbXJLcTB4VGFxdG5FN0pveFlKMUtoZDBPR3BUVDd0S2M4TWRFMVh4ZnhkZDhOa2NPMTBXNmp3LUFxa0NldjFyT2x1T01aTUZjS0NfS2ZodS1WUlZiejVLQVk3WkZFNkFGZWJGM2taemtuZlZpaWhfajREM0Fv0gGrAUFVX3lxTE0tcGZqN0VINExPV1l4VUdCVkh4ZnItdUpfalU1LUhmeWZ1SjlVeFN5VTJaY042dWwwVlRtZXc0b0VrYUk2WXRHdC04cjdzOU95amRnREVDaHFzSlV0QVlxaFdLYTQtQ28xLTIzS2dfNUd6emhuYzAzY1AzblZzZ2pEclROS3JLQ0RORUJWdnYzQWM1ekEwTG9BUWRTUkh2WE9UeVVFZlhqZ2N2TQ?oc=5"
         }
       ]
     },
     {
-      "id": "0dc5e2f9f75c",
+      "id": "d712f18230be",
       "sectionId": "ai",
-      "title": "Opinion | US AI models are pulling ahead, but Beijing still has an edge",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa09TSDE2VkIzRG1EUkRQX1NOT0dGRGpxTUpibkJ1T2xLLWI5Si04TVBXbHI5SHVUdnVRQ1pkXzZUazFMcHFNR01QLTRrRmVySFhuQXF3NGZkLXp3cWc2el92Wkstb250RHdwdUZiRHlrRk1jYTY3TEVLR2l0RGFYSGF6aFVTSTBxYld2VE1RT3A5Ylc2TEdMS2VFbnFPZF82elRPUl9RYnhDejFmZk5lZW9R0gGyAUFVX3lxTFBhajN0cW9zRTRQb0EtRkJhT1ZoS2RJU3pnR1lGYWw0Q0xwSkNHOV9HUXo3TVppbHNLdjM4RllYbTdOWXBnNHJlSlNpU3NaSTBaeGtwb2ZENUpYZWd6c3hVc2p5Y1Z6aVZuZ3BSNkJzdW5TcUdIZmxJM3RsODI3Q19TaDY4cFc3RlhTWHFzRXZZNkJ6dVgwclFzMGZwUG9DRm9BcDNSWFE2SGVxS0FuM2V1R0E?oc=5",
-      "source": "South China Morning Post",
-      "publishedAt": "2027-01-01T12:30:06+00:00",
-      "summary": "Opinion | US AI models are pulling ahead, but Beijing still has an edge South China Morning Post",
+      "title": "AI Coding Model Grok 5 Beta",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md2pLZi1EalhqX1ltUEs1SmFhZVdObDh4Z2FwWlAtWlFCRkN0U2lndkZYOHJ3WWFWUjJLdUw3NVk3QnJWY2pFbUxmbmFVem0yc24wbTdGSkpwdHN4QklWWkQzVGVQMm1OYkxRZXZ3?oc=5",
+      "source": "App Developer Magazine",
+      "publishedAt": "2027-01-01T18:00:25+00:00",
+      "summary": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research Business Insider",
       "coveredBy": [
         {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa09TSDE2VkIzRG1EUkRQX1NOT0dGRGpxTUpibkJ1T2xLLWI5Si04TVBXbHI5SHVUdnVRQ1pkXzZUazFMcHFNR01QLTRrRmVySFhuQXF3NGZkLXp3cWc2el92Wkstb250RHdwdUZiRHlrRk1jYTY3TEVLR2l0RGFYSGF6aFVTSTBxYld2VE1RT3A5Ylc2TEdMS2VFbnFPZF82elRPUl9RYnhDejFmZk5lZW9R0gGyAUFVX3lxTFBhajN0cW9zRTRQb0EtRkJhT1ZoS2RJU3pnR1lGYWw0Q0xwSkNHOV9HUXo3TVppbHNLdjM4RllYbTdOWXBnNHJlSlNpU3NaSTBaeGtwb2ZENUpYZWd6c3hVc2p5Y1Z6aVZuZ3BSNkJzdW5TcUdIZmxJM3RsODI3Q19TaDY4cFc3RlhTWHFzRXZZNkJ6dVgwclFzMGZwUG9DRm9BcDNSWFE2SGVxS0FuM2V1R0E?oc=5"
+          "source": "App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md2pLZi1EalhqX1ltUEs1SmFhZVdObDh4Z2FwWlAtWlFCRkN0U2lndkZYOHJ3WWFWUjJLdUw3NVk3QnJWY2pFbUxmbmFVem0yc24wbTdGSkpwdHN4QklWWkQzVGVQMm1OYkxRZXZ3?oc=5"
+        },
+        {
+          "source": "mediasat.info",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDVqd1JRTUU3b1I2NGlaZmZKQ3hWTEFfYUN0SFZQeFYxUk9zdXFwdkpxVXlHdjRoNG95dWR4czhqWjRPOC1keC1IWE85V1M4Qllvdi1Qd3BSSFRKLWFCOGJuV1pRbU9mUUxxV3BQem9qS0RNb2ZNTmtJRWF0UDhZLU1YZnRpWXRGdnc0SnloMWJLVEt0Z2xOX093?oc=5"
+        },
+        {
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5"
         }
       ]
     },
     {
-      "id": "6e660fc155a0",
+      "id": "9a14d3b62378",
       "sectionId": "ai",
-      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQU2R1TUtCZ3UxSnY1NTg1RTFjWmJWVTZHYmFmOUVMZmdMaXMyeFlwdXVicXNESTV6NHpOcmdmMFhtLV9qV3l3Qnp3Q0tiZlJaQ1U4cmtHdmIwbkpoeVRfeFo2cnNxSnRIUUZKS1NNbXMxQ2RTM253dXRlTFBtODhKVkxQcy05UkZsVERNaGhjUGJlSS1mRkt3QWtPWk5VZGxMUmpzTVI5RFJoUkMxSjRhLWZMNE9WWjBGenB5ZnVNMDVWdndTaGtUVllwZlhZX1NJUnlXaWVvWjhsY2hCT01hWk9laHlpR2Q2TE92S0FTTS1BT1Q2d1ItQUlFTm1RZ3YwRlJCYms2X2tEN1M1cU84R3BCeUZvQW9NVjVNYThoN2tEYzdTbjNoUU9JZklNV0dsSjFaQ1Qza3NRLUJyQkJLMV9nLUltUTA?oc=5",
-      "source": "Tom's Hardware",
-      "publishedAt": "2027-01-01T11:40:00+00:00",
-      "summary": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB Tom's Hardware",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmNRNFgzRGF0TnpNejlDeU5Ncy01dWZfWEwwbWdTbVJrX3BhZkZvVGVhcDd5ZEF6Zzh4V3VYUDNJcEhYOXQ5YkRuU3I3dUhmcVlCYzFVVkVTcEtDX0k4alc1cm1HUEpISk9PZS1DMDBkcnBGcUJkNXh5cXc4SlBUa0p1cmZ4aEYwWWVIdHVGOHJyamlEbkZ6dF9iOWR5Rk5id2ZCQnpTaWNuZjNWUlE?oc=5",
+      "source": "The Straits Times",
+      "publishedAt": "2027-01-02T00:40:00+00:00",
+      "summary": "Incoming US House speaker Jeffries urges AI pause, FT reports The Straits Times",
       "coveredBy": [
         {
-          "source": "Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQU2R1TUtCZ3UxSnY1NTg1RTFjWmJWVTZHYmFmOUVMZmdMaXMyeFlwdXVicXNESTV6NHpOcmdmMFhtLV9qV3l3Qnp3Q0tiZlJaQ1U4cmtHdmIwbkpoeVRfeFo2cnNxSnRIUUZKS1NNbXMxQ2RTM253dXRlTFBtODhKVkxQcy05UkZsVERNaGhjUGJlSS1mRkt3QWtPWk5VZGxMUmpzTVI5RFJoUkMxSjRhLWZMNE9WWjBGenB5ZnVNMDVWdndTaGtUVllwZlhZX1NJUnlXaWVvWjhsY2hCT01hWk9laHlpR2Q2TE92S0FTTS1BT1Q2d1ItQUlFTm1RZ3YwRlJCYms2X2tEN1M1cU84R3BCeUZvQW9NVjVNYThoN2tEYzdTbjNoUU9JZklNV0dsSjFaQ1Qza3NRLUJyQkJLMV9nLUltUTA?oc=5"
+          "source": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmNRNFgzRGF0TnpNejlDeU5Ncy01dWZfWEwwbWdTbVJrX3BhZkZvVGVhcDd5ZEF6Zzh4V3VYUDNJcEhYOXQ5YkRuU3I3dUhmcVlCYzFVVkVTcEtDX0k4alc1cm1HUEpISk9PZS1DMDBkcnBGcUJkNXh5cXc4SlBUa0p1cmZ4aEYwWWVIdHVGOHJyamlEbkZ6dF9iOWR5Rk5id2ZCQnpTaWNuZjNWUlE?oc=5"
+        },
+        {
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnBxWUw2VTh1R2RNR2hSUjNpOTZENXZYdkU3a0V1bFdFSEctel8zTEFXZ2FtdVc5cjFfTk9PWjZkTXBOYlV5Y2pJa2hkNDlFODNrRFBRVjJReVhqTm9OSFVBZjNZUXlORjlHVWZhNE5oTHFyRDVsdzVyRzlfNThPQV90bXBRbi1ldXowbnVBb2ZqMUx2MXo3R2Zn?oc=5"
         }
       ]
     },
     {
-      "id": "2d0d13dc05a6",
+      "id": "dac807eaaaab",
       "sectionId": "ai",
-      "title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
-      "source": "ET Enterprise AI",
-      "publishedAt": "2027-01-01T10:08:37+00:00",
-      "summary": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities ET Enterprise AI",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2027-01-01T22:41:00+00:00",
+      "summary": "China proposes law to curb runaway AI models, raising hope of US safety pact The Guardian",
       "coveredBy": [
         {
-          "source": "ET Enterprise AI",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5"
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5"
         }
       ]
     },
     {
-      "id": "008223dcea52",
+      "id": "1b1c255be423",
       "sectionId": "ai",
-      "title": "SpaceX shut off Anthropic AI access over Grok training use",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42Mmd3cjZrcFFBb3NTZFlOcktFX3hVZ2dwMWFfV2M3TVpEOS1mMGJXVGZmaHhreVFQbmlrT0hHVU9XYk9OQkFlek5aRmpQZlJyWEg5NzVZckVqU1ZXSFZHdmVWV1dlQXZ3N3VCQ18xdw?oc=5",
-      "source": "qz.com",
-      "publishedAt": "2027-01-01T09:33:45+00:00",
-      "summary": "SpaceX shut off Anthropic AI access over Grok training use qz.com",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "publishedAt": "2027-01-01T21:55:18+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
       "coveredBy": [
         {
-          "source": "qz.com",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42Mmd3cjZrcFFBb3NTZFlOcktFX3hVZ2dwMWFfV2M3TVpEOS1mMGJXVGZmaHhreVFQbmlrT0hHVU9XYk9OQkFlek5aRmpQZlJyWEg5NzVZckVqU1ZXSFZHdmVWV1dlQXZ3N3VCQ18xdw?oc=5"
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
         }
       ]
     },
     {
-      "id": "76e16b7ae745",
+      "id": "61f9245365e7",
       "sectionId": "ai",
-      "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWRza2JWcHh4NzZxa0FUeXBLZmJ4Z0NUckVBenc1dF80QTZ1YUxxQVFwTlJSbjFDMjNrN01fMnd5TTlpdW9vbVVDS0ppQk5oR0Fab1NHUkxjaUlOTGlYRVdVV0I3eGd2enVOeFRydUh1ZDVJLUU5MWdNWFNER3FSRjdJSW44c01Qc3A2RS1YLWtOSzF6TnNDclJDYVZHaUM3dGgwZ0NQSTNxdmdwRjZSRmktSmFVcEnSAbcBQVVfeXFMTjV2SmVWd0tJOUU4UWVSZmpoMmYwRmhOdnRsekE3OE9xQkNmbEhDOTJ3NGZrcGVDOEszNjlfeXcta2RLemxGeUVGNTMySGlvZUZKaTZBUXBSVk4tRmFMNUt5aFRqVWFERDlXVWJULVBDc1YzMkNfWVQwRmI3MS1jdkpZRkx6bVdtMklfM1RYcU1QckRWTWszUFo5ZnNKRDhCMC04azRyRWI4ODRmbzhpa21wRHpHLXNR?oc=5",
-      "source": "South China Morning Post",
-      "publishedAt": "2027-01-01T08:00:10+00:00",
-      "summary": "China’s lifestyle app Rednote quietly makes AI push with Dots models South China Morning Post",
+      "title": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkluQ3d5RXlqdUdEdUxVVDZlcjNYWHZXaWJNckJBZ3hSVEV2bXdhNnJjOUJBUTEwUHZzb3hDTDVqVnE1Y2Y0TERfSmlzY1psMS1MSk13RnI1RG5LYmVIRFM4Y2wtYTV1MHhQQmgtTmRBcmdLNUtQRmM4TjlveFlhdm4tblRMVGtteHF3RWV3T1VlWTk0N1BkMXFWMElwa2dqc1VQc1o1eVhhbkNGQjBLc0pEU0J4RWFJQ2tPSlhKa3JWRjhCMjNNSUtfdTQ5eHBVRTRuX2k0QWlVS3Rx?oc=5",
+      "source": "New York Post",
+      "publishedAt": "2027-01-01T21:19:00+00:00",
+      "summary": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress New York Post",
       "coveredBy": [
         {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWRza2JWcHh4NzZxa0FUeXBLZmJ4Z0NUckVBenc1dF80QTZ1YUxxQVFwTlJSbjFDMjNrN01fMnd5TTlpdW9vbVVDS0ppQk5oR0Fab1NHUkxjaUlOTGlYRVdVV0I3eGd2enVOeFRydUh1ZDVJLUU5MWdNWFNER3FSRjdJSW44c01Qc3A2RS1YLWtOSzF6TnNDclJDYVZHaUM3dGgwZ0NQSTNxdmdwRjZSRmktSmFVcEnSAbcBQVVfeXFMTjV2SmVWd0tJOUU4UWVSZmpoMmYwRmhOdnRsekE3OE9xQkNmbEhDOTJ3NGZrcGVDOEszNjlfeXcta2RLemxGeUVGNTMySGlvZUZKaTZBUXBSVk4tRmFMNUt5aFRqVWFERDlXVWJULVBDc1YzMkNfWVQwRmI3MS1jdkpZRkx6bVdtMklfM1RYcU1QckRWTWszUFo5ZnNKRDhCMC04azRyRWI4ODRmbzhpa21wRHpHLXNR?oc=5"
+          "source": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkluQ3d5RXlqdUdEdUxVVDZlcjNYWHZXaWJNckJBZ3hSVEV2bXdhNnJjOUJBUTEwUHZzb3hDTDVqVnE1Y2Y0TERfSmlzY1psMS1MSk13RnI1RG5LYmVIRFM4Y2wtYTV1MHhQQmgtTmRBcmdLNUtQRmM4TjlveFlhdm4tblRMVGtteHF3RWV3T1VlWTk0N1BkMXFWMElwa2dqc1VQc1o1eVhhbkNGQjBLc0pEU0J4RWFJQ2tPSlhKa3JWRjhCMjNNSUtfdTQ5eHBVRTRuX2k0QWlVS3Rx?oc=5"
         }
       ]
     },
     {
-      "id": "d4f7a1a6ad84",
+      "id": "18ae7df5d3ca",
       "sectionId": "ai",
-      "title": "Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzFhUGZnVmVSZ3NKZ1hpUnJhdllkRnVJLUx5VnhTQVgtRkZtUGZCX1U3cmVBTXNmcU9SQm9JZkNLbEItb2xWdXRPNGF0Q3l6TTVVeGNOdlRvZ01JMzFueEdSR2Y1enhURkFvdGlfcmIzaDFlMlhmRU43d0R5emRZdkdxZ0wwTkM3UmhtMk1DRXVuZktybEF0NTZ3cTZ0RWFCR1NIS2I2a0plcEtyWXY0bU8xZ3hSMHVtOVNaX2lxcXlqZFI0MVRiTTNza1J5aElJbGfSAdgBQVVfeXFMTkJ6bEJWMWZPdFdVMEdxTjhyWUt0Smp2Qlo5cU9QZ2NHdVRBNkJ1YWVwN3NDYjYwYjY4MDF1eTZLV29MbnBObDBSVTBFcElTWjhZdjJENVNsQ1l1NnM3c0dhVDRfdjc3bl9hWHRJdFUycFprR1Fnc1dxX2JnTDhkclJXcGdRcWc3bkp0aXJ5RTJIemZqYnlnM25FeXV4WllJRm5ZOEFNbHlPWmdBX2JCWFR0eXU5ckFDREppU2U1X2RIbF8tT1lQWll0VkpUTS1PMmdEdUplMmY2?oc=5",
-      "source": "The Indian Express",
-      "publishedAt": "2027-01-01T07:35:00+00:00",
-      "summary": "Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk The Indian Express",
+      "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzFYdHczbkxsVkMxQjhIWWZwQ2lNMGVRS1RsNXF0RXZGMFlTTWdKbHk1ZnRZcXhaRnlXMGVXOVlzQno3VU9PT081Y0hNTUhOUnQ3M3pBdXR3YzFoTjBkYmU4Qlphc05oazdTOVN6ajNUMVhUM2tDN1RSV1puWE95anVHekVqQnB0OVE?oc=5",
+      "source": "Unite.AI",
+      "publishedAt": "2027-01-01T21:01:04+00:00",
+      "summary": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning Unite.AI",
       "coveredBy": [
         {
-          "source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzFhUGZnVmVSZ3NKZ1hpUnJhdllkRnVJLUx5VnhTQVgtRkZtUGZCX1U3cmVBTXNmcU9SQm9JZkNLbEItb2xWdXRPNGF0Q3l6TTVVeGNOdlRvZ01JMzFueEdSR2Y1enhURkFvdGlfcmIzaDFlMlhmRU43d0R5emRZdkdxZ0wwTkM3UmhtMk1DRXVuZktybEF0NTZ3cTZ0RWFCR1NIS2I2a0plcEtyWXY0bU8xZ3hSMHVtOVNaX2lxcXlqZFI0MVRiTTNza1J5aElJbGfSAdgBQVVfeXFMTkJ6bEJWMWZPdFdVMEdxTjhyWUt0Smp2Qlo5cU9QZ2NHdVRBNkJ1YWVwN3NDYjYwYjY4MDF1eTZLV29MbnBObDBSVTBFcElTWjhZdjJENVNsQ1l1NnM3c0dhVDRfdjc3bl9hWHRJdFUycFprR1Fnc1dxX2JnTDhkclJXcGdRcWc3bkp0aXJ5RTJIemZqYnlnM25FeXV4WllJRm5ZOEFNbHlPWmdBX2JCWFR0eXU5ckFDREppU2U1X2RIbF8tT1lQWll0VkpUTS1PMmdEdUplMmY2?oc=5"
+          "source": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzFYdHczbkxsVkMxQjhIWWZwQ2lNMGVRS1RsNXF0RXZGMFlTTWdKbHk1ZnRZcXhaRnlXMGVXOVlzQno3VU9PT081Y0hNTUhOUnQ3M3pBdXR3YzFoTjBkYmU4Qlphc05oazdTOVN6ajNUMVhUM2tDN1RSV1puWE95anVHekVqQnB0OVE?oc=5"
         }
       ]
     },
     {
-      "id": "b78b535ab889",
+      "id": "083c8c9208df",
       "sectionId": "startups",
-      "title": "Sindh Govt Launches Free Robotic Surgery for Knee and Hip Replacement",
-      "url": "https://propakistani.pk/2027/01/01/sindh-govt-launches-free-robotic-surgery-for-knee-and-hip-replacement/",
+      "title": "Pakistan Startup Funding Falls 68% to $11.8 Million in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXo3Q2xfNWd3cGVYdmQwVV9rQm1lcFhrT2VQRmQzdmpvaVVIVkNEQUVBcGdZRWF0Ym1fcWlhZktLN0x3cW5YWldPTTl5UmpReFl2cG1wSzhMcDhnVkM3bk5vUm9zdTFWb3Fua1dOTVdFZ1VoUU9FeExxcUxDNGM0VTZEZ0tLaGExcUdV?oc=5",
+      "source": "TechJuice",
+      "publishedAt": "2027-01-01T18:44:42+00:00",
+      "summary": "Pakistani startups raised just $11.8 million in disclosed equity funding in 2026, down 68% from $36.9 million in 2025, making … Read More",
+      "coveredBy": [
+        {
+          "source": "TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXo3Q2xfNWd3cGVYdmQwVV9rQm1lcFhrT2VQRmQzdmpvaVVIVkNEQUVBcGdZRWF0Ym1fcWlhZktLN0x3cW5YWldPTTl5UmpReFl2cG1wSzhMcDhnVkM3bk5vUm9zdTFWb3Fua1dOTVdFZ1VoUU9FeExxcUxDNGM0VTZEZ0tLaGExcUdV?oc=5"
+        },
+        {
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2027/01/01/pakistan-startup-funding-crashes-to-just-11-8-million-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "78ea58f272af",
+      "sectionId": "startups",
+      "title": "Iran Unleashes Hell on Israel After Murder Attempt on Mojtaba Khamenei",
+      "url": "https://propakistani.pk/2027/01/02/iran-unleashes-hell-on-israel-after-murder-attempt-on-mojtaba-khamenei/",
       "source": "ProPakistani",
-      "publishedAt": "2027-01-01T12:24:20+00:00",
-      "summary": "The Sindh government has launched a free robotic surgery facility for knee and hip joint replacement at Chandka Medical College Hospital in Larkana. The The facility was inaugurated by Pakistan Peoples Party (PPP) Political Secretary and Larkana MPA Jameel Ahmed Soomro, who also met the first patient to undergo robotic surgery at the hospital.",
+      "publishedAt": "2027-01-02T00:14:47+00:00",
+      "summary": "Iran fired a wave of ballistic missiles at Israel early Saturday, hours after a joint US-Israeli attack that included a strike in Mashhad aimed at Supreme Footage shared on X shows the night sky over central Israel lit up as air defences fired interceptors at incoming Iranian missiles around Tel Aviv.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2027/01/01/sindh-govt-launches-free-robotic-surgery-for-knee-and-hip-replacement/"
+          "url": "https://propakistani.pk/2027/01/02/iran-unleashes-hell-on-israel-after-murder-attempt-on-mojtaba-khamenei/"
         }
       ]
     },
     {
-      "id": "73bda4783143",
+      "id": "b441abb74b88",
       "sectionId": "startups",
-      "title": "Karachi University to Introduce New Faculty Hiring Policy and College Rankings",
-      "url": "https://propakistani.pk/2027/01/01/karachi-university-to-introduce-new-faculty-hiring-policy-and-college-rankings/",
+      "title": "US-Israel Try to Kill Iran Supreme Leader in First Big Attack of 2027",
+      "url": "https://propakistani.pk/2027/01/02/us-israel-try-to-kill-iran-supreme-leader-in-first-big-attack-of-2027/",
       "source": "ProPakistani",
-      "publishedAt": "2027-01-01T12:24:05+00:00",
-      "summary": "The University of Karachi (KU) Syndicate has approved major academic and administrative reforms following complaints from teachers over alleged favoritism During its meeting on December 31, the Syndicate formed a high-level committee to develop a comprehensive faculty recruitment policy based on merit, transparency, institutional accountability, and national and international best practices. KU Vice Chancellor Dr.",
+      "publishedAt": "2027-01-02T00:00:40+00:00",
+      "summary": "Israel attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in airstrikes on the northeastern city of Mashhad late Friday, as the US and Israel Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in airstrikes on the northeastern city of Mashhad late Friday, as the US and Israel launched their first major attack on Iran of 2027. Three sources briefed on the issue told Axios that Khamenei was the target.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2027/01/01/karachi-university-to-introduce-new-faculty-hiring-policy-and-college-rankings/"
+          "url": "https://propakistani.pk/2027/01/02/us-israel-try-to-kill-iran-supreme-leader-in-first-big-attack-of-2027/"
         }
       ]
     },
     {
-      "id": "cce6d966cbb8",
+      "id": "3a5f5d252fdd",
       "sectionId": "startups",
-      "title": "How not to release historic source code",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "source": "Hacker News",
-      "publishedAt": "2027-01-01T12:23:28+00:00",
-      "summary": "Don’t get me wrong, it’s absolutely brilliant that Microsoft was able to release a fairly complete (minus DOSSHELL) source code for MS-DOS 4.00 or 4.01 (see below). As much as it was hated, DOS 4.0 was an important milestone and DOS 5.0 was much more similar to DOS 4.0 than not. This source code will be an excellent reference of modern-ish DOS until Microsoft officially releases the long ago leaked MS-DOS 6.0 source code.",
+      "publishedAt": "2027-01-01T23:40:58+00:00",
+      "summary": "Rust, a programming language, is called that because it is designed to be as slow as possible. Just as a rusty car is slow, so is Rust, the programming language. Actually, that couldn't be further from the truth. Despite its name, Rust is designed to be as fast and Rust , a programming language, is called that because it is designed to be as slow as possible. Just as a rusty car is slow, so is Rust, the programming language. Wait, what's a hashmap?",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
+          "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/"
         }
       ]
     },
     {
-      "id": "1c0fa44e9efc",
+      "id": "97e16e670429",
       "sectionId": "startups",
-      "title": "Hajj Cancellation and Refund Deadline Announced",
-      "url": "https://propakistani.pk/2027/01/01/hajj-cancellation-and-refund-deadline-announced/",
+      "title": "Trump Orders Fresh Strikes on Iran as Explosions Rock Mashhad",
+      "url": "https://propakistani.pk/2027/01/02/trump-orders-fresh-strikes-on-iran-as-explosions-rock-mashhad/",
       "source": "ProPakistani",
-      "publishedAt": "2027-01-01T12:09:01+00:00",
-      "summary": "The Ministry of Religious Affairs has announced important deadlines for pilgrims intending to perform Hajj 2027, setting January 10 as the last date for According to a spokesperson for the Ministry of Religious Affairs, applicants seeking cancellation of their Hajj applications and reimbursement of deposited dues must submit their requests by January 10, 2027.",
+      "publishedAt": "2027-01-01T23:18:36+00:00",
+      "summary": "The United States has launched a major new round of airstrikes on Iran, with President Donald Trump ordering fresh attacks late Friday, two days before A source familiar with the operation told the New York Post that lawmakers had been informed and the attacks were underway. Iranian state media reported explosions in Mashhad, the country’s second-largest city near the border with Turkmenistan. The scope of the strikes remains unclear.",
       "coveredBy": [
         {
           "source": "ProPakistani",
-          "url": "https://propakistani.pk/2027/01/01/hajj-cancellation-and-refund-deadline-announced/"
+          "url": "https://propakistani.pk/2027/01/02/trump-orders-fresh-strikes-on-iran-as-explosions-rock-mashhad/"
         }
       ]
     },
     {
-      "id": "99e12ef8fdfe",
+      "id": "27466e3cabe4",
       "sectionId": "startups",
-      "title": "Zong Sets the Benchmark for Network Excellence in PTA’s Q3 2026 Quality of Service Survey",
-      "url": "https://propakistani.pk/2027/01/01/zong-sets-the-benchmark-for-network-excellence-in-ptas-q3-2026-quality-of-service-survey/",
-      "source": "ProPakistani",
-      "publishedAt": "2027-01-01T12:07:06+00:00",
-      "summary": "Zong, Pakistan’s Leading Technology Services Enterprise, has further reinforced its leadership in network excellence, delivering an outstanding Demonstrating the strength and consistency of its network performance, Zong emerged as the only operator to meet PTA’s 4G signal strength benchmark across all 21 surveyed cities.",
-      "coveredBy": [
-        {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2027/01/01/zong-sets-the-benchmark-for-network-excellence-in-ptas-q3-2026-quality-of-service-survey/"
-        }
-      ]
-    },
-    {
-      "id": "3414777191ac",
-      "sectionId": "startups",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "source": "Hacker News",
-      "publishedAt": "2027-01-01T12:02:37+00:00",
+      "publishedAt": "2027-01-01T22:25:11+00:00",
+      "summary": "Dig a little deeper and you’ll find a thriving research program with exotic atoms that won’t solve the energy crisis but stretches the boundaries of physics. Home Is There Anything Left in the Dream of Cold Fusion? Comment Save Article Read Later Share Facebook X Copied! Copy link Email LinkedIn Reddit Ycombinator Bluesky Comment Comments Save Article Read Later Read Later Qualia Is There Anything Left in the Dream of Cold Fusion?",
+      "coveredBy": [
+        {
+          "source": "Hacker News",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+        }
+      ]
+    },
+    {
+      "id": "49fd882968ab",
+      "sectionId": "startups",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T22:17:40+00:00",
       "summary": "Comments",
       "coveredBy": [
         {
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51145835"
+          "url": "https://weirdstuff.com/"
         }
       ]
     },
     {
-      "id": "068fa17cb518",
-      "sectionId": "startups",
-      "title": "Jazz Brings Agentic AI to Retail Counters with Launch of Jazz Dost",
-      "url": "https://propakistani.pk/2027/01/01/jazz-brings-agentic-ai-to-retail-counters-with-launch-of-jazz-dost/",
-      "source": "ProPakistani",
-      "publishedAt": "2027-01-01T11:50:48+00:00",
-      "summary": "Jazz has launched Jazz Dost, an agentic AI-powered mini app within JazzPoint, Jazz’s channel management and sales app, to enable retailers to conduct Jazz Dost supports mobile recharges, prepaid package sales and postpaid bill payments. Its AI-powered Next Best Offers feature recommends relevant packages based on individual customer needs, while giving retailers visibility into potential commissions, earnings, transaction histories and promotional updates.",
+      "id": "e69daf3a340f",
+      "sectionId": "finance",
+      "title": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims - VOA",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnR1anB4bkxfVEMyV19WcVlBRWczMlRodTFFVm9od0g4QkdoMGZ0aHY3VXRsMFNLSlBJOWNuTEFQME5mWl9PaEJnRHI5QzZUWk1HdE1fZVk0eXdEeWFyNFJKcHpxMDBOb1liUzVlTWJCS3lPZk9lb0dUUjZ2aDRPcEFPcXBJLUVEcmfSAYwBQVVfeXFMTzBkZGVHTGVjS3U0UjgxeXZUUFJXTUF1a05fWi1tY183US1OWU9oTF9jQWJxS2lKS3F2WWZNMDdaSDlJbHo4Ym9IX1dSTmVZUFAwcl96ck5rYk80YmpPQzYxZ3ZscEpmVUJzcjZ3R2pEN1ZGSjhfSnRWYlk0RVlWalBhZVo3U1p3QW41WWo?oc=5",
+      "source": "Voice of America English News",
+      "publishedAt": "2027-01-01T19:35:05+00:00",
+      "summary": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims VOA - Voice of America English News",
       "coveredBy": [
         {
-          "source": "ProPakistani",
-          "url": "https://propakistani.pk/2027/01/01/jazz-brings-agentic-ai-to-retail-counters-with-launch-of-jazz-dost/"
+          "source": "Voice of America English News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnR1anB4bkxfVEMyV19WcVlBRWczMlRodTFFVm9od0g4QkdoMGZ0aHY3VXRsMFNLSlBJOWNuTEFQME5mWl9PaEJnRHI5QzZUWk1HdE1fZVk0eXdEeWFyNFJKcHpxMDBOb1liUzVlTWJCS3lPZk9lb0dUUjZ2aDRPcEFPcXBJLUVEcmfSAYwBQVVfeXFMTzBkZGVHTGVjS3U0UjgxeXZUUFJXTUF1a05fWi1tY183US1OWU9oTF9jQWJxS2lKS3F2WWZNMDdaSDlJbHo4Ym9IX1dSTmVZUFAwcl96ck5rYk80YmpPQzYxZ3ZscEpmVUJzcjZ3R2pEN1ZGSjhfSnRWYlk0RVlWalBhZVo3U1p3QW41WWo?oc=5"
+        },
+        {
+          "source": "U.S. Central Command (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1Y0NUJQR1llX2V4ZlViMWxwN0hpdTBsdlpWNDlFOFF1MTRoNWh2Z0RkVTdkU3RFekVicDVtLVhtT29CMHBBWWpTS1hCMk1wekFOTkhwYmMtN2JMOWFWWm5ndlZSN09NbnY5NGNLNWpacDBKZUZBYmIwTlZyYlRQQWo5N29ucnMyZDJWd0drRzlfbUFaV0dCVVl4dWZRODVsTVFycU1mNnplbHgzN0lkcmpQazhkeV9XZHJyTGFIVExaNkM1NHZWX3dvWVpaZHRkU080bHNxNDlVZw?oc=5"
         }
       ]
     },
     {
-      "id": "5177c3ea0c49",
+      "id": "75999ea6e8fd",
       "sectionId": "finance",
-      "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
-      "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
-      "source": "Dawn Business",
-      "publishedAt": "2027-01-01T12:40:00+00:00",
-      "summary": "ISLAMABAD: Due to a renewed spike in global oil prices , the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday. Last year on Oct 31, the government changed the petrol pricing mechanism by reducing the PDL on locally produced petrol from Rs80 per unit to Rs65.29 per litre.",
+      "title": "Top bank resets gold price target for 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KX0J5TVcwRDVCSms2cm51ek5qWEF0QmVlWHpJeS11VGE3Mm1ubzRmdzBiV1hXVHJTME5nTHYtVU44M0NuQ25QRnZIQmJ0dk5ORnhJQjJ0d1ZFTS1mdTczbWI1eXV4eEtFYVBCZXNmRDFMNVlsVW1CLVZiaDN0VE0?oc=5",
+      "source": "TheStreet",
+      "publishedAt": "2027-01-02T00:33:00+00:00",
+      "summary": "Top bank resets gold price target for 2027 TheStreet",
       "coveredBy": [
         {
-          "source": "Dawn Business",
-          "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095"
+          "source": "TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KX0J5TVcwRDVCSms2cm51ek5qWEF0QmVlWHpJeS11VGE3Mm1ubzRmdzBiV1hXVHJTME5nTHYtVU44M0NuQ25QRnZIQmJ0dk5ORnhJQjJ0d1ZFTS1mdTczbWI1eXV4eEtFYVBCZXNmRDFMNVlsVW1CLVZiaDN0VE0?oc=5"
         }
       ]
     },
     {
-      "id": "a7d82cb87d71",
+      "id": "6ca709feb39b",
       "sectionId": "finance",
-      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcm5Hc0hMcnVFSm9aNF92Q3dRWDloSFhvZjJ4MHp3bmdjejUwanJwTzVZNTZjWkJORFhKUFBadkxnNEVOUEllS3RCYWVzaXNtazkxNy1iY1ZLYzhnY2h1b19UWkRHbnRaUDVFRlZmZGJXTnY3UERudm51aGRUMmZrZFNpVmJ5MURSdzhmNk9uWmNBYmI3dDhhX1hsX3YyYUpteXVUenZlN08zNlpnZ2Qw?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2027-01-01T12:04:56+00:00",
-      "summary": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window Bloomberg.com",
+      "title": "RBI is hiring outside experts for four top technology, AI and cyber security jobs",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGZObVdtR2R0TW8xMUlVNTdMcGJNMFl2bVFkNmtRN1FJbnU2Q2J0eTRmbnJYNW9VVDFQZDUwZUFuX2laZC1ES3RZdG1PRGwxR2RVbURMYTZjTUNzS0JIWlVaejBpc1hNeFlaVndobWFLR1N5b254Q05TbWllLU1pY282SWdEQ2tY?oc=5",
+      "source": "Wocult",
+      "publishedAt": "2027-01-01T23:51:48+00:00",
+      "summary": "RBI is hiring outside experts for four top technology, AI and cyber security jobs Wocult",
       "coveredBy": [
         {
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcm5Hc0hMcnVFSm9aNF92Q3dRWDloSFhvZjJ4MHp3bmdjejUwanJwTzVZNTZjWkJORFhKUFBadkxnNEVOUEllS3RCYWVzaXNtazkxNy1iY1ZLYzhnY2h1b19UWkRHbnRaUDVFRlZmZGJXTnY3UERudm51aGRUMmZrZFNpVmJ5MURSdzhmNk9uWmNBYmI3dDhhX1hsX3YyYUpteXVUenZlN08zNlpnZ2Qw?oc=5"
+          "source": "Wocult",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGZObVdtR2R0TW8xMUlVNTdMcGJNMFl2bVFkNmtRN1FJbnU2Q2J0eTRmbnJYNW9VVDFQZDUwZUFuX2laZC1ES3RZdG1PRGwxR2RVbURMYTZjTUNzS0JIWlVaejBpc1hNeFlaVndobWFLR1N5b254Q05TbWllLU1pY282SWdEQ2tY?oc=5"
         }
       ]
     },
     {
-      "id": "47867ec51e36",
+      "id": "a002b02b8a25",
       "sectionId": "finance",
-      "title": "Gold Price Prediction: Central Bank Demand and $5,000 Target",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5",
-      "source": "Coinpaper",
-      "publishedAt": "2027-01-01T11:52:28+00:00",
-      "summary": "Gold Price Prediction: Central Bank Demand and $5,000 Target Coinpaper",
+      "title": "US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWw4UWl5VDZaV0hPRXBxUEJLZDh0NmZ3d3U4Ylh1R1VRUjV6SzlRX2ZRZU1qTnRUdWMtRW9mcmNQalJXU1g4LTJ0OFI1VThvZ0laZ0FiSTRscHY0SDJmZFpiRFlWZi1ET2NMVWpGRUJTXzRhdDFaVGp0OFpXWENMS1FLTmlKZUVpYl9meWhJSDJ3QTZzZGs5WnE0WndCb25pU0NjQ0U5LXJzbEpKc0kweEJyNHltLXJFR0JZWkZlbl8?oc=5",
+      "source": "Gizmodo",
+      "publishedAt": "2027-01-01T22:52:02+00:00",
+      "summary": "US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims Gizmodo",
       "coveredBy": [
         {
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5"
+          "source": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWw4UWl5VDZaV0hPRXBxUEJLZDh0NmZ3d3U4Ylh1R1VRUjV6SzlRX2ZRZU1qTnRUdWMtRW9mcmNQalJXU1g4LTJ0OFI1VThvZ0laZ0FiSTRscHY0SDJmZFpiRFlWZi1ET2NMVWpGRUJTXzRhdDFaVGp0OFpXWENMS1FLTmlKZUVpYl9meWhJSDJ3QTZzZGs5WnE0WndCb25pU0NjQ0U5LXJzbEpKc0kweEJyNHltLXJFR0JZWkZlbl8?oc=5"
         }
       ]
     },
     {
-      "id": "a0297a63bb8f",
+      "id": "21ca2a5ebb3b",
       "sectionId": "finance",
-      "title": "Central Bank of Libya Reviews 2027 Foreign Currency Regulation Plan",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV255UlFDTGZKZklQWUJyWDVaUldrMjZ1VmxnSDhUTmt5d3oyV3J0VWV3Um9BZnR0TEkxNXN6eU9kYV8yRi1mMHp3Z3oyZC0weFlFUTdfaEhVSGhJQUJKTll6aV9ESVd0VGMtOWhja2syNVNZbFpETk9nei1VTVJndjJ5OUpqam50cXVjYjJZYWU5bmZaaDlMakhhLWt4UlFrSF8xc1luSDAzbTVfVjJ2WnRTeFNIRE5fdnZKaDQxeHNBU1lxZ1Z6S2k1REJ2eURSRXpCNy1GSQ?oc=5",
+      "title": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnE0Nm91aEk4eFdoVGJiNmpNeVpwbDgxUDk3eGdlTXRQenI0QTJ3ZGRRZ1c3aDNEVUE1NkxWWnVCYno4SkJ3WnRGNFdNbE9Za3o1UG9xNGV3Nk1YcnVrLS1FdFNwZldEQUpDUHkydmNQZXhwblN5eFota0xmTmxFdjN3ZmZkX2tmdnd3RjFBNktGR2RLbUpQTURB?oc=5",
+      "source": "FinanceX Magazine",
+      "publishedAt": "2027-01-01T21:29:48+00:00",
+      "summary": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents FinanceX Magazine",
+      "coveredBy": [
+        {
+          "source": "FinanceX Magazine",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnE0Nm91aEk4eFdoVGJiNmpNeVpwbDgxUDk3eGdlTXRQenI0QTJ3ZGRRZ1c3aDNEVUE1NkxWWnVCYno4SkJ3WnRGNFdNbE9Za3o1UG9xNGV3Nk1YcnVrLS1FdFNwZldEQUpDUHkydmNQZXhwblN5eFota0xmTmxFdjN3ZmZkX2tmdnd3RjFBNktGR2RLbUpQTURB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dbb7c5fbc297",
+      "sectionId": "finance",
+      "title": "Central Bank of Libya Denounces Abduction of Senior Staff",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeFhpNTYxMklRTXJuNUI5NnIyaG9JbTRFclRIbXVjUzBxNlFaMzItWHAwZ1gxZkZmTXRZMS1TQ1JSUDJlc1hhUDJUZkpTcUVrQ3JQRnh4U1dwY0RDQkJhXzByTlRvMG0wQ2QxZV83SUZnOXI4cEhUdnNadGdWV0EyWFpQOVZqU01iVjMxTnZ5bVpGZjZGb3VVZFNsUG1MMXE0eEZRaFRKc0lZM19XMHZ5bmVSVFdPdmRMWHRMdGpDNEk?oc=5",
       "source": "Libya Herald",
-      "publishedAt": "2027-01-01T11:24:00+00:00",
-      "summary": "Central Bank of Libya Reviews 2027 Foreign Currency Regulation Plan Libya Herald",
+      "publishedAt": "2027-01-01T21:12:00+00:00",
+      "summary": "Central Bank of Libya Denounces Abduction of Senior Staff Libya Herald",
       "coveredBy": [
         {
           "source": "Libya Herald",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV255UlFDTGZKZklQWUJyWDVaUldrMjZ1VmxnSDhUTmt5d3oyV3J0VWV3Um9BZnR0TEkxNXN6eU9kYV8yRi1mMHp3Z3oyZC0weFlFUTdfaEhVSGhJQUJKTll6aV9ESVd0VGMtOWhja2syNVNZbFpETk9nei1VTVJndjJ5OUpqam50cXVjYjJZYWU5bmZaaDlMakhhLWt4UlFrSF8xc1luSDAzbTVfVjJ2WnRTeFNIRE5fdnZKaDQxeHNBU1lxZ1Z6S2k1REJ2eURSRXpCNy1GSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeFhpNTYxMklRTXJuNUI5NnIyaG9JbTRFclRIbXVjUzBxNlFaMzItWHAwZ1gxZkZmTXRZMS1TQ1JSUDJlc1hhUDJUZkpTcUVrQ3JQRnh4U1dwY0RDQkJhXzByTlRvMG0wQ2QxZV83SUZnOXI4cEhUdnNadGdWV0EyWFpQOVZqU01iVjMxTnZ5bVpGZjZGb3VVZFNsUG1MMXE0eEZRaFRKc0lZM19XMHZ5bmVSVFdPdmRMWHRMdGpDNEk?oc=5"
         }
       ]
     },
     {
-      "id": "2ed63bbbc8c1",
-      "sectionId": "finance",
-      "title": "Ghana SEC and Central Bank Issue New Crypto Licensing and Investor Protection Rules",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHdLLWFEWUoyVUl3UFhacEZ0cUVhazBKVTluazNEblpaaGhzMWdNcUdwWXRoWWFGZ2JVd0lEMXUzaVAyNGNlUjFxRlZCNkl0blN6TFZ2cktkUzlCbERIWFdISnpiaEFOUFBzVllNZ3JjSmVoUjdScFl5VjFBa1BLM1NUcGF6bHdya2ZZS3c3WGNud1p0Qkc2bllCa05lWVYyMm1vaFdidEo?oc=5",
-      "source": "CoinGape",
-      "publishedAt": "2027-01-01T10:59:52+00:00",
-      "summary": "Ghana SEC and Central Bank Issue New Crypto Licensing and Investor Protection Rules CoinGape",
-      "coveredBy": [
-        {
-          "source": "CoinGape",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHdLLWFEWUoyVUl3UFhacEZ0cUVhazBKVTluazNEblpaaGhzMWdNcUdwWXRoWWFGZ2JVd0lEMXUzaVAyNGNlUjFxRlZCNkl0blN6TFZ2cktkUzlCbERIWFdISnpiaEFOUFBzVllNZ3JjSmVoUjdScFl5VjFBa1BLM1NUcGF6bHdya2ZZS3c3WGNud1p0Qkc2bllCa05lWVYyMm1vaFdidEo?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "50eb3f94a166",
-      "sectionId": "finance",
-      "title": "Ethiopia Central Bank Reports 485 Billion Birr Negative Equity: 6 outlets compared",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkMtVzlmTXB4QXZURjlCNDlXR0pWN21ZeTdGMTdqaWpXODVfSzhKVkRqaG1DXy1zYnN2TW5RZ2NnZDdkcS0ydjhRZ3Y4VnNKekxzaFFMSEtkYXZJeXRQSFA0SV9keVVaUEVQZ0ZZSzJzOUtvbDRNMUcxdlVWQXJ5X0JVMkxvNFlZcm9Ga0IxMjhvS21lS05qVVNhSDZrUHNBdUFaNThpb0stWm9UbU5zclpiNV9CRXpDcHBtUUNIQm5XVlV6d0FjZkFTcEZ0MmJaQmc?oc=5",
-      "source": "NewsCord",
-      "publishedAt": "2027-01-01T10:24:02+00:00",
-      "summary": "Ethiopia Central Bank Reports 485 Billion Birr Negative Equity: 6 outlets compared NewsCord",
-      "coveredBy": [
-        {
-          "source": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkMtVzlmTXB4QXZURjlCNDlXR0pWN21ZeTdGMTdqaWpXODVfSzhKVkRqaG1DXy1zYnN2TW5RZ2NnZDdkcS0ydjhRZ3Y4VnNKekxzaFFMSEtkYXZJeXRQSFA0SV9keVVaUEVQZ0ZZSzJzOUtvbDRNMUcxdlVWQXJ5X0JVMkxvNFlZcm9Ga0IxMjhvS21lS05qVVNhSDZrUHNBdUFaNThpb0stWm9UbU5zclpiNV9CRXpDcHBtUUNIQm5XVlV6d0FjZkFTcEZ0MmJaQmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "485b4a78c1ee",
+      "id": "475b2080e444",
       "sectionId": "innovations",
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "source": "Ars Technica",
-      "publishedAt": "2027-01-01T12:00:59+00:00",
-      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains. Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air.",
+      "publishedAt": "2027-01-01T19:01:50+00:00",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior. It turned out the ripples in the soap have the same distinctive shape observed in quantum fluids because, for small waves, both obey nearly the same math. The study authors suggest a relatively inexpensive tabletop experiment could tell physicists what to look for in systems that are much harder to study.",
       "coveredBy": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
         }
       ]
     },
     {
-      "id": "310ce22b4c7b",
+      "id": "032a721f5053",
       "sectionId": "innovations",
-      "title": "Kicking Off 2027 Strong: Hilong (01623.HK) Boosts High-End… - Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96WGlJOXE3QVlBNjZXT21iRS1CT09WMUV1R3Ixa2t4NU01VjNLcW9vY2FJYnBwdkhrT3hLYTd3T0VZX1FOOWQ2ZVZHdXlqa0ZwekVj?oc=5",
-      "source": "Future Crunch / Good Tech",
-      "publishedAt": "2027-01-01T01:17:48+00:00",
-      "summary": "Kicking Off 2027 Strong: Hilong (01623.HK) Boosts High-End… Longbridge",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "Ars Technica",
+      "publishedAt": "2027-01-01T17:01:02+00:00",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect. Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found bacteria can also set those cellular clocks. In lab dishes, exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours, even when the bacteria were dead. Human cells, plants, and algae also responded, though less dramatically.",
       "coveredBy": [
         {
-          "source": "Future Crunch / Good Tech",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96WGlJOXE3QVlBNjZXT21iRS1CT09WMUV1R3Ixa2t4NU01VjNLcW9vY2FJYnBwdkhrT3hLYTd3T0VZX1FOOWQ2ZVZHdXlqa0ZwekVj?oc=5"
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
         }
       ]
     },
     {
-      "id": "f05967dcc00a",
+      "id": "17cdba764abe",
+      "sectionId": "innovations",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "publishedAt": "2027-01-01T16:21:15+00:00",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80... Buckholtz is a prolific author, having published more than 40 books for all ages, including co-authoring the Micro Adventure series for children with Ruth Glick. But she also spent 30 years working as a computer scientist for the NSA. Even then, she was interested in writing, but the one thing she couldn’t write about was her NSA work. “I thought, I’m really sitting on the best story ever.",
+      "coveredBy": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+        }
+      ]
+    },
+    {
+      "id": "d4a62741a7e9",
+      "sectionId": "innovations",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "publishedAt": "2027-01-01T14:11:07+00:00",
+      "summary": "Previously : The Jedi Padawan of Anakin Skywalker, Ahsoka was introduced as a supporting character in 2008’s animated film Star Wars: The Clone Wars and the subsequent animated series. The character returned in the sequel series Star Wars Rebels (2014–2018) as a member of the Rebel Alliance, operating under the codename Fulcrum, and made numerous other cameo appearances in the extended Star Wars universe. Rosario Dawson’s live-action version made her debut in The Mandalorian ‘s second season.",
+      "coveredBy": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+        }
+      ]
+    },
+    {
+      "id": "2631b285a162",
       "sectionId": "ideas",
-      "title": "How not to release historic source code",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T12:23:28+00:00",
-      "summary": "Don’t get me wrong, it’s absolutely brilliant that Microsoft was able to release a fairly complete (minus DOSSHELL) source code for MS-DOS 4.00 or 4.01 (see below). As much as it was hated, DOS 4.0 was an important milestone and DOS 5.0 was much more similar to DOS 4.0 than not. This source code will be an excellent reference of modern-ish DOS until Microsoft officially releases the long ago leaked MS-DOS 6.0 source code.",
+      "publishedAt": "2027-01-01T23:40:58+00:00",
+      "summary": "Rust, a programming language, is called that because it is designed to be as slow as possible. Just as a rusty car is slow, so is Rust, the programming language. Actually, that couldn't be further from the truth. Despite its name, Rust is designed to be as fast and Rust , a programming language, is called that because it is designed to be as slow as possible. Just as a rusty car is slow, so is Rust, the programming language. Wait, what's a hashmap?",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
+          "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/"
         }
       ]
     },
     {
-      "id": "34f757fd8f7b",
+      "id": "b06db06e4893",
       "sectionId": "ideas",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T12:02:37+00:00",
+      "publishedAt": "2027-01-01T22:25:11+00:00",
+      "summary": "Dig a little deeper and you’ll find a thriving research program with exotic atoms that won’t solve the energy crisis but stretches the boundaries of physics. Home Is There Anything Left in the Dream of Cold Fusion? Comment Save Article Read Later Share Facebook X Copied! Copy link Email LinkedIn Reddit Ycombinator Bluesky Comment Comments Save Article Read Later Read Later Qualia Is There Anything Left in the Dream of Cold Fusion?",
+      "coveredBy": [
+        {
+          "source": "Y Combinator / HN",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+        }
+      ]
+    },
+    {
+      "id": "e631176f3baf",
+      "sectionId": "ideas",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "source": "Y Combinator / HN",
+      "publishedAt": "2027-01-01T22:17:40+00:00",
       "summary": "Comments",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://news.ycombinator.com/item?id=51145835"
+          "url": "https://weirdstuff.com/"
         }
       ]
     },
     {
-      "id": "98d8b08210ac",
+      "id": "452c0b1e3e33",
       "sectionId": "ideas",
-      "title": "Show HN: I built a local-first typesetting studio, Manicule",
-      "url": "https://vnymay.github.io/Manicule/",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T11:50:41+00:00",
-      "summary": "It numbers, cites and draws charts, equations, molecules, maps and diagrams right in your document. No account. In your browser, on iPad, iPhone and Android, or on Windows, Mac and Linux. Download for Windows Open in your browser Watch the film Free for Windows , Mac , Linux and any browser Chart Equation Molecule Map Type Bar Line Pie Data Caption Cups a day. 0 2 4 6 8 Coffee Tea Water Figure 1: Cups a day. Caffeine blocks the signal that makes us sleepy (Walker, 2017) .",
+      "title": "The Future Of Work Depends On How Humans And AI Collaborate - BW People",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWdIbEZaN0JQZXd0Y2NtZ1d1aU51VEYtTlJpYWtabDdBYlJraVhEUTNZZ2lUSVhyYld5dnlsdzBJWkpkSjRQSDUtMG11bnJ6UkNHdUltaHJnMFlZdXdqd0FPcDNPMkJzTzI0RzNfcmNEM0NjU25JcUtHb1VFSFV1QkVmLU9lSUJiMkZIQ1lvUjdlRzU0YWtmSWlFWU9GeGM?oc=5",
+      "source": "Paul Graham / Essays & Ideas",
+      "publishedAt": "2027-01-01T21:13:53+00:00",
+      "summary": "Designing The Workforce Of 2027: People, AI And The Future Of Work BW People",
       "coveredBy": [
         {
-          "source": "Y Combinator / HN",
-          "url": "https://vnymay.github.io/Manicule/"
+          "source": "Paul Graham / Essays & Ideas",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWdIbEZaN0JQZXd0Y2NtZ1d1aU51VEYtTlJpYWtabDdBYlJraVhEUTNZZ2lUSVhyYld5dnlsdzBJWkpkSjRQSDUtMG11bnJ6UkNHdUltaHJnMFlZdXdqd0FPcDNPMkJzTzI0RzNfcmNEM0NjU25JcUtHb1VFSFV1QkVmLU9lSUJiMkZIQ1lvUjdlRzU0YWtmSWlFWU9GeGM?oc=5"
         }
       ]
     },
     {
-      "id": "a26bf8ae7c01",
+      "id": "d5e8fd9426a0",
       "sectionId": "ideas",
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
       "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T10:46:35+00:00",
-      "summary": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling. - ianchitdas/Cadence You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
+      "publishedAt": "2027-01-01T21:00:50+00:00",
+      "summary": "Founding Engineer at Helios (YC F26). Own the technical foundation: member product, backend, data security and models. Boston preferred, remote possible. What if you got to build the technical foundation of the company redefining health and longevity? Helios is the human enhancement company. Almost all of medicine today is reactive, which means it waits for disease to appear and then tries to treat whatever shows up.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://github.com/ianchitdas/Cadence"
+          "url": "https://www.heliosinc.ai/engineer"
         }
       ]
     },
     {
-      "id": "2284db43d818",
+      "id": "365e7c6e5aa8",
       "sectionId": "ideas",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T08:13:18+00:00",
-      "summary": "My mom bought my son a toy phone on Amazon. Claude and I found a hidden program in its software, built to check in with a server and send texts on command. We couldn't find any way for this toy to connect, and its servers seem to be offline. We also found the program in the firmware for five other phones. Something is still looking up the name of one of its servers, but we don't know what.",
+      "publishedAt": "2027-01-01T20:54:03+00:00",
+      "summary": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works.",
       "coveredBy": [
         {
           "source": "Y Combinator / HN",
-          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
-        }
-      ]
-    },
-    {
-      "id": "6790e4580fd3",
-      "sectionId": "ideas",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Y Combinator / HN",
-      "publishedAt": "2027-01-01T07:21:10+00:00",
-      "summary": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d... You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session.",
-      "coveredBy": [
-        {
-          "source": "Y Combinator / HN",
-          "url": "https://github.com/openai/codex/issues/71902"
+          "url": "https://arxiv.org/abs/2612.49265"
         }
       ]
     }
